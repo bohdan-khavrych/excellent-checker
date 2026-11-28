@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T14:18:18.469Z",
+  "updatedAt": "2026-11-28T15:01:13.864Z",
   "properties": [
     {
       "kind": "house",
@@ -4218,8 +4218,8 @@
       "x": 2065.75,
       "y": 650.114,
       "price": 510000,
-      "owner": "Sam_Winstrike",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
