@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:24:22.306Z",
+  "updatedAt": "2026-11-28T22:01:13.575Z",
   "properties": [
     {
       "kind": "house",
@@ -8698,8 +8698,8 @@
       "x": 276.284,
       "y": -1620.39,
       "price": 500000,
-      "owner": "Akira_Fujimoto",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
