@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:42:22.422Z",
+  "updatedAt": "2026-11-28T21:24:22.306Z",
   "properties": [
     {
       "kind": "house",
@@ -7968,8 +7968,8 @@
       "x": 2380.61,
       "y": -1785.78,
       "price": 90000,
-      "owner": null,
-      "owned": false
+      "owner": "Robert_Hangrower",
+      "owned": true
     },
     {
       "kind": "house",
