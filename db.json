@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:58:19.824Z",
+  "updatedAt": "2026-11-28T16:02:21.581Z",
   "properties": [
     {
       "kind": "house",
@@ -498,7 +498,7 @@
       "x": 2459.46,
       "y": -1691.65,
       "price": 97000,
-      "owner": "Che_Guevara",
+      "owner": "Armando_Nostra",
       "owned": true
     },
     {
@@ -1548,8 +1548,8 @@
       "x": 2150.92,
       "y": -1419.24,
       "price": 150000,
-      "owner": "Leone_Castro",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
