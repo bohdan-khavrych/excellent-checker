@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:20:46.049Z",
+  "updatedAt": "2026-11-28T15:32:26.518Z",
   "properties": [
     {
       "kind": "house",
@@ -2508,8 +2508,8 @@
       "x": 848.106,
       "y": -745.622,
       "price": 1100000,
-      "owner": "Victor_Reynolds",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
