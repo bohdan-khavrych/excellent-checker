@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:02:21.581Z",
+  "updatedAt": "2026-11-28T16:20:46.405Z",
   "properties": [
     {
       "kind": "house",
@@ -2258,7 +2258,7 @@
       "x": 1112.63,
       "y": -742.055,
       "price": 1450000,
-      "owner": "Melantha_Evil",
+      "owner": "Bane_DeCollantes",
       "owned": true
     },
     {
@@ -2828,7 +2828,7 @@
       "x": 849.617,
       "y": -1519.93,
       "price": 1630000,
-      "owner": "Bane_DeCollantes",
+      "owner": "Melantha_Evil",
       "owned": true
     },
     {
