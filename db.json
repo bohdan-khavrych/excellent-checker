@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:54:21.446Z",
+  "updatedAt": "2026-11-28T19:01:14.758Z",
   "properties": [
     {
       "kind": "house",
@@ -6998,8 +6998,8 @@
       "x": -54.8259,
       "y": 918.774,
       "price": 34000,
-      "owner": "Daniel_Shadow",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
