@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:08:25.055Z",
+  "updatedAt": "2026-11-29T16:12:28.030Z",
   "properties": [
     {
       "kind": "house",
@@ -1798,8 +1798,8 @@
       "x": 2132.12,
       "y": -1280.06,
       "price": 170000,
-      "owner": "Wayne_Toretto",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
