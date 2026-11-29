@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:28:21.330Z",
+  "updatedAt": "2026-11-29T10:40:42.302Z",
   "properties": [
     {
       "kind": "house",
@@ -7988,8 +7988,8 @@
       "x": 2345.51,
       "y": -1785.71,
       "price": 87000,
-      "owner": null,
-      "owned": false
+      "owner": "Andrew_Garfield",
+      "owned": true
     },
     {
       "kind": "house",
