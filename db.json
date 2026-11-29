@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:26:22.350Z",
+  "updatedAt": "2026-11-29T16:36:29.684Z",
   "properties": [
     {
       "kind": "house",
@@ -2128,7 +2128,7 @@
       "x": 1496.95,
       "y": -687.903,
       "price": 2850000,
-      "owner": "Dean_Arriano",
+      "owner": "Matteo_Murzella",
       "owned": true
     },
     {
@@ -10718,7 +10718,7 @@
       "x": 1455.48,
       "y": 750.919,
       "price": 6000000,
-      "owner": "Dean_Arriano",
+      "owner": "Matteo_Murzella",
       "owned": true
     },
     {
