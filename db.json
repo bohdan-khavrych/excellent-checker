@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:48:33.150Z",
+  "updatedAt": "2026-11-29T02:01:11.562Z",
   "properties": [
     {
       "kind": "house",
@@ -1838,8 +1838,8 @@
       "x": 2100.84,
       "y": -1321.87,
       "price": 140000,
-      "owner": "Monty_Hill",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
