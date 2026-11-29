@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:40:42.302Z",
+  "updatedAt": "2026-11-29T10:56:20.718Z",
   "properties": [
     {
       "kind": "house",
@@ -7958,8 +7958,8 @@
       "x": 2237.96,
       "y": -1906.76,
       "price": 82300,
-      "owner": null,
-      "owned": false
+      "owner": "Nicholas_Goldsmith",
+      "owned": true
     },
     {
       "kind": "house",
