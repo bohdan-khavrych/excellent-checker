@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:18:21.884Z",
+  "updatedAt": "2026-11-29T14:01:11.328Z",
   "properties": [
     {
       "kind": "house",
@@ -4788,8 +4788,8 @@
       "x": 1265.57,
       "y": 2609.45,
       "price": 1230000,
-      "owner": "Hyped_Shiro",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
