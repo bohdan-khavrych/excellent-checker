@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:12:21.062Z",
+  "updatedAt": "2026-11-29T08:06:22.263Z",
   "properties": [
     {
       "kind": "house",
@@ -5168,8 +5168,8 @@
       "x": 2374.19,
       "y": 22.0242,
       "price": 165000,
-      "owner": "Aurelio_Martinez",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -10398,8 +10398,8 @@
       "x": 3368.71,
       "y": -223.627,
       "price": 525500,
-      "owner": "Aurelio_Martinez",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "business",
