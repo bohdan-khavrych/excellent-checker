@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:46:20.704Z",
+  "updatedAt": "2026-11-29T19:01:15.617Z",
   "properties": [
     {
       "kind": "house",
@@ -7548,8 +7548,8 @@
       "x": 1684.55,
       "y": 2046.72,
       "price": 144000,
-      "owner": "Alvaro_Statham",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9438,7 +9438,7 @@
       "x": 387.953,
       "y": -1870.69,
       "price": 150000,
-      "owner": "Carl_Kennedy",
+      "owner": "Andreas_Lauren",
       "owned": true
     },
     {
