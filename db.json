@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T08:16:21.336Z",
+  "updatedAt": "2026-11-29T09:04:23.275Z",
   "properties": [
     {
       "kind": "house",
@@ -5138,8 +5138,8 @@
       "x": -2655.33,
       "y": 986.688,
       "price": 1600000,
-      "owner": "Emiliano_Martines",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
