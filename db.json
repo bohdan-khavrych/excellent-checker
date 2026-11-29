@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:10:38.605Z",
+  "updatedAt": "2026-11-29T10:28:21.330Z",
   "properties": [
     {
       "kind": "house",
@@ -8018,8 +8018,8 @@
       "x": 2290.14,
       "y": -1795.87,
       "price": 90000,
-      "owner": null,
-      "owned": false
+      "owner": "Ivan_Zul",
+      "owned": true
     },
     {
       "kind": "house",
