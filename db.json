@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:02:20.434Z",
+  "updatedAt": "2026-11-29T10:10:38.605Z",
   "properties": [
     {
       "kind": "house",
@@ -8038,8 +8038,8 @@
       "x": 2247.09,
       "y": -1795.92,
       "price": 91330,
-      "owner": null,
-      "owned": false
+      "owner": "Danny_Rush",
+      "owned": true
     },
     {
       "kind": "house",
