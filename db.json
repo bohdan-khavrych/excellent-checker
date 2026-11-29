@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:56:25.803Z",
+  "updatedAt": "2026-11-29T17:01:12.566Z",
   "properties": [
     {
       "kind": "house",
@@ -8078,8 +8078,8 @@
       "x": -2160.15,
       "y": 1030.35,
       "price": 180000,
-      "owner": "Abybachir_Trahov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
