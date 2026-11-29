@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:12:28.030Z",
+  "updatedAt": "2026-11-29T16:18:25.335Z",
   "properties": [
     {
       "kind": "house",
@@ -2678,8 +2678,8 @@
       "x": 693.776,
       "y": -1645.9,
       "price": 845000,
-      "owner": null,
-      "owned": false
+      "owner": "Wayne_Toretto",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4388,7 +4388,7 @@
       "x": 891.083,
       "y": -782.673,
       "price": 1600000,
-      "owner": "Maksym_Medow",
+      "owner": "Diego_Murzella",
       "owned": true
     },
     {
@@ -7078,8 +7078,8 @@
       "x": 1283.35,
       "y": 158.463,
       "price": 32000,
-      "owner": "Damian_Velasco",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
