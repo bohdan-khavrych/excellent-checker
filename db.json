@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T17:20:40.172Z",
+  "updatedAt": "2026-11-29T17:26:22.669Z",
   "properties": [
     {
       "kind": "house",
@@ -1698,8 +1698,8 @@
       "x": 2249.95,
       "y": -1238.91,
       "price": 150000,
-      "owner": null,
-      "owned": false
+      "owner": "William_Rose",
+      "owned": true
     },
     {
       "kind": "house",
