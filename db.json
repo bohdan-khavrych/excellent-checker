@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:08:25.050Z",
+  "updatedAt": "2026-11-29T11:14:24.208Z",
   "properties": [
     {
       "kind": "house",
@@ -2728,8 +2728,8 @@
       "x": 893.548,
       "y": -1635.7,
       "price": 520000,
-      "owner": "Sergio_Capone",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
