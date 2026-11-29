@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:40:43.861Z",
+  "updatedAt": "2026-11-29T23:01:15.626Z",
   "properties": [
     {
       "kind": "house",
@@ -78,8 +78,8 @@
       "x": 1851.83,
       "y": -2070.45,
       "price": 100000,
-      "owner": "Amadeo_Wiking",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -10258,7 +10258,7 @@
       "x": -1608.86,
       "y": -2715.52,
       "price": 525500,
-      "owner": "Den_Markowkin",
+      "owner": "Richard_Markowkin",
       "owned": true
     },
     {
