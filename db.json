@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:56:20.718Z",
+  "updatedAt": "2026-11-29T11:01:24.034Z",
   "properties": [
     {
       "kind": "house",
@@ -7928,8 +7928,8 @@
       "x": 2241.94,
       "y": -1882.07,
       "price": 77000,
-      "owner": null,
-      "owned": false
+      "owner": "Leon_Rilion",
+      "owned": true
     },
     {
       "kind": "house",
