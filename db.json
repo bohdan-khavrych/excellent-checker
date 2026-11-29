@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:44:24.991Z",
+  "updatedAt": "2026-11-29T20:52:21.692Z",
   "properties": [
     {
       "kind": "house",
@@ -10578,8 +10578,8 @@
       "x": -1882.27,
       "y": 866.51,
       "price": 340000,
-      "owner": "Den_Markowkin",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "business",
