@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:30:58.501Z",
+  "updatedAt": "2026-11-30T23:36:24.004Z",
   "properties": [
     {
       "kind": "house",
@@ -218,8 +218,8 @@
       "x": 1761.25,
       "y": -2125.43,
       "price": 91000,
-      "owner": null,
-      "owned": false
+      "owner": "Chicha_Elbobo",
+      "owned": true
     },
     {
       "kind": "house",
