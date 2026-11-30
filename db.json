@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:56:20.076Z",
+  "updatedAt": "2026-11-30T18:01:17.361Z",
   "properties": [
     {
       "kind": "house",
@@ -7238,8 +7238,8 @@
       "x": 723.64,
       "y": 269.611,
       "price": 37000,
-      "owner": "Garry_Dias",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
