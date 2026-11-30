@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T02:42:22.148Z",
+  "updatedAt": "2026-11-30T03:01:13.823Z",
   "properties": [
     {
       "kind": "house",
@@ -338,8 +338,8 @@
       "x": 2067.58,
       "y": -1643.63,
       "price": 143000,
-      "owner": "Kord_Hell",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
