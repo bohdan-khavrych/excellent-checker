@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:48:21.610Z",
+  "updatedAt": "2026-11-30T19:50:43.657Z",
   "properties": [
     {
       "kind": "house",
@@ -7328,8 +7328,8 @@
       "x": 295.042,
       "y": -54.6301,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Golden_Vice",
+      "owned": true
     },
     {
       "kind": "house",
