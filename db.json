@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:01:17.361Z",
+  "updatedAt": "2026-11-30T18:14:22.000Z",
   "properties": [
     {
       "kind": "house",
@@ -2708,8 +2708,8 @@
       "x": 921.894,
       "y": -1803.88,
       "price": 550000,
-      "owner": "Richard_Markowkin",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
