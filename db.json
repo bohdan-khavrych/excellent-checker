@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T21:36:24.159Z",
+  "updatedAt": "2026-11-30T22:01:25.391Z",
   "properties": [
     {
       "kind": "house",
@@ -5488,8 +5488,8 @@
       "x": 2293.82,
       "y": -124.224,
       "price": 132000,
-      "owner": "Hugo_Hegwin",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -7498,8 +7498,8 @@
       "x": 1640.27,
       "y": 2075.7,
       "price": 148000,
-      "owner": "Mio_Nakamura",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -7968,8 +7968,8 @@
       "x": 2380.61,
       "y": -1785.78,
       "price": 90000,
-      "owner": "Robert_Hangrower",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
