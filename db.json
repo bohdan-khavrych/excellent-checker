@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:58:20.690Z",
+  "updatedAt": "2026-11-30T21:01:15.842Z",
   "properties": [
     {
       "kind": "house",
@@ -8008,8 +8008,8 @@
       "x": 2307.67,
       "y": -1785.63,
       "price": 87000,
-      "owner": "Jonathan_Tucker",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
