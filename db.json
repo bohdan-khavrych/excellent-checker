@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:50:43.657Z",
+  "updatedAt": "2026-11-30T20:01:18.069Z",
   "properties": [
     {
       "kind": "house",
@@ -1768,8 +1768,8 @@
       "x": 2090.66,
       "y": -1235.17,
       "price": 140000,
-      "owner": "Vadim_Paniotov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -3418,8 +3418,8 @@
       "x": -2018.55,
       "y": 849.231,
       "price": 370000,
-      "owner": "James_Nait",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
