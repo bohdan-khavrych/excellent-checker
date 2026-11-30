@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:10:39.586Z",
+  "updatedAt": "2026-11-30T16:20:42.919Z",
   "properties": [
     {
       "kind": "house",
@@ -5478,8 +5478,8 @@
       "x": 2272.47,
       "y": -118.696,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Sean_Heartless",
+      "owned": true
     },
     {
       "kind": "house",
@@ -10258,7 +10258,7 @@
       "x": -1608.86,
       "y": -2715.52,
       "price": 525500,
-      "owner": "Richard_Markowkin",
+      "owner": "Den_Markowkin",
       "owned": true
     },
     {
