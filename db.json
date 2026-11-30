@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:20:43.071Z",
+  "updatedAt": "2026-11-30T18:31:05.455Z",
   "properties": [
     {
       "kind": "house",
@@ -48,8 +48,8 @@
       "x": 977.302,
       "y": -771.713,
       "price": 1800000,
-      "owner": "Diego_Murzella",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
