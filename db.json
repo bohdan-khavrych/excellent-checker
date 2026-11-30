@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:01:21.726Z",
+  "updatedAt": "2026-11-30T13:44:24.715Z",
   "properties": [
     {
       "kind": "house",
@@ -5478,8 +5478,8 @@
       "x": 2272.47,
       "y": -118.696,
       "price": 140000,
-      "owner": "Gamulya_Flocka",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -10538,8 +10538,8 @@
       "x": -2420.14,
       "y": 969.829,
       "price": 950000,
-      "owner": "Gamulya_Flocka",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "business",
