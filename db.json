@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:46:24.822Z",
+  "updatedAt": "2026-12-01T17:01:23.040Z",
   "properties": [
     {
       "kind": "house",
@@ -1808,8 +1808,8 @@
       "x": 2150.1,
       "y": -1285.04,
       "price": 150000,
-      "owner": "Anna_Aleksandrova",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2158,7 +2158,7 @@
       "x": 1050.92,
       "y": -1059.28,
       "price": 1480000,
-      "owner": "Sarah_Yummy",
+      "owner": "Alex_Cobra",
       "owned": true
     },
     {
@@ -5958,8 +5958,8 @@
       "x": -1491.5,
       "y": 2685.77,
       "price": 52700,
-      "owner": "William_Homor",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
