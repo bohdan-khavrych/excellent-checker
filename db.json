@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:12:21.778Z",
+  "updatedAt": "2026-12-01T07:01:18.193Z",
   "properties": [
     {
       "kind": "house",
@@ -488,8 +488,8 @@
       "x": 2409.14,
       "y": -1674.92,
       "price": 89000,
-      "owner": "Aremis_Aquino",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6718,8 +6718,8 @@
       "x": -68.8457,
       "y": -1545.68,
       "price": 40000,
-      "owner": "Sveta_Monroe",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -7208,8 +7208,8 @@
       "x": 746.463,
       "y": 305.027,
       "price": 34000,
-      "owner": "Steve_More",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
