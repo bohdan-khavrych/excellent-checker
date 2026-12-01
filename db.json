@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:01:21.674Z",
+  "updatedAt": "2026-12-01T19:16:23.534Z",
   "properties": [
     {
       "kind": "house",
@@ -4558,8 +4558,8 @@
       "x": 1363.97,
       "y": 1931.7,
       "price": 310000,
-      "owner": null,
-      "owned": false
+      "owner": "Chappy_Castellano",
+      "owned": true
     },
     {
       "kind": "house",
