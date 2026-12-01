@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T14:10:43.018Z",
+  "updatedAt": "2026-12-01T15:02:34.538Z",
   "properties": [
     {
       "kind": "house",
@@ -5258,8 +5258,8 @@
       "x": 2514,
       "y": 94.6706,
       "price": 145000,
-      "owner": null,
-      "owned": false
+      "owner": "Bounty_Hunter",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5688,8 +5688,8 @@
       "x": -2053.49,
       "y": -2544.36,
       "price": 49000,
-      "owner": "Olivia_Reiner",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
