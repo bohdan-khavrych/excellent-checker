@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:06:21.756Z",
+  "updatedAt": "2026-12-01T23:08:22.365Z",
   "properties": [
     {
       "kind": "house",
@@ -6628,8 +6628,8 @@
       "x": -884.265,
       "y": 1538.23,
       "price": 35000,
-      "owner": null,
-      "owned": false
+      "owner": "Florenio_Henderson",
+      "owned": true
     },
     {
       "kind": "house",
