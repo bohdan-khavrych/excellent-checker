@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:22:25.886Z",
+  "updatedAt": "2026-12-01T23:01:18.116Z",
   "properties": [
     {
       "kind": "house",
@@ -1438,8 +1438,8 @@
       "x": 2492.06,
       "y": -1239.01,
       "price": 162000,
-      "owner": "Gonza_Lopez",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
