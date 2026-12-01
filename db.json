@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:08:35.977Z",
+  "updatedAt": "2026-12-01T15:20:48.021Z",
   "properties": [
     {
       "kind": "house",
@@ -6718,8 +6718,8 @@
       "x": -68.8457,
       "y": -1545.68,
       "price": 40000,
-      "owner": null,
-      "owned": false
+      "owner": "Alex_Arasaka",
+      "owned": true
     },
     {
       "kind": "house",
