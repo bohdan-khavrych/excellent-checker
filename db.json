@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:06:23.779Z",
+  "updatedAt": "2026-12-01T20:26:23.309Z",
   "properties": [
     {
       "kind": "house",
@@ -7168,8 +7168,8 @@
       "x": 1419.41,
       "y": 389.579,
       "price": 35000,
-      "owner": null,
-      "owned": false
+      "owner": "Meliodas_Markowkin",
+      "owned": true
     },
     {
       "kind": "house",
