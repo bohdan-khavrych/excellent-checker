@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T10:16:22.694Z",
+  "updatedAt": "2026-12-01T12:58:20.503Z",
   "properties": [
     {
       "kind": "house",
@@ -6228,8 +6228,8 @@
       "x": 1950.62,
       "y": 2664.37,
       "price": 405000,
-      "owner": "Yami_Sukehiro",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
