@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:31:01.103Z",
+  "updatedAt": "2026-12-01T19:01:21.674Z",
   "properties": [
     {
       "kind": "house",
@@ -1628,8 +1628,8 @@
       "x": 2190.45,
       "y": -1470.41,
       "price": 130000,
-      "owner": "Machiro_Johnson",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8108,8 +8108,8 @@
       "x": -2126.43,
       "y": 1069.52,
       "price": 180000,
-      "owner": "Katia_Katerok",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
