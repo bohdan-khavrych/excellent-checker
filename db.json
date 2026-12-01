@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:36:24.004Z",
+  "updatedAt": "2026-12-01T00:01:19.488Z",
   "properties": [
     {
       "kind": "house",
@@ -418,8 +418,8 @@
       "x": 2307.03,
       "y": -1679.14,
       "price": 80000,
-      "owner": "Texxe_Og",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1588,8 +1588,8 @@
       "x": 2185.08,
       "y": -1363.72,
       "price": 135000,
-      "owner": "Madness_Marquez",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
