@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:48:32.825Z",
+  "updatedAt": "2026-12-01T16:01:29.546Z",
   "properties": [
     {
       "kind": "house",
@@ -208,8 +208,8 @@
       "x": 1734.69,
       "y": -2130.34,
       "price": 79000,
-      "owner": "Vlad_Panov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -978,8 +978,8 @@
       "x": 2479.65,
       "y": -1064.01,
       "price": 110000,
-      "owner": "Maksim_Persie",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
