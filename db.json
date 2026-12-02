@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:06:25.468Z",
+  "updatedAt": "2026-12-02T10:08:26.910Z",
   "properties": [
     {
       "kind": "house",
@@ -5218,8 +5218,8 @@
       "x": 2458.93,
       "y": 128.262,
       "price": 155000,
-      "owner": "Hattori_Hanzo",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -5308,8 +5308,8 @@
       "x": 2363.25,
       "y": 116.209,
       "price": 220000,
-      "owner": null,
-      "owned": false
+      "owner": "Hattori_Hanzo",
+      "owned": true
     },
     {
       "kind": "house",
