@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T00:01:17.735Z",
+  "updatedAt": "2026-12-02T05:01:12.903Z",
   "properties": [
     {
       "kind": "house",
@@ -4008,8 +4008,8 @@
       "x": 1030.36,
       "y": 1876.43,
       "price": 470000,
-      "owner": "Skez_Espayzer",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
