@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:31:01.062Z",
+  "updatedAt": "2026-12-02T13:32:23.648Z",
   "properties": [
     {
       "kind": "house",
@@ -5668,8 +5668,8 @@
       "x": -2058.59,
       "y": -2503.41,
       "price": 45000,
-      "owner": null,
-      "owned": false
+      "owner": "Pasha_Zaikin",
+      "owned": true
     },
     {
       "kind": "house",
