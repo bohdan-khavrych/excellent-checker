@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:54:21.331Z",
+  "updatedAt": "2026-12-02T17:01:19.342Z",
   "properties": [
     {
       "kind": "house",
@@ -628,8 +628,8 @@
       "x": 2465.4,
       "y": -2020.78,
       "price": 100000,
-      "owner": "Mixail_Gogal",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
