@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:08:22.365Z",
+  "updatedAt": "2026-12-02T00:01:17.735Z",
   "properties": [
     {
       "kind": "house",
@@ -1688,8 +1688,8 @@
       "x": 2263.84,
       "y": -1469.34,
       "price": 130000,
-      "owner": "Ramon_Descarado",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
