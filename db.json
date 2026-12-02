@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:32:33.962Z",
+  "updatedAt": "2026-12-02T22:18:21.130Z",
   "properties": [
     {
       "kind": "house",
@@ -5498,8 +5498,8 @@
       "x": 2313.86,
       "y": -124.441,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Fernando_Florenzo",
+      "owned": true
     },
     {
       "kind": "house",
