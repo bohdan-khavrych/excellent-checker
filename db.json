@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T05:10:41.111Z",
+  "updatedAt": "2026-12-02T05:16:21.967Z",
   "properties": [
     {
       "kind": "house",
@@ -10538,8 +10538,8 @@
       "x": -2420.14,
       "y": 969.829,
       "price": 950000,
-      "owner": "Fernando_Torrero",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "business",
