@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:08:24.779Z",
+  "updatedAt": "2026-12-02T17:10:44.938Z",
   "properties": [
     {
       "kind": "house",
@@ -3688,7 +3688,7 @@
       "x": 1141.81,
       "y": -1068.6,
       "price": 400000,
-      "owner": "Robbe_Manhattan",
+      "owner": "Alex_Manhattan",
       "owned": true
     },
     {
