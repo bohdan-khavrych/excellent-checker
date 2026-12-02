@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:08:26.910Z",
+  "updatedAt": "2026-12-02T11:06:22.463Z",
   "properties": [
     {
       "kind": "house",
@@ -8888,8 +8888,8 @@
       "x": 1303.6,
       "y": 186.089,
       "price": 34000,
-      "owner": null,
-      "owned": false
+      "owner": "Damian_Velasco",
+      "owned": true
     },
     {
       "kind": "house",
