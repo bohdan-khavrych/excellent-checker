@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:04:28.987Z",
+  "updatedAt": "2026-12-02T19:22:25.087Z",
   "properties": [
     {
       "kind": "house",
@@ -5218,8 +5218,8 @@
       "x": 2458.93,
       "y": 128.262,
       "price": 155000,
-      "owner": null,
-      "owned": false
+      "owner": "Salvador_Ortega",
+      "owned": true
     },
     {
       "kind": "house",
