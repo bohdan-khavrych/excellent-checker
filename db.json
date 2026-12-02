@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:14:25.356Z",
+  "updatedAt": "2026-12-02T11:24:23.489Z",
   "properties": [
     {
       "kind": "house",
@@ -7168,8 +7168,8 @@
       "x": 1419.41,
       "y": 389.579,
       "price": 35000,
-      "owner": "Meliodas_Markowkin",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8918,8 +8918,8 @@
       "x": 1299.18,
       "y": 140.34,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Damian_Velasco",
+      "owned": true
     },
     {
       "kind": "house",
