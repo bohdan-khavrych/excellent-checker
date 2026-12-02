@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:01:19.342Z",
+  "updatedAt": "2026-12-02T17:08:24.779Z",
   "properties": [
     {
       "kind": "house",
@@ -2458,8 +2458,8 @@
       "x": 355.371,
       "y": -1281.02,
       "price": 600000,
-      "owner": "Alex_Manhattan",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
