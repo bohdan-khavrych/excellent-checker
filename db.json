@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:10:40.845Z",
+  "updatedAt": "2026-12-03T21:12:24.132Z",
   "properties": [
     {
       "kind": "house",
@@ -3048,8 +3048,8 @@
       "x": -2623.42,
       "y": -99.2828,
       "price": 380000,
-      "owner": "Battista_Kietzman",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
