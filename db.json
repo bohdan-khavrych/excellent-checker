@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:52:25.111Z",
+  "updatedAt": "2026-12-03T23:01:19.522Z",
   "properties": [
     {
       "kind": "house",
@@ -4188,8 +4188,8 @@
       "x": 2397.6,
       "y": 656.013,
       "price": 524000,
-      "owner": "Max_Verstappen",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
