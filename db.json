@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T03:22:42.449Z",
+  "updatedAt": "2026-12-03T09:16:23.013Z",
   "properties": [
     {
       "kind": "house",
@@ -108,8 +108,8 @@
       "x": 1801.8,
       "y": -2098.94,
       "price": 80000,
-      "owner": null,
-      "owned": false
+      "owner": "Mercedes_Benz",
+      "owned": true
     },
     {
       "kind": "house",
