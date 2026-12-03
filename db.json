@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:44:20.576Z",
+  "updatedAt": "2026-12-03T19:01:33.324Z",
   "properties": [
     {
       "kind": "house",
@@ -168,8 +168,8 @@
       "x": 1667.33,
       "y": -2106.95,
       "price": 110000,
-      "owner": "Daddy_Mallord",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
