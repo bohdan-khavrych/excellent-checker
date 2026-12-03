@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:44:20.323Z",
+  "updatedAt": "2026-12-03T00:01:19.151Z",
   "properties": [
     {
       "kind": "house",
@@ -218,8 +218,8 @@
       "x": 1761.25,
       "y": -2125.43,
       "price": 91000,
-      "owner": "William_Johnsons",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
