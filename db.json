@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:50:48.187Z",
+  "updatedAt": "2026-12-03T16:01:17.653Z",
   "properties": [
     {
       "kind": "house",
@@ -3068,8 +3068,8 @@
       "x": -2621.01,
       "y": -134.773,
       "price": 460000,
-      "owner": "Denys_Puma",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
