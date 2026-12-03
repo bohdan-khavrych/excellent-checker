@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T17:01:19.515Z",
+  "updatedAt": "2026-12-03T17:14:22.836Z",
   "properties": [
     {
       "kind": "house",
@@ -278,8 +278,8 @@
       "x": 2016.2,
       "y": -1716.93,
       "price": 90000,
-      "owner": null,
-      "owned": false
+      "owner": "Machiro_Johnson",
+      "owned": true
     },
     {
       "kind": "house",
