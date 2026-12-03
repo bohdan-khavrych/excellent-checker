@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T17:42:25.362Z",
+  "updatedAt": "2026-12-03T18:01:16.278Z",
   "properties": [
     {
       "kind": "house",
@@ -7148,8 +7148,8 @@
       "x": 1409.22,
       "y": 346.87,
       "price": 32000,
-      "owner": "Terraden_Lendazzo",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
