@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T17:16:27.121Z",
+  "updatedAt": "2026-12-03T17:22:22.440Z",
   "properties": [
     {
       "kind": "house",
@@ -1528,8 +1528,8 @@
       "x": 2152.21,
       "y": -1446.58,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Harman_Louis",
+      "owned": true
     },
     {
       "kind": "house",
