@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:38:27.735Z",
+  "updatedAt": "2026-12-03T20:01:13.287Z",
   "properties": [
     {
       "kind": "house",
@@ -8728,8 +8728,8 @@
       "x": 1030.37,
       "y": 1976.13,
       "price": 475000,
-      "owner": "Jose_Castellano",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
