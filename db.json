@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:16:23.013Z",
+  "updatedAt": "2026-12-03T11:44:21.620Z",
   "properties": [
     {
       "kind": "house",
@@ -418,8 +418,8 @@
       "x": 2307.03,
       "y": -1679.14,
       "price": 80000,
-      "owner": null,
-      "owned": false
+      "owner": "Maksim_Arhipov",
+      "owned": true
     },
     {
       "kind": "house",
