@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:10:56.865Z",
+  "updatedAt": "2026-12-03T17:01:19.515Z",
   "properties": [
     {
       "kind": "house",
@@ -1708,8 +1708,8 @@
       "x": 2229.81,
       "y": -1241.61,
       "price": 150000,
-      "owner": "Feo_Rattray",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
