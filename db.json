@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:22:19.201Z",
+  "updatedAt": "2026-12-03T22:52:25.111Z",
   "properties": [
     {
       "kind": "house",
@@ -1438,8 +1438,8 @@
       "x": 2492.06,
       "y": -1239.01,
       "price": 162000,
-      "owner": "Golden_Vice",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -3928,7 +3928,7 @@
       "x": 648.855,
       "y": -1489.39,
       "price": 950000,
-      "owner": "Massima_Dniprovskiy",
+      "owner": "Golden_Vice",
       "owned": true
     },
     {
