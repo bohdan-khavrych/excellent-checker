@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:01:33.324Z",
+  "updatedAt": "2026-12-03T19:38:27.735Z",
   "properties": [
     {
       "kind": "house",
@@ -588,7 +588,7 @@
       "x": 2413.9,
       "y": -1646.8,
       "price": 78000,
-      "owner": "Roberto_Catton",
+      "owner": "Matteo_Sanchez",
       "owned": true
     },
     {
@@ -2708,8 +2708,8 @@
       "x": 921.894,
       "y": -1803.88,
       "price": 550000,
-      "owner": null,
-      "owned": false
+      "owner": "Francesco_Keemble",
+      "owned": true
     },
     {
       "kind": "house",
