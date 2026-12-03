@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T17:22:22.440Z",
+  "updatedAt": "2026-12-03T17:42:25.362Z",
   "properties": [
     {
       "kind": "house",
@@ -338,8 +338,8 @@
       "x": 2067.58,
       "y": -1643.63,
       "price": 143000,
-      "owner": null,
-      "owned": false
+      "owner": "Rayn_Morgan",
+      "owned": true
     },
     {
       "kind": "house",
