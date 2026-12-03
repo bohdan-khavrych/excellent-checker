@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:12:24.132Z",
+  "updatedAt": "2026-12-03T21:18:24.724Z",
   "properties": [
     {
       "kind": "house",
@@ -1718,8 +1718,8 @@
       "x": 2209.72,
       "y": -1240.23,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "Flatline_Panic",
+      "owned": true
     },
     {
       "kind": "house",
