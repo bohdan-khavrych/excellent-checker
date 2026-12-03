@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:28:21.557Z",
+  "updatedAt": "2026-12-03T21:02:23.800Z",
   "properties": [
     {
       "kind": "house",
@@ -148,8 +148,8 @@
       "x": 1711.7,
       "y": -2101.23,
       "price": 81000,
-      "owner": "Soul_Mate",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2848,8 +2848,8 @@
       "x": -2641.14,
       "y": 935.708,
       "price": 1500000,
-      "owner": "Alex_Adams",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
