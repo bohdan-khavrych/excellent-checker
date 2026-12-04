@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:32:23.893Z",
+  "updatedAt": "2026-12-04T19:24:24.829Z",
   "properties": [
     {
       "kind": "house",
@@ -118,8 +118,8 @@
       "x": 1781.26,
       "y": -2101.28,
       "price": 90000,
-      "owner": null,
-      "owned": false
+      "owner": "El_Capo",
+      "owned": true
     },
     {
       "kind": "house",
