@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:08:20.678Z",
+  "updatedAt": "2026-12-04T14:01:17.578Z",
   "properties": [
     {
       "kind": "house",
@@ -5658,8 +5658,8 @@
       "x": -2074.86,
       "y": -2526.81,
       "price": 39000,
-      "owner": "Simon_Rouch",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
