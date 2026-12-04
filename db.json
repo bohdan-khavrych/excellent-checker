@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:24:22.338Z",
+  "updatedAt": "2026-12-04T18:32:23.893Z",
   "properties": [
     {
       "kind": "house",
@@ -6538,8 +6538,8 @@
       "x": -886.497,
       "y": 1514.17,
       "price": 35000,
-      "owner": null,
-      "owned": false
+      "owner": "Anthony_Ritchie",
+      "owned": true
     },
     {
       "kind": "house",
@@ -10218,7 +10218,7 @@
       "x": 1002.01,
       "y": -936.958,
       "price": 525500,
-      "owner": "Ramon_Descarado",
+      "owner": "Den_Markowkin",
       "owned": true
     },
     {
