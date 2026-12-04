@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:56:21.686Z",
+  "updatedAt": "2026-12-04T11:12:21.623Z",
   "properties": [
     {
       "kind": "house",
@@ -968,8 +968,8 @@
       "x": 2512.74,
       "y": -1027.17,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Mark_Wells",
+      "owned": true
     },
     {
       "kind": "house",
