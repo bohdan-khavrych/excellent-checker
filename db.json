@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T00:20:41.613Z",
+  "updatedAt": "2026-12-04T01:22:01.725Z",
   "properties": [
     {
       "kind": "house",
@@ -5478,8 +5478,8 @@
       "x": 2272.47,
       "y": -118.696,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "William_Walker",
+      "owned": true
     },
     {
       "kind": "house",
