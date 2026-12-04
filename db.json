@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T21:44:21.632Z",
+  "updatedAt": "2026-12-04T23:01:16.862Z",
   "properties": [
     {
       "kind": "house",
@@ -7258,8 +7258,8 @@
       "x": 286.124,
       "y": 41.2482,
       "price": 36000,
-      "owner": "Dmitry_McReary",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
