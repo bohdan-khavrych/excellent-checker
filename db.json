@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:24:24.829Z",
+  "updatedAt": "2026-12-04T20:01:13.187Z",
   "properties": [
     {
       "kind": "house",
@@ -3858,8 +3858,8 @@
       "x": 782.782,
       "y": -1464.58,
       "price": 900000,
-      "owner": "Sam_Murz",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
