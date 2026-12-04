@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:52:22.194Z",
+  "updatedAt": "2026-12-04T16:12:22.564Z",
   "properties": [
     {
       "kind": "house",
@@ -5578,8 +5578,8 @@
       "x": -594.727,
       "y": -1057.11,
       "price": 37000,
-      "owner": null,
-      "owned": false
+      "owner": "Goose_Tatsuki",
+      "owned": true
     },
     {
       "kind": "house",
