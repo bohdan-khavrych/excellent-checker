@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:44:21.196Z",
+  "updatedAt": "2026-12-04T09:48:25.491Z",
   "properties": [
     {
       "kind": "house",
@@ -97,7 +97,7 @@
       "name": null,
       "x": 1893.88,
       "y": -2133.22,
-      "price": 90000,
+      "price": 135000,
       "owner": "Riccardo_Moretti",
       "owned": true
     },
