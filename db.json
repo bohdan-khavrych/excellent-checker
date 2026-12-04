@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:32:24.993Z",
+  "updatedAt": "2026-12-04T15:38:29.087Z",
   "properties": [
     {
       "kind": "house",
@@ -1628,8 +1628,8 @@
       "x": 2190.45,
       "y": -1470.41,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "Karina_Islamova",
+      "owned": true
     },
     {
       "kind": "house",
