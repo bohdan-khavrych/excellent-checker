@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:14:23.176Z",
+  "updatedAt": "2026-12-04T10:56:21.686Z",
   "properties": [
     {
       "kind": "house",
@@ -5498,8 +5498,8 @@
       "x": 2313.86,
       "y": -124.441,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Masya_Frolov",
+      "owned": true
     },
     {
       "kind": "house",
