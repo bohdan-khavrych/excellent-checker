@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:12:22.564Z",
+  "updatedAt": "2026-12-04T18:06:37.839Z",
   "properties": [
     {
       "kind": "house",
@@ -9118,8 +9118,8 @@
       "x": 3395.55,
       "y": -371.772,
       "price": 10000000,
-      "owner": null,
-      "owned": false
+      "owner": "Emrys_Stat",
+      "owned": true
     },
     {
       "kind": "house",
