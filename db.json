@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:56:25.555Z",
+  "updatedAt": "2026-12-04T12:58:24.922Z",
   "properties": [
     {
       "kind": "house",
@@ -7068,8 +7068,8 @@
       "x": 1295.39,
       "y": 174.625,
       "price": 34000,
-      "owner": "Gabriello_Murzella",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
