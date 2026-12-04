@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:54:25.528Z",
+  "updatedAt": "2026-12-04T12:56:25.555Z",
   "properties": [
     {
       "kind": "house",
@@ -488,7 +488,7 @@
       "x": 2409.14,
       "y": -1674.92,
       "price": 89000,
-      "owner": "Fernando_Torrero",
+      "owner": "Stessandro_Lendazzo",
       "owned": true
     },
     {
@@ -7068,8 +7068,8 @@
       "x": 1295.39,
       "y": 174.625,
       "price": 34000,
-      "owner": null,
-      "owned": false
+      "owner": "Gabriello_Murzella",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8908,8 +8908,8 @@
       "x": 1307.29,
       "y": 153.333,
       "price": 38000,
-      "owner": "Damian_Velasco",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
