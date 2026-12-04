@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:01:19.522Z",
+  "updatedAt": "2026-12-04T00:20:41.613Z",
   "properties": [
     {
       "kind": "house",
@@ -7058,8 +7058,8 @@
       "x": 20.5944,
       "y": 948.912,
       "price": 32000,
-      "owner": null,
-      "owned": false
+      "owner": "Arseniy_Petrov",
+      "owned": true
     },
     {
       "kind": "house",
