@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:46:20.023Z",
+  "updatedAt": "2026-12-05T17:01:15.123Z",
   "properties": [
     {
       "kind": "house",
@@ -1798,8 +1798,8 @@
       "x": 2132.12,
       "y": -1280.06,
       "price": 170000,
-      "owner": "Mark_Chudesov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1918,8 +1918,8 @@
       "x": 1939.29,
       "y": -1114.5,
       "price": 180000,
-      "owner": null,
-      "owned": false
+      "owner": "Scrooge_Winchester",
+      "owned": true
     },
     {
       "kind": "house",
