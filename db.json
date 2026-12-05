@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:58:20.290Z",
+  "updatedAt": "2026-12-05T18:01:19.246Z",
   "properties": [
     {
       "kind": "house",
@@ -278,8 +278,8 @@
       "x": 2016.2,
       "y": -1716.93,
       "price": 90000,
-      "owner": "Machiro_Johnson",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -338,8 +338,8 @@
       "x": 2067.58,
       "y": -1643.63,
       "price": 143000,
-      "owner": "Rayn_Morgan",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -478,8 +478,8 @@
       "x": 2384.7,
       "y": -1675.83,
       "price": 110000,
-      "owner": "Tookie_Lonsdale",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1528,8 +1528,8 @@
       "x": 2152.21,
       "y": -1446.58,
       "price": 140000,
-      "owner": "Harman_Louis",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2718,8 +2718,8 @@
       "x": 957.995,
       "y": -1809.15,
       "price": 550000,
-      "owner": "Vasil_Vasilkov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9838,7 +9838,7 @@
       "x": 2097.57,
       "y": 2224.69,
       "price": 214000,
-      "owner": "Tookie_Lonsdale",
+      "owner": "Tony_Hollister",
       "owned": true
     },
     {
