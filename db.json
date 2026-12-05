@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:06:22.839Z",
+  "updatedAt": "2026-12-05T12:48:21.346Z",
   "properties": [
     {
       "kind": "house",
@@ -4458,8 +4458,8 @@
       "x": 2014.06,
       "y": 774.36,
       "price": 780000,
-      "owner": null,
-      "owned": false
+      "owner": "Slava_Kupol",
+      "owned": true
     },
     {
       "kind": "house",
