@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:40:38.461Z",
+  "updatedAt": "2026-12-05T00:01:14.667Z",
   "properties": [
     {
       "kind": "house",
@@ -8028,8 +8028,8 @@
       "x": 2275.82,
       "y": -1785.58,
       "price": 88200,
-      "owner": "Liam_Sterling",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
