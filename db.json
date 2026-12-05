@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:04:23.419Z",
+  "updatedAt": "2026-12-05T22:50:45.035Z",
   "properties": [
     {
       "kind": "house",
@@ -2728,8 +2728,8 @@
       "x": 893.548,
       "y": -1635.7,
       "price": 520000,
-      "owner": null,
-      "owned": false
+      "owner": "Dao_Ogata",
+      "owned": true
     },
     {
       "kind": "house",
