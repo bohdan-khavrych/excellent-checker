@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:48:29.350Z",
+  "updatedAt": "2026-12-05T22:01:07.861Z",
   "properties": [
     {
       "kind": "house",
@@ -6438,8 +6438,8 @@
       "x": -298.367,
       "y": 1115.59,
       "price": 320000,
-      "owner": "Gavrilia_Escobar",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
