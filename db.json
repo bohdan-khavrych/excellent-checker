@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:36:22.087Z",
+  "updatedAt": "2026-12-05T19:01:17.145Z",
   "properties": [
     {
       "kind": "house",
@@ -738,8 +738,8 @@
       "x": 2637.1,
       "y": -1991.68,
       "price": 113000,
-      "owner": "Adam_Vittorio",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -4958,8 +4958,8 @@
       "x": 1596.45,
       "y": 2568.04,
       "price": 1230000,
-      "owner": null,
-      "owned": false
+      "owner": "Frank_Sinatra",
+      "owned": true
     },
     {
       "kind": "house",
