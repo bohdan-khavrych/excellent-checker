@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:34:21.391Z",
+  "updatedAt": "2026-12-05T18:36:22.087Z",
   "properties": [
     {
       "kind": "house",
@@ -2718,8 +2718,8 @@
       "x": 957.995,
       "y": -1809.15,
       "price": 550000,
-      "owner": null,
-      "owned": false
+      "owner": "Vasil_Vasilkov",
+      "owned": true
     },
     {
       "kind": "house",
