@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:36:23.532Z",
+  "updatedAt": "2026-12-05T05:48:26.625Z",
   "properties": [
     {
       "kind": "house",
@@ -48,8 +48,8 @@
       "x": 977.302,
       "y": -771.713,
       "price": 1800000,
-      "owner": "Kirill_Klein",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2348,7 +2348,7 @@
       "x": 700.25,
       "y": -1060.32,
       "price": 1650000,
-      "owner": "Tipo_Murz",
+      "owner": "Kirill_Klein",
       "owned": true
     },
     {
@@ -8818,8 +8818,8 @@
       "x": 1415.83,
       "y": 324.669,
       "price": 39000,
-      "owner": null,
-      "owned": false
+      "owner": "Bagsy_Siegel",
+      "owned": true
     },
     {
       "kind": "house",
