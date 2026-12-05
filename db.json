@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:04:25.438Z",
+  "updatedAt": "2026-12-05T08:50:40.903Z",
   "properties": [
     {
       "kind": "house",
@@ -8938,8 +8938,8 @@
       "x": 3156.14,
       "y": -395.497,
       "price": 10000000,
-      "owner": "Guzman_Castellano",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
