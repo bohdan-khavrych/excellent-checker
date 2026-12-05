@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:28:29.735Z",
+  "updatedAt": "2026-12-05T00:34:34.906Z",
   "properties": [
     {
       "kind": "house",
@@ -8978,8 +8978,8 @@
       "x": 3146.45,
       "y": -297.948,
       "price": 10000000,
-      "owner": null,
-      "owned": false
+      "owner": "Alex_Exsellent",
+      "owned": true
     },
     {
       "kind": "house",
