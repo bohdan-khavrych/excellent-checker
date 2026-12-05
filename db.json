@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:12:29.271Z",
+  "updatedAt": "2026-12-05T21:48:29.350Z",
   "properties": [
     {
       "kind": "house",
@@ -8858,8 +8858,8 @@
       "x": 1475.37,
       "y": 372.727,
       "price": 39000,
-      "owner": null,
-      "owned": false
+      "owner": "Migel_Moldovan",
+      "owned": true
     },
     {
       "kind": "house",
