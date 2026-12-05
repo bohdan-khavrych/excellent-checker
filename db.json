@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:01:15.549Z",
+  "updatedAt": "2026-12-05T05:36:23.532Z",
   "properties": [
     {
       "kind": "house",
@@ -48,8 +48,8 @@
       "x": 977.302,
       "y": -771.713,
       "price": 1800000,
-      "owner": null,
-      "owned": false
+      "owner": "Kirill_Klein",
+      "owned": true
     },
     {
       "kind": "house",
