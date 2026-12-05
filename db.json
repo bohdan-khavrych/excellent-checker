@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:58:21.921Z",
+  "updatedAt": "2026-12-05T09:12:19.452Z",
   "properties": [
     {
       "kind": "house",
@@ -1438,8 +1438,8 @@
       "x": 2492.06,
       "y": -1239.01,
       "price": 162000,
-      "owner": null,
-      "owned": false
+      "owner": "Han_Twerrta",
+      "owned": true
     },
     {
       "kind": "house",
