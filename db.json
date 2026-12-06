@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:18:22.087Z",
+  "updatedAt": "2026-12-06T17:22:19.646Z",
   "properties": [
     {
       "kind": "house",
@@ -1518,8 +1518,8 @@
       "x": 2146.78,
       "y": -1470.51,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Rokezo_Hokage",
+      "owned": true
     },
     {
       "kind": "house",
