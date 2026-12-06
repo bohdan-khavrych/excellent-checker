@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:38:19.967Z",
+  "updatedAt": "2026-12-06T19:42:21.810Z",
   "properties": [
     {
       "kind": "house",
@@ -1998,8 +1998,8 @@
       "x": 2108.85,
       "y": -1000.76,
       "price": 160000,
-      "owner": null,
-      "owned": false
+      "owner": "Dima_Bamberg",
+      "owned": true
     },
     {
       "kind": "house",
