@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:16:27.987Z",
+  "updatedAt": "2026-12-06T17:18:22.087Z",
   "properties": [
     {
       "kind": "house",
@@ -1648,8 +1648,8 @@
       "x": 2243.43,
       "y": -1397.22,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "William_Flame",
+      "owned": true
     },
     {
       "kind": "house",
