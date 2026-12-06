@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:58:29.636Z",
+  "updatedAt": "2026-12-06T18:01:10.824Z",
   "properties": [
     {
       "kind": "house",
@@ -748,8 +748,8 @@
       "x": 2635.46,
       "y": -2012.69,
       "price": 113000,
-      "owner": "Carlo_Oddi",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
