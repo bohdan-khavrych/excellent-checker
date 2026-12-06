@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:36:22.290Z",
+  "updatedAt": "2026-12-06T18:38:22.093Z",
   "properties": [
     {
       "kind": "house",
@@ -698,8 +698,8 @@
       "x": 2464.95,
       "y": -1995.77,
       "price": 103000,
-      "owner": null,
-      "owned": false
+      "owner": "Elon_Christmas",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6798,7 +6798,7 @@
       "x": -1427.05,
       "y": 2171.32,
       "price": 36000,
-      "owner": "Alex_Cobra",
+      "owner": "Tupac_Shakur",
       "owned": true
     },
     {
