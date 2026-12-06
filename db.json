@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:01:09.960Z",
+  "updatedAt": "2026-12-06T19:02:20.957Z",
   "properties": [
     {
       "kind": "house",
@@ -6538,8 +6538,8 @@
       "x": -886.497,
       "y": 1514.17,
       "price": 35000,
-      "owner": "Anthony_Ritchie",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
