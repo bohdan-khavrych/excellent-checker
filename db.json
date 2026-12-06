@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:22:20.590Z",
+  "updatedAt": "2026-12-06T20:50:43.947Z",
   "properties": [
     {
       "kind": "house",
@@ -1798,8 +1798,8 @@
       "x": 2132.12,
       "y": -1280.06,
       "price": 170000,
-      "owner": null,
-      "owned": false
+      "owner": "Richard_Moris",
+      "owned": true
     },
     {
       "kind": "house",
