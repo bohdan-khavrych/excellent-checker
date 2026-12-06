@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:40:38.982Z",
+  "updatedAt": "2026-12-06T09:02:20.903Z",
   "properties": [
     {
       "kind": "house",
@@ -238,8 +238,8 @@
       "x": 1804.21,
       "y": -2124.9,
       "price": 92000,
-      "owner": "Ichiro_Fallen",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
