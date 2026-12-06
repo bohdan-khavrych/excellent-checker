@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:10:36.017Z",
+  "updatedAt": "2026-12-06T17:16:27.987Z",
   "properties": [
     {
       "kind": "house",
@@ -1658,8 +1658,8 @@
       "x": 2256.54,
       "y": -1397.23,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "Paul_Hall",
+      "owned": true
     },
     {
       "kind": "house",
