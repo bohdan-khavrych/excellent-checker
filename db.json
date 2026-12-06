@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:18:32.070Z",
+  "updatedAt": "2026-12-06T18:20:44.917Z",
   "properties": [
     {
       "kind": "house",
@@ -338,8 +338,8 @@
       "x": 2067.58,
       "y": -1643.63,
       "price": 143000,
-      "owner": null,
-      "owned": false
+      "owner": "Ethan_Braven",
+      "owned": true
     },
     {
       "kind": "house",
