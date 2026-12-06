@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:01:10.239Z",
+  "updatedAt": "2026-12-06T13:16:24.256Z",
   "properties": [
     {
       "kind": "house",
@@ -7368,8 +7368,8 @@
       "x": 768.363,
       "y": -503.54,
       "price": 214000,
-      "owner": null,
-      "owned": false
+      "owner": "Nicklas_Nordentoft",
+      "owned": true
     },
     {
       "kind": "house",
