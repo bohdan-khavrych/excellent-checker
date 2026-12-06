@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:42:21.810Z",
+  "updatedAt": "2026-12-06T19:50:43.052Z",
   "properties": [
     {
       "kind": "house",
@@ -6778,8 +6778,8 @@
       "x": -1827.15,
       "y": 2042.36,
       "price": 45000,
-      "owner": null,
-      "owned": false
+      "owner": "Lucas_DeRenzo",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8848,8 +8848,8 @@
       "x": 1469.65,
       "y": 351.502,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Lucas_DeRenzo",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8868,8 +8868,8 @@
       "x": 1488.61,
       "y": 360.907,
       "price": 35000,
-      "owner": null,
-      "owned": false
+      "owner": "Lucas_DeRenzo",
+      "owned": true
     },
     {
       "kind": "house",
