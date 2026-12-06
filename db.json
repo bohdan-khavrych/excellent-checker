@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:52:23.644Z",
+  "updatedAt": "2026-12-06T17:58:29.636Z",
   "properties": [
     {
       "kind": "house",
@@ -10538,8 +10538,8 @@
       "x": -2420.14,
       "y": 969.829,
       "price": 950000,
-      "owner": null,
-      "owned": false
+      "owner": "Maksym_Medow",
+      "owned": true
     },
     {
       "kind": "business",
