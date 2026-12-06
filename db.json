@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:30:59.395Z",
+  "updatedAt": "2026-12-06T19:38:19.967Z",
   "properties": [
     {
       "kind": "house",
@@ -1668,8 +1668,8 @@
       "x": 2232.5,
       "y": -1469.37,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "Otto_Swarovski",
+      "owned": true
     },
     {
       "kind": "house",
