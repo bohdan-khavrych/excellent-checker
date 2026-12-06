@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:22:23.468Z",
+  "updatedAt": "2026-12-06T23:40:37.666Z",
   "properties": [
     {
       "kind": "house",
@@ -1928,8 +1928,8 @@
       "x": 1921.31,
       "y": -1115.28,
       "price": 150000,
-      "owner": null,
-      "owned": false
+      "owner": "Armando_Samurai",
+      "owned": true
     },
     {
       "kind": "house",
