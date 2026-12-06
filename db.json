@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:44:21.353Z",
+  "updatedAt": "2026-12-06T15:46:23.112Z",
   "properties": [
     {
       "kind": "house",
@@ -6498,8 +6498,8 @@
       "x": -258.334,
       "y": 1043.8,
       "price": 300000,
-      "owner": null,
-      "owned": false
+      "owner": "Jefferson_Ganze",
+      "owned": true
     },
     {
       "kind": "house",
