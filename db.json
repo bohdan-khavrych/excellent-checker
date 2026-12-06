@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:44:20.706Z",
+  "updatedAt": "2026-12-06T18:50:38.615Z",
   "properties": [
     {
       "kind": "house",
@@ -7188,8 +7188,8 @@
       "x": 758.839,
       "y": 375.017,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Aristar_Gaymer",
+      "owned": true
     },
     {
       "kind": "house",
@@ -9248,7 +9248,7 @@
       "x": 2424.29,
       "y": -1742.73,
       "price": 840000,
-      "owner": "Alex_Cobra",
+      "owner": "Tupac_Shakur",
       "owned": true
     },
     {
