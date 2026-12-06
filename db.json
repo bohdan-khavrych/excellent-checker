@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T10:20:44.867Z",
+  "updatedAt": "2026-12-06T10:40:35.453Z",
   "properties": [
     {
       "kind": "house",
@@ -6308,8 +6308,8 @@
       "x": 2049.77,
       "y": 2763.96,
       "price": 1230000,
-      "owner": "Leonardo_Restrero",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
