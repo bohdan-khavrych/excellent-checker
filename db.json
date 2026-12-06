@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:50:43.052Z",
+  "updatedAt": "2026-12-06T20:22:20.590Z",
   "properties": [
     {
       "kind": "house",
@@ -9128,8 +9128,8 @@
       "x": 3339.86,
       "y": -377.266,
       "price": 10000000,
-      "owner": null,
-      "owned": false
+      "owner": "Omon_Vasquez",
+      "owned": true
     },
     {
       "kind": "house",
