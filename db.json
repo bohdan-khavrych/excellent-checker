@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:34:23.316Z",
+  "updatedAt": "2026-12-06T15:44:21.353Z",
   "properties": [
     {
       "kind": "house",
@@ -238,8 +238,8 @@
       "x": 1804.21,
       "y": -2124.9,
       "price": 92000,
-      "owner": null,
-      "owned": false
+      "owner": "Skakura_Leet",
+      "owned": true
     },
     {
       "kind": "house",
