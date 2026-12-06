@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:02:32.938Z",
+  "updatedAt": "2026-12-06T11:36:20.548Z",
   "properties": [
     {
       "kind": "house",
@@ -2458,8 +2458,8 @@
       "x": 355.371,
       "y": -1281.02,
       "price": 600000,
-      "owner": null,
-      "owned": false
+      "owner": "Slava_Miller",
+      "owned": true
     },
     {
       "kind": "house",
