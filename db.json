@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:01:14.436Z",
+  "updatedAt": "2026-12-07T07:01:15.973Z",
   "properties": [
     {
       "kind": "house",
@@ -7278,8 +7278,8 @@
       "x": 342.534,
       "y": 62.7402,
       "price": 36000,
-      "owner": "Patrick_Star",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
