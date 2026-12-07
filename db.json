@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:18:23.495Z",
+  "updatedAt": "2026-12-07T16:22:24.895Z",
   "properties": [
     {
       "kind": "house",
@@ -1618,8 +1618,8 @@
       "x": 2191.13,
       "y": -1455.77,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "Joe_Peach",
+      "owned": true
     },
     {
       "kind": "house",
