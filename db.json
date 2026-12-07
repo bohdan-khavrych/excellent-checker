@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:40:37.666Z",
+  "updatedAt": "2026-12-07T00:01:12.692Z",
   "properties": [
     {
       "kind": "house",
@@ -1388,8 +1388,8 @@
       "x": 2433.94,
       "y": -1320.66,
       "price": 220000,
-      "owner": null,
-      "owned": false
+      "owner": "Bruno_Luccheze",
+      "owned": true
     },
     {
       "kind": "house",
