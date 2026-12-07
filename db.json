@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:08:22.095Z",
+  "updatedAt": "2026-12-07T19:10:41.741Z",
   "properties": [
     {
       "kind": "house",
@@ -1418,8 +1418,8 @@
       "x": 2433.62,
       "y": -1275.09,
       "price": 145000,
-      "owner": null,
-      "owned": false
+      "owner": "Anthony_Simmons",
+      "owned": true
     },
     {
       "kind": "house",
