@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:32:19.920Z",
+  "updatedAt": "2026-12-07T11:01:26.917Z",
   "properties": [
     {
       "kind": "house",
@@ -2168,8 +2168,8 @@
       "x": 2513.34,
       "y": -28.3808,
       "price": 193000,
-      "owner": "Alexander_Petrovich",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -10338,7 +10338,7 @@
       "x": -1329.98,
       "y": 2674.91,
       "price": 525500,
-      "owner": "Alexander_Petrovich",
+      "owner": "Damian_Velasco",
       "owned": true
     },
     {
