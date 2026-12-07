@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:34:23.206Z",
+  "updatedAt": "2026-12-07T17:12:20.987Z",
   "properties": [
     {
       "kind": "house",
@@ -1638,8 +1638,8 @@
       "x": 2230.46,
       "y": -1397.23,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "Alexander_Petrovich",
+      "owned": true
     },
     {
       "kind": "house",
