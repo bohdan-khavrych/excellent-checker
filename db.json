@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:14:20.691Z",
+  "updatedAt": "2026-12-07T23:20:41.323Z",
   "properties": [
     {
       "kind": "house",
@@ -3838,8 +3838,8 @@
       "x": 652.662,
       "y": -1694,
       "price": 600000,
-      "owner": null,
-      "owned": false
+      "owner": "Gucci_Bloods",
+      "owned": true
     },
     {
       "kind": "house",
