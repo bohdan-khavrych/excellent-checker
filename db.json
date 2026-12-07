@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:01:14.182Z",
+  "updatedAt": "2026-12-07T08:34:20.348Z",
   "properties": [
     {
       "kind": "house",
@@ -7258,8 +7258,8 @@
       "x": 286.124,
       "y": 41.2482,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Ezekiel_Whitmore",
+      "owned": true
     },
     {
       "kind": "house",
