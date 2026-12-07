@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:40:41.900Z",
+  "updatedAt": "2026-12-07T12:24:22.965Z",
   "properties": [
     {
       "kind": "house",
@@ -2508,7 +2508,7 @@
       "x": 848.106,
       "y": -745.622,
       "price": 1100000,
-      "owner": "Jordan_Stewart",
+      "owner": "Sato_Watanabe",
       "owned": true
     },
     {
@@ -7278,8 +7278,8 @@
       "x": 342.534,
       "y": 62.7402,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Pavlik_West",
+      "owned": true
     },
     {
       "kind": "house",
@@ -10348,7 +10348,7 @@
       "x": -1476.56,
       "y": 1859.91,
       "price": 525500,
-      "owner": "Jordan_Stewart",
+      "owner": "Sato_Watanabe",
       "owned": true
     },
     {
