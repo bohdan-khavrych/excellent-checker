@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:31:01.942Z",
+  "updatedAt": "2026-12-07T22:18:23.704Z",
   "properties": [
     {
       "kind": "house",
@@ -7198,8 +7198,8 @@
       "x": 805.377,
       "y": 358.444,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Bob_Tea",
+      "owned": true
     },
     {
       "kind": "house",
