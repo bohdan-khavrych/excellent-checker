@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:12:21.307Z",
+  "updatedAt": "2026-12-07T23:14:20.691Z",
   "properties": [
     {
       "kind": "house",
@@ -6548,8 +6548,8 @@
       "x": -906.372,
       "y": 1514.82,
       "price": 32000,
-      "owner": null,
-      "owned": false
+      "owner": "Robert_Zaharov",
+      "owned": true
     },
     {
       "kind": "house",
