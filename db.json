@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:04:21.375Z",
+  "updatedAt": "2026-12-07T16:06:22.323Z",
   "properties": [
     {
       "kind": "house",
@@ -1628,8 +1628,8 @@
       "x": 2190.45,
       "y": -1470.41,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "George_Floyd",
+      "owned": true
     },
     {
       "kind": "house",
