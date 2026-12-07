@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:44:21.742Z",
+  "updatedAt": "2026-12-07T14:01:17.557Z",
   "properties": [
     {
       "kind": "house",
@@ -6698,8 +6698,8 @@
       "x": -91.1863,
       "y": -1592.48,
       "price": 38000,
-      "owner": "Max_Stivenson",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
