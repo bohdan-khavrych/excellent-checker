@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:06:21.507Z",
+  "updatedAt": "2026-12-07T10:28:02.722Z",
   "properties": [
     {
       "kind": "house",
@@ -6568,8 +6568,8 @@
       "x": -881.763,
       "y": 1531.76,
       "price": 35000,
-      "owner": null,
-      "owned": false
+      "owner": "Ernesto_Badman",
+      "owned": true
     },
     {
       "kind": "house",
