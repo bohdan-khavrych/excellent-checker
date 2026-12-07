@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:14:20.874Z",
+  "updatedAt": "2026-12-07T08:01:14.182Z",
   "properties": [
     {
       "kind": "house",
@@ -3798,8 +3798,8 @@
       "x": 769.197,
       "y": -1745.93,
       "price": 600000,
-      "owner": "Michael_Freeman",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
