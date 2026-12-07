@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:04:22.579Z",
+  "updatedAt": "2026-12-07T10:06:21.507Z",
   "properties": [
     {
       "kind": "house",
@@ -3048,8 +3048,8 @@
       "x": -2623.42,
       "y": -99.2828,
       "price": 380000,
-      "owner": null,
-      "owned": false
+      "owner": "Svetloyar_Gnilozubov",
+      "owned": true
     },
     {
       "kind": "house",
