@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:20:41.323Z",
+  "updatedAt": "2026-12-07T23:28:20.822Z",
   "properties": [
     {
       "kind": "house",
@@ -108,8 +108,8 @@
       "x": 1801.8,
       "y": -2098.94,
       "price": 80000,
-      "owner": null,
-      "owned": false
+      "owner": "Grant_Rockfeller",
+      "owned": true
     },
     {
       "kind": "house",
