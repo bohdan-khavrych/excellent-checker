@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:24:20.921Z",
+  "updatedAt": "2026-12-07T16:04:21.375Z",
   "properties": [
     {
       "kind": "house",
@@ -4258,8 +4258,8 @@
       "x": 2396.96,
       "y": 690.418,
       "price": 780000,
-      "owner": null,
-      "owned": false
+      "owner": "Jacke_Biennale",
+      "owned": true
     },
     {
       "kind": "house",
