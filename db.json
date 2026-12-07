@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:34:13.663Z",
+  "updatedAt": "2026-12-07T19:50:44.412Z",
   "properties": [
     {
       "kind": "house",
@@ -1718,8 +1718,8 @@
       "x": 2209.72,
       "y": -1240.23,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "Armando_Malevich",
+      "owned": true
     },
     {
       "kind": "house",
