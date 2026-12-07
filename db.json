@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:54:31.304Z",
+  "updatedAt": "2026-12-07T18:01:22.605Z",
   "properties": [
     {
       "kind": "house",
@@ -7228,8 +7228,8 @@
       "x": 748.133,
       "y": 257.174,
       "price": 36000,
-      "owner": "Andre_Trayce",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
