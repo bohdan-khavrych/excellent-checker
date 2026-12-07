@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:16:23.692Z",
+  "updatedAt": "2026-12-07T16:18:23.495Z",
   "properties": [
     {
       "kind": "house",
@@ -5818,8 +5818,8 @@
       "x": -1670.26,
       "y": 2546.04,
       "price": 46120,
-      "owner": null,
-      "owned": false
+      "owner": "Ufa_Mck",
+      "owned": true
     },
     {
       "kind": "house",
