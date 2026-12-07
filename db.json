@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:36:25.127Z",
+  "updatedAt": "2026-12-07T21:10:41.117Z",
   "properties": [
     {
       "kind": "house",
@@ -5018,8 +5018,8 @@
       "x": 1554.61,
       "y": 2610.39,
       "price": 540000,
-      "owner": null,
-      "owned": false
+      "owner": "Leon_Hamilton",
+      "owned": true
     },
     {
       "kind": "house",
