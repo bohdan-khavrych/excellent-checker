@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:12:33.385Z",
+  "updatedAt": "2026-12-07T19:08:22.095Z",
   "properties": [
     {
       "kind": "house",
@@ -7078,8 +7078,8 @@
       "x": 1283.35,
       "y": 158.463,
       "price": 32000,
-      "owner": null,
-      "owned": false
+      "owner": "Alex_Pozitivny",
+      "owned": true
     },
     {
       "kind": "house",
