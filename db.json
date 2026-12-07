@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:28:02.722Z",
+  "updatedAt": "2026-12-07T10:32:19.920Z",
   "properties": [
     {
       "kind": "house",
@@ -1088,8 +1088,8 @@
       "x": 2373.96,
       "y": -1138.93,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Bimba_Bibo",
+      "owned": true
     },
     {
       "kind": "house",
