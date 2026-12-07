@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:12:20.987Z",
+  "updatedAt": "2026-12-07T17:54:31.304Z",
   "properties": [
     {
       "kind": "house",
@@ -2738,8 +2738,8 @@
       "x": 865.147,
       "y": -1633.85,
       "price": 520000,
-      "owner": null,
-      "owned": false
+      "owner": "Laura_Lopes",
+      "owned": true
     },
     {
       "kind": "house",
