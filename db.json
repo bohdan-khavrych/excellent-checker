@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:32:21.276Z",
+  "updatedAt": "2026-12-07T22:40:42.498Z",
   "properties": [
     {
       "kind": "house",
@@ -7128,8 +7128,8 @@
       "x": 1435.03,
       "y": 334.95,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Dmitry_Savchuk",
+      "owned": true
     },
     {
       "kind": "house",
