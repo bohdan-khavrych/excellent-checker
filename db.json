@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:18:23.704Z",
+  "updatedAt": "2026-12-07T22:32:21.276Z",
   "properties": [
     {
       "kind": "house",
@@ -5348,8 +5348,8 @@
       "x": -2224.23,
       "y": -2482.41,
       "price": 150000,
-      "owner": null,
-      "owned": false
+      "owner": "Taras_Miller",
+      "owned": true
     },
     {
       "kind": "house",
