@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:01:32.178Z",
+  "updatedAt": "2026-12-08T14:02:34.140Z",
   "properties": [
     {
       "kind": "house",
@@ -7978,8 +7978,8 @@
       "x": 2359.91,
       "y": -1795.95,
       "price": 91000,
-      "owner": "Edward_Tornero",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
