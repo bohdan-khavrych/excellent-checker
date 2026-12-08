@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:16:21.800Z",
+  "updatedAt": "2026-12-08T06:34:21.206Z",
   "properties": [
     {
       "kind": "house",
@@ -4458,8 +4458,8 @@
       "x": 2014.06,
       "y": 774.36,
       "price": 780000,
-      "owner": "Vitto_Virsetti",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
