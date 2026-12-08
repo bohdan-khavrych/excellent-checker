@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:40:40.732Z",
+  "updatedAt": "2026-12-08T12:44:21.642Z",
   "properties": [
     {
       "kind": "house",
@@ -8728,8 +8728,8 @@
       "x": 1030.37,
       "y": 1976.13,
       "price": 475000,
-      "owner": null,
-      "owned": false
+      "owner": "Emanuel_Martinez",
+      "owned": true
     },
     {
       "kind": "house",
