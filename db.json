@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:40:45.146Z",
+  "updatedAt": "2026-12-08T16:01:16.632Z",
   "properties": [
     {
       "kind": "house",
@@ -3588,8 +3588,8 @@
       "x": -2549.27,
       "y": 1145.76,
       "price": 480000,
-      "owner": "Ray_Merrimen",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6498,8 +6498,8 @@
       "x": -258.334,
       "y": 1043.8,
       "price": 300000,
-      "owner": "Jefferson_Ganze",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
