@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:34:21.206Z",
+  "updatedAt": "2026-12-08T07:44:22.270Z",
   "properties": [
     {
       "kind": "house",
@@ -7268,8 +7268,8 @@
       "x": 309.216,
       "y": 44.4058,
       "price": 37000,
-      "owner": null,
-      "owned": false
+      "owner": "Teiro_Biennale",
+      "owned": true
     },
     {
       "kind": "house",
