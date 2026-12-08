@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:01:21.098Z",
+  "updatedAt": "2026-12-08T17:02:20.680Z",
   "properties": [
     {
       "kind": "house",
@@ -7208,8 +7208,8 @@
       "x": 746.463,
       "y": 305.027,
       "price": 34000,
-      "owner": "Lucky_Aher",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
