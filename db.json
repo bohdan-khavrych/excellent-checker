@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:26:20.190Z",
+  "updatedAt": "2026-12-08T19:02:22.381Z",
   "properties": [
     {
       "kind": "house",
@@ -278,8 +278,8 @@
       "x": 2016.2,
       "y": -1716.93,
       "price": 90000,
-      "owner": "Maxim_Shooter",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -688,8 +688,8 @@
       "x": 2483.44,
       "y": -1995.35,
       "price": 116000,
-      "owner": "Jikos_Faster",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
