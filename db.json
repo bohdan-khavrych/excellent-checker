@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:28:32.124Z",
+  "updatedAt": "2026-12-08T21:36:23.130Z",
   "properties": [
     {
       "kind": "house",
@@ -2008,8 +2008,8 @@
       "x": 2045.16,
       "y": -965.83,
       "price": 150000,
-      "owner": null,
-      "owned": false
+      "owner": "Arturio_Cano",
+      "owned": true
     },
     {
       "kind": "house",
