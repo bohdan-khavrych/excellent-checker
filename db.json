@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:50:40.670Z",
+  "updatedAt": "2026-12-08T09:01:15.733Z",
   "properties": [
     {
       "kind": "house",
@@ -5828,8 +5828,8 @@
       "x": -1669.86,
       "y": 2597.97,
       "price": 46000,
-      "owner": "Andrew_Wakedon",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
