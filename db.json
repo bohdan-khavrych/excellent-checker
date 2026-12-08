@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:28:20.751Z",
+  "updatedAt": "2026-12-08T19:48:22.088Z",
   "properties": [
     {
       "kind": "house",
@@ -278,8 +278,8 @@
       "x": 2016.2,
       "y": -1716.93,
       "price": 90000,
-      "owner": null,
-      "owned": false
+      "owner": "Karry_Solance",
+      "owned": true
     },
     {
       "kind": "house",
