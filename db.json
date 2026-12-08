@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:01:15.733Z",
+  "updatedAt": "2026-12-08T10:20:39.533Z",
   "properties": [
     {
       "kind": "house",
@@ -7268,8 +7268,8 @@
       "x": 309.216,
       "y": 44.4058,
       "price": 37000,
-      "owner": null,
-      "owned": false
+      "owner": "Tim_Evans",
+      "owned": true
     },
     {
       "kind": "house",
