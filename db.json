@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:10:41.550Z",
+  "updatedAt": "2026-12-08T17:56:24.414Z",
   "properties": [
     {
       "kind": "house",
@@ -6658,8 +6658,8 @@
       "x": -658.418,
       "y": 1447.11,
       "price": 32000,
-      "owner": "Angel_Black",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
