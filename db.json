@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:18:20.945Z",
+  "updatedAt": "2026-12-08T23:04:21.918Z",
   "properties": [
     {
       "kind": "house",
@@ -9098,8 +9098,8 @@
       "x": 3390.73,
       "y": -323.002,
       "price": 10000000,
-      "owner": null,
-      "owned": false
+      "owner": "Carl_Kennedy",
+      "owned": true
     },
     {
       "kind": "house",
