@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:56:29.478Z",
+  "updatedAt": "2026-12-08T03:44:22.592Z",
   "properties": [
     {
       "kind": "house",
@@ -7268,8 +7268,8 @@
       "x": 309.216,
       "y": 44.4058,
       "price": 37000,
-      "owner": null,
-      "owned": false
+      "owner": "Scream_Deathbringer",
+      "owned": true
     },
     {
       "kind": "house",
