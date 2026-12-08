@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:20:53.037Z",
+  "updatedAt": "2026-12-08T21:28:32.124Z",
   "properties": [
     {
       "kind": "house",
@@ -1758,8 +1758,8 @@
       "x": 2110.89,
       "y": -1244.39,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Daisuke_Watanabe",
+      "owned": true
     },
     {
       "kind": "house",
