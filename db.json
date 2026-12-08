@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:01:16.632Z",
+  "updatedAt": "2026-12-08T16:40:43.109Z",
   "properties": [
     {
       "kind": "house",
@@ -1178,8 +1178,8 @@
       "x": 2440.56,
       "y": -1057.33,
       "price": 100000,
-      "owner": null,
-      "owned": false
+      "owner": "Marcos_Saiz",
+      "owned": true
     },
     {
       "kind": "house",
