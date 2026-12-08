@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:56:24.414Z",
+  "updatedAt": "2026-12-08T18:01:24.917Z",
   "properties": [
     {
       "kind": "house",
@@ -1518,8 +1518,8 @@
       "x": 2146.78,
       "y": -1470.51,
       "price": 140000,
-      "owner": "Rokezo_Hokage",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9088,8 +9088,8 @@
       "x": 3385.86,
       "y": -274.251,
       "price": 10000000,
-      "owner": null,
-      "owned": false
+      "owner": "Angel_Black",
+      "owned": true
     },
     {
       "kind": "house",
@@ -10268,7 +10268,7 @@
       "x": 2207.77,
       "y": 2473.21,
       "price": 525500,
-      "owner": "Atlas_Marshall",
+      "owner": "Alex_Cobra",
       "owned": true
     },
     {
