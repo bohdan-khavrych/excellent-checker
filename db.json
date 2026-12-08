@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:02:22.199Z",
+  "updatedAt": "2026-12-08T06:16:21.800Z",
   "properties": [
     {
       "kind": "house",
@@ -8058,8 +8058,8 @@
       "x": 2368.45,
       "y": 1642.59,
       "price": 60000,
-      "owner": null,
-      "owned": false
+      "owner": "Pablo_West",
+      "owned": true
     },
     {
       "kind": "house",
