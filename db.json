@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:02:34.140Z",
+  "updatedAt": "2026-12-08T14:38:23.058Z",
   "properties": [
     {
       "kind": "house",
@@ -8948,8 +8948,8 @@
       "x": 3212.2,
       "y": -390.046,
       "price": 10000000,
-      "owner": "Roberto_Green",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
