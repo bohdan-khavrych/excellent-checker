@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:06:22.124Z",
+  "updatedAt": "2026-12-08T21:20:53.037Z",
   "properties": [
     {
       "kind": "house",
@@ -5438,8 +5438,8 @@
       "x": 2324.46,
       "y": 162.369,
       "price": 225000,
-      "owner": null,
-      "owned": false
+      "owner": "Armando_Guerrero",
+      "owned": true
     },
     {
       "kind": "house",
