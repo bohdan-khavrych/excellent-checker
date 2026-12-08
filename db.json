@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:48:22.088Z",
+  "updatedAt": "2026-12-08T20:01:18.535Z",
   "properties": [
     {
       "kind": "house",
@@ -6638,8 +6638,8 @@
       "x": -636.528,
       "y": 1446.85,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Hadson_Mason",
+      "owned": true
     },
     {
       "kind": "house",
