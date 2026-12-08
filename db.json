@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:02:22.381Z",
+  "updatedAt": "2026-12-08T19:10:39.918Z",
   "properties": [
     {
       "kind": "house",
@@ -8878,8 +8878,8 @@
       "x": 1300.43,
       "y": 193.273,
       "price": 36000,
-      "owner": "Frank_Castle",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
