@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:52:30.238Z",
+  "updatedAt": "2026-12-09T21:02:23.821Z",
   "properties": [
     {
       "kind": "house",
@@ -6578,8 +6578,8 @@
       "x": -905.749,
       "y": 1542.87,
       "price": 36000,
-      "owner": "Sasha_Tesla",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
