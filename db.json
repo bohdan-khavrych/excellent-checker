@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:38:21.997Z",
+  "updatedAt": "2026-12-09T15:02:31.610Z",
   "properties": [
     {
       "kind": "house",
@@ -218,8 +218,8 @@
       "x": 1761.25,
       "y": -2125.43,
       "price": 121000,
-      "owner": null,
-      "owned": false
+      "owner": "Jack_Grilish",
+      "owned": true
     },
     {
       "kind": "house",
