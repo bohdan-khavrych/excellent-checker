@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:02:31.610Z",
+  "updatedAt": "2026-12-09T16:06:24.428Z",
   "properties": [
     {
       "kind": "house",
@@ -3778,8 +3778,8 @@
       "x": 797.265,
       "y": -1729.4,
       "price": 450000,
-      "owner": null,
-      "owned": false
+      "owner": "Pack_Pie",
+      "owned": true
     },
     {
       "kind": "house",
