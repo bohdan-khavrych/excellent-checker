@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:30:59.003Z",
+  "updatedAt": "2026-12-09T19:46:22.055Z",
   "properties": [
     {
       "kind": "house",
@@ -468,7 +468,7 @@
       "x": 2368.44,
       "y": -1675.34,
       "price": 98000,
-      "owner": "Armando_Nostra",
+      "owner": "Daniel_Dominguez",
       "owned": true
     },
     {
