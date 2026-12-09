@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:54:36.456Z",
+  "updatedAt": "2026-12-09T21:56:28.495Z",
   "properties": [
     {
       "kind": "house",
@@ -2098,7 +2098,7 @@
       "x": 1540.44,
       "y": -851.304,
       "price": 1400000,
-      "owner": "Omon_Vasquez",
+      "owner": "Glock_Ventura",
       "owned": true
     },
     {
@@ -9128,7 +9128,7 @@
       "x": 3339.86,
       "y": -377.266,
       "price": 10000000,
-      "owner": "Omon_Vasquez",
+      "owner": "Glock_Ventura",
       "owned": true
     },
     {
@@ -9328,7 +9328,7 @@
       "x": 1368.84,
       "y": -1279.84,
       "price": 1450000,
-      "owner": "Omon_Vasquez",
+      "owner": "Glock_Ventura",
       "owned": true
     },
     {
@@ -9558,7 +9558,7 @@
       "x": -2624.76,
       "y": 1412.72,
       "price": 1150000,
-      "owner": "Omon_Vasquez",
+      "owner": "Glock_Ventura",
       "owned": true
     },
     {
