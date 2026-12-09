@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:10:38.393Z",
+  "updatedAt": "2026-12-09T22:26:20.816Z",
   "properties": [
     {
       "kind": "house",
@@ -9108,8 +9108,8 @@
       "x": 3334.44,
       "y": -328.53,
       "price": 10000000,
-      "owner": null,
-      "owned": false
+      "owner": "Katana_Ventura",
+      "owned": true
     },
     {
       "kind": "house",
