@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:34:20.120Z",
+  "updatedAt": "2026-12-09T11:28:24.506Z",
   "properties": [
     {
       "kind": "house",
@@ -1768,8 +1768,8 @@
       "x": 2090.66,
       "y": -1235.17,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Michael_Kalasso",
+      "owned": true
     },
     {
       "kind": "house",
