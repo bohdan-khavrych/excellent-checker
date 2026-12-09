@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:01:15.024Z",
+  "updatedAt": "2026-12-09T07:34:25.881Z",
   "properties": [
     {
       "kind": "house",
@@ -4008,8 +4008,8 @@
       "x": 1030.36,
       "y": 1876.43,
       "price": 470000,
-      "owner": null,
-      "owned": false
+      "owner": "Diego_Riggs",
+      "owned": true
     },
     {
       "kind": "house",
