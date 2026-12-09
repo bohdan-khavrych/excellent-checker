@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:48:23.802Z",
+  "updatedAt": "2026-12-09T13:08:21.244Z",
   "properties": [
     {
       "kind": "house",
@@ -4688,8 +4688,8 @@
       "x": -2690.46,
       "y": -152.788,
       "price": 800000,
-      "owner": null,
-      "owned": false
+      "owner": "Jordan_Belford",
+      "owned": true
     },
     {
       "kind": "house",
