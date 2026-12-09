@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:28:24.506Z",
+  "updatedAt": "2026-12-09T12:31:13.786Z",
   "properties": [
     {
       "kind": "house",
@@ -6278,8 +6278,8 @@
       "x": 1998.75,
       "y": 2721.81,
       "price": 390000,
-      "owner": null,
-      "owned": false
+      "owner": "Alexandr_Ziemer",
+      "owned": true
     },
     {
       "kind": "house",
