@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:46:21.852Z",
+  "updatedAt": "2026-12-09T06:48:23.126Z",
   "properties": [
     {
       "kind": "house",
@@ -217,7 +217,7 @@
       "name": null,
       "x": 1761.25,
       "y": -2125.43,
-      "price": 12100,
+      "price": 121000,
       "owner": null,
       "owned": false
     },
@@ -237,7 +237,7 @@
       "name": null,
       "x": 1804.21,
       "y": -2124.9,
-      "price": 12200,
+      "price": 122000,
       "owner": "Skakura_Leet",
       "owned": true
     },
@@ -527,7 +527,7 @@
       "name": null,
       "x": 2523.25,
       "y": -1679.46,
-      "price": 110000,
+      "price": 141000,
       "owner": "Saul_Goodman",
       "owned": true
     },
@@ -7937,7 +7937,7 @@
       "name": null,
       "x": 2284.59,
       "y": -1906.54,
-      "price": 80000,
+      "price": 175000,
       "owner": "Borellia_Burgdorferi",
       "owned": true
     },
@@ -7947,7 +7947,7 @@
       "name": null,
       "x": 2261.33,
       "y": -1906.69,
-      "price": 83000,
+      "price": 173000,
       "owner": null,
       "owned": false
     },
@@ -7957,7 +7957,7 @@
       "name": null,
       "x": 2237.96,
       "y": -1906.76,
-      "price": 82300,
+      "price": 173400,
       "owner": null,
       "owned": false
     },
