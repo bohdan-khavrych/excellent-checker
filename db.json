@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:30:59.780Z",
+  "updatedAt": "2026-12-09T10:34:20.120Z",
   "properties": [
     {
       "kind": "house",
@@ -4518,8 +4518,8 @@
       "x": 1465.13,
       "y": 1920.04,
       "price": 406000,
-      "owner": null,
-      "owned": false
+      "owner": "Federico_Gattuso",
+      "owned": true
     },
     {
       "kind": "house",
