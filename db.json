@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:02:23.821Z",
+  "updatedAt": "2026-12-09T21:54:36.456Z",
   "properties": [
     {
       "kind": "house",
@@ -48,7 +48,7 @@
       "x": 977.302,
       "y": -771.713,
       "price": 1800000,
-      "owner": "Fernando_Florenzo",
+      "owner": "Cruz_Ventura",
       "owned": true
     },
     {
@@ -2618,7 +2618,7 @@
       "x": 207,
       "y": -1769,
       "price": 1410000,
-      "owner": "Fernando_Florenzo",
+      "owner": "Cruz_Ventura",
       "owned": true
     },
     {
@@ -2628,7 +2628,7 @@
       "x": 168.398,
       "y": -1768.41,
       "price": 1570000,
-      "owner": "Carl_Kennedy",
+      "owner": "Nice_Ventura",
       "owned": true
     },
     {
@@ -2878,7 +2878,7 @@
       "x": 1068.43,
       "y": -1081.43,
       "price": 450000,
-      "owner": "Carl_Kennedy",
+      "owner": "Nice_Ventura",
       "owned": true
     },
     {
@@ -4038,7 +4038,7 @@
       "x": -2112.42,
       "y": 795.746,
       "price": 305000,
-      "owner": "Sergio_Vasquez",
+      "owner": "Ice_Ventura",
       "owned": true
     },
     {
@@ -4138,7 +4138,7 @@
       "x": 2449.05,
       "y": 689.874,
       "price": 760000,
-      "owner": "Fernando_Florenzo",
+      "owner": "Cruz_Ventura",
       "owned": true
     },
     {
@@ -9098,7 +9098,7 @@
       "x": 3390.73,
       "y": -323.002,
       "price": 10000000,
-      "owner": "Carl_Kennedy",
+      "owner": "Nice_Ventura",
       "owned": true
     },
     {
@@ -9118,7 +9118,7 @@
       "x": 3395.55,
       "y": -371.772,
       "price": 10000000,
-      "owner": "Emrys_Stat",
+      "owner": "Ace_Ventura",
       "owned": true
     },
     {
@@ -9458,7 +9458,7 @@
       "x": 279.586,
       "y": -1435.4,
       "price": 650000,
-      "owner": "Emrys_Stat",
+      "owner": "Ace_Ventura",
       "owned": true
     },
     {
@@ -9498,7 +9498,7 @@
       "x": 1398.66,
       "y": -1881.77,
       "price": 700000,
-      "owner": "Fernando_Florenzo",
+      "owner": "Cruz_Ventura",
       "owned": true
     },
     {
@@ -9908,7 +9908,7 @@
       "x": 2333.2,
       "y": 61.5414,
       "price": 935000,
-      "owner": "Fernando_Florenzo",
+      "owner": "Cruz_Ventura",
       "owned": true
     },
     {
@@ -10388,7 +10388,7 @@
       "x": -2242.5,
       "y": -2563.53,
       "price": 525500,
-      "owner": "Fernando_Florenzo",
+      "owner": "Cruz_Ventura",
       "owned": true
     },
     {
@@ -10468,7 +10468,7 @@
       "x": 2085.25,
       "y": 2486.23,
       "price": 3000000,
-      "owner": "Sergio_Vasquez",
+      "owner": "Ice_Ventura",
       "owned": true
     },
     {
@@ -10478,7 +10478,7 @@
       "x": 2628.04,
       "y": 2349.3,
       "price": 2500000,
-      "owner": "Sergio_Vasquez",
+      "owner": "Ice_Ventura",
       "owned": true
     },
     {
