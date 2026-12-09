@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:06:24.428Z",
+  "updatedAt": "2026-12-09T16:34:26.036Z",
   "properties": [
     {
       "kind": "house",
@@ -8048,8 +8048,8 @@
       "x": 2373.45,
       "y": 1642.6,
       "price": 60000,
-      "owner": null,
-      "owned": false
+      "owner": "Ken_Nakano",
+      "owned": true
     },
     {
       "kind": "house",
