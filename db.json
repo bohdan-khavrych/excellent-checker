@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:44:21.626Z",
+  "updatedAt": "2026-12-09T05:01:16.470Z",
   "properties": [
     {
       "kind": "house",
@@ -6948,8 +6948,8 @@
       "x": -152.473,
       "y": 881.84,
       "price": 36000,
-      "owner": "Hal_Gibson",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
