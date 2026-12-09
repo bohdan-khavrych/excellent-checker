@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:02:25.310Z",
+  "updatedAt": "2026-12-09T03:44:21.626Z",
   "properties": [
     {
       "kind": "house",
@@ -2008,8 +2008,8 @@
       "x": 2045.16,
       "y": -965.83,
       "price": 150000,
-      "owner": null,
-      "owned": false
+      "owner": "Kayode_Wayne",
+      "owned": true
     },
     {
       "kind": "house",
