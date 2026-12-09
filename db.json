@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:02:22.309Z",
+  "updatedAt": "2026-12-09T18:10:49.016Z",
   "properties": [
     {
       "kind": "house",
@@ -1198,8 +1198,8 @@
       "x": 2370.1,
       "y": -1034.56,
       "price": 60000,
-      "owner": null,
-      "owned": false
+      "owner": "Emilio_Garcia",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1208,8 +1208,8 @@
       "x": 2335.19,
       "y": -1045.99,
       "price": 70000,
-      "owner": null,
-      "owned": false
+      "owner": "Vortex_Tendie",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5548,7 +5548,7 @@
       "x": 2270.48,
       "y": -7.5124,
       "price": 142000,
-      "owner": "Salvador_Ortega",
+      "owner": "Donny_Donowitz",
       "owned": true
     },
     {
