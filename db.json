@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:38:24.628Z",
+  "updatedAt": "2026-12-10T14:40:59.267Z",
   "properties": [
     {
       "kind": "house",
@@ -4088,8 +4088,8 @@
       "x": 2398.14,
       "y": 736.096,
       "price": 780000,
-      "owner": null,
-      "owned": false
+      "owner": "Ben_Bert",
+      "owned": true
     },
     {
       "kind": "house",
