@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:38:20.553Z",
+  "updatedAt": "2026-12-10T12:52:23.728Z",
   "properties": [
     {
       "kind": "house",
@@ -6268,8 +6268,8 @@
       "x": 1969.86,
       "y": 2721.99,
       "price": 405000,
-      "owner": null,
-      "owned": false
+      "owner": "Axel_Black",
+      "owned": true
     },
     {
       "kind": "house",
