@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:34:24.995Z",
+  "updatedAt": "2026-12-10T20:54:24.043Z",
   "properties": [
     {
       "kind": "house",
@@ -2438,7 +2438,7 @@
       "x": 432.226,
       "y": -1253.88,
       "price": 700000,
-      "owner": "Ace_Ventura",
+      "owner": "Robbe_Manhattan",
       "owned": true
     },
     {
@@ -3688,8 +3688,8 @@
       "x": 1141.81,
       "y": -1068.6,
       "price": 400000,
-      "owner": "Alex_Manhattan",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
