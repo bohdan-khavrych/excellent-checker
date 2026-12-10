@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:01:16.190Z",
+  "updatedAt": "2026-12-10T00:06:37.453Z",
   "properties": [
     {
       "kind": "house",
@@ -5218,7 +5218,7 @@
       "x": 2458.93,
       "y": 128.262,
       "price": 155000,
-      "owner": "Salvador_Ortega",
+      "owner": "Ben_Bert",
       "owned": true
     },
     {
