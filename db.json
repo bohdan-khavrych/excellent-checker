@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:54:25.969Z",
+  "updatedAt": "2026-12-10T18:01:16.990Z",
   "properties": [
     {
       "kind": "house",
@@ -1588,8 +1588,8 @@
       "x": 2185.08,
       "y": -1363.72,
       "price": 135000,
-      "owner": null,
-      "owned": false
+      "owner": "Edward_Norton",
+      "owned": true
     },
     {
       "kind": "house",
