@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:08:20.427Z",
+  "updatedAt": "2026-12-10T21:14:23.467Z",
   "properties": [
     {
       "kind": "house",
@@ -48,8 +48,8 @@
       "x": 977.302,
       "y": -771.713,
       "price": 1800000,
-      "owner": "Cruz_Ventura",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
