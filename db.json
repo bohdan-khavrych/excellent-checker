@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:14:26.572Z",
+  "updatedAt": "2026-12-10T10:50:44.582Z",
   "properties": [
     {
       "kind": "house",
@@ -2008,8 +2008,8 @@
       "x": 2045.16,
       "y": -965.83,
       "price": 150000,
-      "owner": "Kayode_Wayne",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2498,7 +2498,7 @@
       "x": 808.297,
       "y": -759.437,
       "price": 2050000,
-      "owner": "Sergio_Murz",
+      "owner": "Hitori_Bocchi",
       "owned": true
     },
     {
