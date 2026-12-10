@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:01:17.830Z",
+  "updatedAt": "2026-12-10T11:12:23.888Z",
   "properties": [
     {
       "kind": "house",
@@ -148,8 +148,8 @@
       "x": 1711.7,
       "y": -2101.23,
       "price": 81000,
-      "owner": null,
-      "owned": false
+      "owner": "Alonso_Barroso",
+      "owned": true
     },
     {
       "kind": "house",
