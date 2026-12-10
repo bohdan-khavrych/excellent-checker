@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:01:25.324Z",
+  "updatedAt": "2026-12-10T16:01:20.621Z",
   "properties": [
     {
       "kind": "house",
@@ -4118,8 +4118,8 @@
       "x": 2258.24,
       "y": 655.922,
       "price": 780000,
-      "owner": "Luciano_Barzini",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6858,8 +6858,8 @@
       "x": -232.284,
       "y": 2807.7,
       "price": 38000,
-      "owner": null,
-      "owned": false
+      "owner": "Nicolas_Bells",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8178,8 +8178,8 @@
       "x": -2129.52,
       "y": 895.007,
       "price": 180000,
-      "owner": "Nikita_Kondratenko",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
