@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:38:20.222Z",
+  "updatedAt": "2026-12-10T21:44:21.455Z",
   "properties": [
     {
       "kind": "house",
@@ -6328,8 +6328,8 @@
       "x": 2018.62,
       "y": 2766.68,
       "price": 1150000,
-      "owner": "Surity_Cesaro",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
