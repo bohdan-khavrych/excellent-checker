@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:40:42.580Z",
+  "updatedAt": "2026-12-10T10:01:15.542Z",
   "properties": [
     {
       "kind": "house",
@@ -5488,8 +5488,8 @@
       "x": 2293.82,
       "y": -124.224,
       "price": 132000,
-      "owner": "Dread_Statham",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
