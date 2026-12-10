@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:08:31.548Z",
+  "updatedAt": "2026-12-10T18:16:25.232Z",
   "properties": [
     {
       "kind": "house",
@@ -3828,8 +3828,8 @@
       "x": 653.24,
       "y": -1619.93,
       "price": 600000,
-      "owner": null,
-      "owned": false
+      "owner": "Edward_Hicks",
+      "owned": true
     },
     {
       "kind": "house",
