@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:18:22.601Z",
+  "updatedAt": "2026-12-10T16:31:04.255Z",
   "properties": [
     {
       "kind": "house",
@@ -7958,8 +7958,8 @@
       "x": 2237.96,
       "y": -1906.76,
       "price": 173400,
-      "owner": null,
-      "owned": false
+      "owner": "Adolf_Hitler",
+      "owned": true
     },
     {
       "kind": "house",
