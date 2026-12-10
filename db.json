@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:50:44.582Z",
+  "updatedAt": "2026-12-10T11:01:17.830Z",
   "properties": [
     {
       "kind": "house",
@@ -2308,8 +2308,8 @@
       "x": 923.912,
       "y": -853.377,
       "price": 1360000,
-      "owner": "Jame_Cameron",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
