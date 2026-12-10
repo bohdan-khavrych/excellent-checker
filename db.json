@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:10:47.896Z",
+  "updatedAt": "2026-12-10T19:12:21.071Z",
   "properties": [
     {
       "kind": "house",
@@ -928,8 +928,8 @@
       "x": 2579.55,
       "y": -1033.21,
       "price": 120000,
-      "owner": null,
-      "owned": false
+      "owner": "Rebecca_Good",
+      "owned": true
     },
     {
       "kind": "house",
