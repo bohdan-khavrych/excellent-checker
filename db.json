@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:20:48.856Z",
+  "updatedAt": "2026-12-10T20:31:10.760Z",
   "properties": [
     {
       "kind": "house",
@@ -2438,7 +2438,7 @@
       "x": 432.226,
       "y": -1253.88,
       "price": 700000,
-      "owner": "Robbe_Manhattan",
+      "owner": "Ace_Ventura",
       "owned": true
     },
     {
@@ -3418,8 +3418,8 @@
       "x": -2018.55,
       "y": 849.231,
       "price": 370000,
-      "owner": null,
-      "owned": false
+      "owner": "James_Morrison",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4858,8 +4858,8 @@
       "x": 1325.54,
       "y": 2567.93,
       "price": 980000,
-      "owner": null,
-      "owned": false
+      "owner": "Eduardo_McCallister",
+      "owned": true
     },
     {
       "kind": "house",
