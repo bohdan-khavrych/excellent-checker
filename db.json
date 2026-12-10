@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:01:19.275Z",
+  "updatedAt": "2026-12-10T19:04:22.273Z",
   "properties": [
     {
       "kind": "house",
@@ -1538,8 +1538,8 @@
       "x": 2149.84,
       "y": -1433.84,
       "price": 130000,
-      "owner": "Alexey_Morozov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
