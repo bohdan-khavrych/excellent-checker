@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:14:21.658Z",
+  "updatedAt": "2026-12-10T16:18:22.601Z",
   "properties": [
     {
       "kind": "house",
@@ -6838,8 +6838,8 @@
       "x": -257.987,
       "y": 2782.9,
       "price": 32000,
-      "owner": null,
-      "owned": false
+      "owner": "Allie_Bells",
+      "owned": true
     },
     {
       "kind": "house",
