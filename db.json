@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:02:23.014Z",
+  "updatedAt": "2026-12-10T00:01:16.190Z",
   "properties": [
     {
       "kind": "house",
@@ -108,8 +108,8 @@
       "x": 1801.8,
       "y": -2098.94,
       "price": 80000,
-      "owner": "Grant_Rockfeller",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6548,8 +6548,8 @@
       "x": -906.372,
       "y": 1514.82,
       "price": 32000,
-      "owner": "Robert_Zaharov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
