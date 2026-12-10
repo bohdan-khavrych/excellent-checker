@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:31:10.760Z",
+  "updatedAt": "2026-12-10T20:34:24.995Z",
   "properties": [
     {
       "kind": "house",
@@ -2588,7 +2588,7 @@
       "x": 497.556,
       "y": -1095.07,
       "price": 1800000,
-      "owner": "Che_Guevara",
+      "owner": "Robbe_Manhattan",
       "owned": true
     },
     {
@@ -7388,7 +7388,7 @@
       "x": 795.269,
       "y": -506.218,
       "price": 198000,
-      "owner": "Robbe_Manhattan",
+      "owner": "Che_Guevara",
       "owned": true
     },
     {
