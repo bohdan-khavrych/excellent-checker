@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:34:23.504Z",
+  "updatedAt": "2026-12-10T05:22:20.973Z",
   "properties": [
     {
       "kind": "house",
@@ -4328,8 +4328,8 @@
       "x": 2177.28,
       "y": 690.575,
       "price": 810000,
-      "owner": null,
-      "owned": false
+      "owner": "Eito_Ito",
+      "owned": true
     },
     {
       "kind": "house",
