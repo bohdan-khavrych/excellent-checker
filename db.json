@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:04:22.783Z",
+  "updatedAt": "2026-12-10T12:38:20.553Z",
   "properties": [
     {
       "kind": "house",
@@ -4188,8 +4188,8 @@
       "x": 2397.6,
       "y": 656.013,
       "price": 524000,
-      "owner": null,
-      "owned": false
+      "owner": "Hayden_Jesus",
+      "owned": true
     },
     {
       "kind": "house",
