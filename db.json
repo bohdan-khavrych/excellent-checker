@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:40:38.860Z",
+  "updatedAt": "2026-12-11T16:02:24.187Z",
   "properties": [
     {
       "kind": "house",
@@ -4148,8 +4148,8 @@
       "x": 2450.23,
       "y": 662.618,
       "price": 760000,
-      "owner": "Luciano_Barzini",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -4158,8 +4158,8 @@
       "x": 2317.75,
       "y": 656.034,
       "price": 780000,
-      "owner": "Luciano_Barzini",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
