@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:51:44.928Z",
+  "updatedAt": "2026-12-11T20:01:12.208Z",
   "properties": [
     {
       "kind": "house",
@@ -1488,8 +1488,8 @@
       "x": 2002.49,
       "y": -1594.14,
       "price": 160000,
-      "owner": "Fernando_Visconte",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
