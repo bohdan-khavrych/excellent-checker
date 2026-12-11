@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:16:24.431Z",
+  "updatedAt": "2026-12-11T11:28:27.815Z",
   "properties": [
     {
       "kind": "house",
@@ -10751,6 +10751,5 @@
       "owner": "Tyler_Pernyl",
       "owned": true
     }
-  ],
-  "fetchFailing": true
+  ]
 }
