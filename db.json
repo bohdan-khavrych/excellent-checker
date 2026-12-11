@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:48:31.563Z",
+  "updatedAt": "2026-12-11T21:28:24.409Z",
   "properties": [
     {
       "kind": "house",
@@ -6928,8 +6928,8 @@
       "x": -121.185,
       "y": 857.596,
       "price": 35000,
-      "owner": null,
-      "owned": false
+      "owner": "Salvador_Lendazzo",
+      "owned": true
     },
     {
       "kind": "house",
