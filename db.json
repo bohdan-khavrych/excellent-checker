@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:14:20.945Z",
+  "updatedAt": "2026-12-11T06:02:22.377Z",
   "properties": [
     {
       "kind": "house",
@@ -1838,8 +1838,8 @@
       "x": 2100.84,
       "y": -1321.87,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Ris_Verbridge",
+      "owned": true
     },
     {
       "kind": "house",
