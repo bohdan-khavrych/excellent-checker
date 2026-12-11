@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:58:22.350Z",
+  "updatedAt": "2026-12-11T18:28:29.445Z",
   "properties": [
     {
       "kind": "house",
@@ -6458,8 +6458,8 @@
       "x": -258.31,
       "y": 1151.12,
       "price": 340000,
-      "owner": null,
-      "owned": false
+      "owner": "Emilio_Garcia",
+      "owned": true
     },
     {
       "kind": "house",
