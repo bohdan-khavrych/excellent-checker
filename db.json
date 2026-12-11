@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T22:30:57.773Z",
+  "updatedAt": "2026-12-11T23:04:21.891Z",
   "properties": [
     {
       "kind": "house",
@@ -378,8 +378,8 @@
       "x": 2067.09,
       "y": -1731.56,
       "price": 90000,
-      "owner": null,
-      "owned": false
+      "owner": "Dima_Pensil",
+      "owned": true
     },
     {
       "kind": "house",
