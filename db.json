@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T18:28:29.445Z",
+  "updatedAt": "2026-12-11T18:54:21.557Z",
   "properties": [
     {
       "kind": "house",
@@ -4568,8 +4568,8 @@
       "x": -2791.79,
       "y": 212.492,
       "price": 900000,
-      "owner": null,
-      "owned": false
+      "owner": "Joseph_Cortez",
+      "owned": true
     },
     {
       "kind": "house",
