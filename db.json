@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:01:15.125Z",
+  "updatedAt": "2026-12-11T08:58:20.794Z",
   "properties": [
     {
       "kind": "house",
@@ -288,8 +288,8 @@
       "x": 2018.23,
       "y": -1703.16,
       "price": 190000,
-      "owner": null,
-      "owned": false
+      "owner": "Leoj_Bang",
+      "owned": true
     },
     {
       "kind": "house",
