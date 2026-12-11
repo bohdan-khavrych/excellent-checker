@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:06:24.572Z",
+  "updatedAt": "2026-12-11T17:01:21.275Z",
   "properties": [
     {
       "kind": "house",
@@ -2898,7 +2898,7 @@
       "x": 2438.79,
       "y": -54.951,
       "price": 169000,
-      "owner": "Kane_Stewart",
+      "owner": "Gabriel_Martell",
       "owned": true
     },
     {
@@ -3658,8 +3658,8 @@
       "x": 1242.27,
       "y": -1100.58,
       "price": 400000,
-      "owner": "Ronald_Fletcher",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -10258,8 +10258,8 @@
       "x": -1608.86,
       "y": -2715.52,
       "price": 525500,
-      "owner": "Sergio_Capone",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "business",
