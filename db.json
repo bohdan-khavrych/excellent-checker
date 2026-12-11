@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:54:23.669Z",
+  "updatedAt": "2026-12-11T01:14:20.945Z",
   "properties": [
     {
       "kind": "house",
@@ -998,8 +998,8 @@
       "x": 2526.1,
       "y": -1060.73,
       "price": 111000,
-      "owner": null,
-      "owned": false
+      "owner": "Samuel_Maybach",
+      "owned": true
     },
     {
       "kind": "house",
