@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:01:21.358Z",
+  "updatedAt": "2026-12-11T08:01:15.125Z",
   "properties": [
     {
       "kind": "house",
@@ -288,8 +288,8 @@
       "x": 2018.23,
       "y": -1703.16,
       "price": 190000,
-      "owner": "Aaron_Vips",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -10108,7 +10108,7 @@
       "x": 1273.53,
       "y": -1802.01,
       "price": 5500000,
-      "owner": "Aaron_Vips",
+      "owner": "Fernando_Torrero",
       "owned": true
     },
     {
