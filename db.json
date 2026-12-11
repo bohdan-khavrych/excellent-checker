@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:46:22.406Z",
+  "updatedAt": "2026-12-11T14:58:20.947Z",
   "properties": [
     {
       "kind": "house",
@@ -8828,8 +8828,8 @@
       "x": 1403.2,
       "y": 333.893,
       "price": 34000,
-      "owner": null,
-      "owned": false
+      "owner": "Antonio_Andolini",
+      "owned": true
     },
     {
       "kind": "house",
