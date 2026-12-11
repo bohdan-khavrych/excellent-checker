@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T18:54:21.557Z",
+  "updatedAt": "2026-12-11T19:01:14.868Z",
   "properties": [
     {
       "kind": "house",
@@ -2028,8 +2028,8 @@
       "x": 2023.02,
       "y": -1052.95,
       "price": 140000,
-      "owner": "Tony_Star",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
