@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:46:21.861Z",
+  "updatedAt": "2026-12-11T20:48:31.563Z",
   "properties": [
     {
       "kind": "house",
@@ -378,8 +378,8 @@
       "x": 2067.09,
       "y": -1731.56,
       "price": 90000,
-      "owner": "Sean_Heartless",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
