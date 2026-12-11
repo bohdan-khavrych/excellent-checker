@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:16:22.920Z",
+  "updatedAt": "2026-12-11T17:28:20.871Z",
   "properties": [
     {
       "kind": "house",
@@ -7948,8 +7948,8 @@
       "x": 2261.33,
       "y": -1906.69,
       "price": 173000,
-      "owner": null,
-      "owned": false
+      "owner": "Gameland_Developer",
+      "owned": true
     },
     {
       "kind": "house",
