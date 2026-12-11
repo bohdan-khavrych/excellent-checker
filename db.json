@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:02:22.377Z",
+  "updatedAt": "2026-12-11T06:54:20.250Z",
   "properties": [
     {
       "kind": "house",
@@ -8178,8 +8178,8 @@
       "x": -2129.52,
       "y": 895.007,
       "price": 180000,
-      "owner": null,
-      "owned": false
+      "owner": "Benito_Apache",
+      "owned": true
     },
     {
       "kind": "house",
