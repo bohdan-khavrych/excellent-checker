@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:04:23.374Z",
+  "updatedAt": "2026-12-12T18:06:29.373Z",
   "properties": [
     {
       "kind": "house",
@@ -7738,8 +7738,8 @@
       "x": 1542.46,
       "y": 1996.42,
       "price": 50000,
-      "owner": null,
-      "owned": false
+      "owner": "Kate_Kelly",
+      "owned": true
     },
     {
       "kind": "house",
