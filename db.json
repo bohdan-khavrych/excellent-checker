@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:10:44.786Z",
+  "updatedAt": "2026-12-12T18:20:43.452Z",
   "properties": [
     {
       "kind": "house",
@@ -788,7 +788,7 @@
       "x": 2851.89,
       "y": -1365.91,
       "price": 550000,
-      "owner": "Carolina_Ventura",
+      "owner": "Evelina_Visconti",
       "owned": true
     },
     {
@@ -2598,7 +2598,7 @@
       "x": 315.85,
       "y": -1769.43,
       "price": 1500000,
-      "owner": "Carolina_Ventura",
+      "owner": "Evelina_Visconti",
       "owned": true
     },
     {
@@ -9968,7 +9968,7 @@
       "x": 1072.14,
       "y": -1354.01,
       "price": 1100000,
-      "owner": "Carolina_Ventura",
+      "owner": "Evelina_Visconti",
       "owned": true
     },
     {
