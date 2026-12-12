@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:44:21.760Z",
+  "updatedAt": "2026-12-12T21:50:39.874Z",
   "properties": [
     {
       "kind": "house",
@@ -6028,8 +6028,8 @@
       "x": 1929.4,
       "y": 742.528,
       "price": 180000,
-      "owner": null,
-      "owned": false
+      "owner": "Fill_Dgozaf",
+      "owned": true
     },
     {
       "kind": "house",
