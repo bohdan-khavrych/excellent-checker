@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:04:21.891Z",
+  "updatedAt": "2026-12-12T02:08:20.926Z",
   "properties": [
     {
       "kind": "house",
@@ -5658,8 +5658,8 @@
       "x": -2074.86,
       "y": -2526.81,
       "price": 39000,
-      "owner": null,
-      "owned": false
+      "owner": "Jack_Guerro",
+      "owned": true
     },
     {
       "kind": "house",
