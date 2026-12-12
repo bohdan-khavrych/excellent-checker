@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:20:43.452Z",
+  "updatedAt": "2026-12-12T19:14:21.429Z",
   "properties": [
     {
       "kind": "house",
@@ -988,8 +988,8 @@
       "x": 2499.75,
       "y": -1065.74,
       "price": 110000,
-      "owner": null,
-      "owned": false
+      "owner": "Cecil_Quarts",
+      "owned": true
     },
     {
       "kind": "house",
