@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:06:21.045Z",
+  "updatedAt": "2026-12-12T17:02:27.341Z",
   "properties": [
     {
       "kind": "house",
@@ -4748,8 +4748,8 @@
       "x": 984.978,
       "y": 2343.63,
       "price": 430000,
-      "owner": "Franco_Bainsizo",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
