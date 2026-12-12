@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:02:23.545Z",
+  "updatedAt": "2026-12-12T20:08:22.760Z",
   "properties": [
     {
       "kind": "house",
@@ -5218,8 +5218,8 @@
       "x": 2458.93,
       "y": 128.262,
       "price": 155000,
-      "owner": null,
-      "owned": false
+      "owner": "Gabriel_Martell",
+      "owned": true
     },
     {
       "kind": "house",
