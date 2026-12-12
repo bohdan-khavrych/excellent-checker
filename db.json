@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:28:22.581Z",
+  "updatedAt": "2026-12-12T21:44:21.760Z",
   "properties": [
     {
       "kind": "house",
@@ -1678,8 +1678,8 @@
       "x": 2247.61,
       "y": -1469.35,
       "price": 130000,
-      "owner": "Cesare_Corleone",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
