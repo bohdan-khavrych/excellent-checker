@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:08:33.413Z",
+  "updatedAt": "2026-12-12T08:40:38.858Z",
   "properties": [
     {
       "kind": "house",
@@ -5958,8 +5958,8 @@
       "x": -1491.5,
       "y": 2685.77,
       "price": 52700,
-      "owner": null,
-      "owned": false
+      "owner": "Tipo_Murz",
+      "owned": true
     },
     {
       "kind": "house",
