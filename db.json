@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:10:38.674Z",
+  "updatedAt": "2026-12-12T15:20:51.949Z",
   "properties": [
     {
       "kind": "house",
@@ -1848,8 +1848,8 @@
       "x": 2093.97,
       "y": -1122.67,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Russalim_VeLanse",
+      "owned": true
     },
     {
       "kind": "house",
