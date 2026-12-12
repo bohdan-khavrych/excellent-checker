@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:52:28.662Z",
+  "updatedAt": "2026-12-12T20:02:23.545Z",
   "properties": [
     {
       "kind": "house",
@@ -5218,8 +5218,8 @@
       "x": 2458.93,
       "y": 128.262,
       "price": 155000,
-      "owner": "Ben_Berty",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8878,8 +8878,8 @@
       "x": 1300.43,
       "y": 193.273,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Matteo_Caffrey",
+      "owned": true
     },
     {
       "kind": "house",
