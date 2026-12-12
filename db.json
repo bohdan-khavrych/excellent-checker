@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:16:29.286Z",
+  "updatedAt": "2026-12-12T20:28:22.581Z",
   "properties": [
     {
       "kind": "house",
@@ -1308,8 +1308,8 @@
       "x": 2499.41,
       "y": -947.009,
       "price": 100000,
-      "owner": null,
-      "owned": false
+      "owner": "Prince_Presley",
+      "owned": true
     },
     {
       "kind": "house",
