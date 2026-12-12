@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:44:17.338Z",
+  "updatedAt": "2026-12-12T19:52:28.662Z",
   "properties": [
     {
       "kind": "house",
@@ -108,8 +108,8 @@
       "x": 1801.8,
       "y": -2098.94,
       "price": 80000,
-      "owner": null,
-      "owned": false
+      "owner": "Caspar_Luger",
+      "owned": true
     },
     {
       "kind": "house",
