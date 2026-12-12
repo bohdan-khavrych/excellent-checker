@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:36:21.443Z",
+  "updatedAt": "2026-12-12T18:01:16.058Z",
   "properties": [
     {
       "kind": "house",
@@ -208,8 +208,8 @@
       "x": 1734.69,
       "y": -2130.34,
       "price": 79000,
-      "owner": "Alex_Orlovskin",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
