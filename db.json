@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:20:51.949Z",
+  "updatedAt": "2026-12-12T15:24:22.063Z",
   "properties": [
     {
       "kind": "house",
@@ -4768,8 +4768,8 @@
       "x": 1223.33,
       "y": 2616.86,
       "price": 1200000,
-      "owner": null,
-      "owned": false
+      "owner": "Neville_Fernandez",
+      "owned": true
     },
     {
       "kind": "house",
