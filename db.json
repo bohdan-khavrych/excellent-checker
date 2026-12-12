@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:01:12.642Z",
+  "updatedAt": "2026-12-12T15:06:28.606Z",
   "properties": [
     {
       "kind": "house",
@@ -6058,8 +6058,8 @@
       "x": 1915.91,
       "y": 742.618,
       "price": 180000,
-      "owner": null,
-      "owned": false
+      "owner": "Dima_Chepa",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7168,8 +7168,8 @@
       "x": 1419.41,
       "y": 389.579,
       "price": 35000,
-      "owner": "Akiyama_Arishima",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
