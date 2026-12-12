@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:40:38.858Z",
+  "updatedAt": "2026-12-12T10:01:13.084Z",
   "properties": [
     {
       "kind": "house",
@@ -8928,8 +8928,8 @@
       "x": 1294.51,
       "y": 157.643,
       "price": 37000,
-      "owner": "Evgeniy_Almazov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
