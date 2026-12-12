@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:22:20.722Z",
+  "updatedAt": "2026-12-12T15:01:12.642Z",
   "properties": [
     {
       "kind": "house",
@@ -1978,8 +1978,8 @@
       "x": 2218.72,
       "y": -1031.68,
       "price": 160000,
-      "owner": "Sowtix_Magosky",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
