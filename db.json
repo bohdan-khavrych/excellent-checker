@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:08:22.760Z",
+  "updatedAt": "2026-12-12T20:16:29.286Z",
   "properties": [
     {
       "kind": "house",
@@ -7238,8 +7238,8 @@
       "x": 723.64,
       "y": 269.611,
       "price": 37000,
-      "owner": null,
-      "owned": false
+      "owner": "Hutch_Dano",
+      "owned": true
     },
     {
       "kind": "house",
