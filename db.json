@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:08:27.967Z",
+  "updatedAt": "2026-12-12T15:10:38.674Z",
   "properties": [
     {
       "kind": "house",
@@ -2308,8 +2308,8 @@
       "x": 923.912,
       "y": -853.377,
       "price": 1360000,
-      "owner": null,
-      "owned": false
+      "owner": "Martin_Hollyday",
+      "owned": true
     },
     {
       "kind": "house",
