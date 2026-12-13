@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:01:13.547Z",
+  "updatedAt": "2026-12-13T04:31:07.215Z",
   "properties": [
     {
       "kind": "house",
@@ -4938,7 +4938,7 @@
       "x": 1551.49,
       "y": 2567.69,
       "price": 1230000,
-      "owner": "Fernando_Torrero",
+      "owner": "Fernando_Cobra",
       "owned": true
     },
     {
@@ -9358,7 +9358,7 @@
       "x": 1081.15,
       "y": -1696.8,
       "price": 1100000,
-      "owner": "Fernando_Torrero",
+      "owner": "Fernando_Cobra",
       "owned": true
     },
     {
@@ -10108,7 +10108,7 @@
       "x": 1273.53,
       "y": -1802.01,
       "price": 5500000,
-      "owner": "Fernando_Torrero",
+      "owner": "Fernando_Cobra",
       "owned": true
     },
     {
@@ -10508,7 +10508,7 @@
       "x": 1382.28,
       "y": 460.147,
       "price": 525500,
-      "owner": "Fernando_Torrero",
+      "owner": "Fernando_Cobra",
       "owned": true
     },
     {
