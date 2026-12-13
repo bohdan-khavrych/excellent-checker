@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:10:41.705Z",
+  "updatedAt": "2026-12-13T20:36:21.436Z",
   "properties": [
     {
       "kind": "house",
@@ -5268,8 +5268,8 @@
       "x": -2551.93,
       "y": 2267.01,
       "price": 999000,
-      "owner": null,
-      "owned": false
+      "owner": "Roberto_Catton",
+      "owned": true
     },
     {
       "kind": "house",
