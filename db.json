@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T10:48:27.271Z",
+  "updatedAt": "2026-12-13T11:01:15.822Z",
   "properties": [
     {
       "kind": "house",
@@ -1148,8 +1148,8 @@
       "x": 2462.53,
       "y": -1011.14,
       "price": 100000,
-      "owner": "Andry_Johnson",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
