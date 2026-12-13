@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T11:20:39.358Z",
+  "updatedAt": "2026-12-13T13:32:23.748Z",
   "properties": [
     {
       "kind": "house",
@@ -308,8 +308,8 @@
       "x": 2016.54,
       "y": -1641.55,
       "price": 169000,
-      "owner": null,
-      "owned": false
+      "owner": "Drakula_Ward",
+      "owned": true
     },
     {
       "kind": "house",
