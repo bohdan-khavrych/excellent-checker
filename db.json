@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:52:21.003Z",
+  "updatedAt": "2026-12-13T10:48:27.271Z",
   "properties": [
     {
       "kind": "house",
@@ -7088,8 +7088,8 @@
       "x": 1311.79,
       "y": 169.617,
       "price": 32000,
-      "owner": null,
-      "owned": false
+      "owner": "Gleb_BlozNo",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8908,8 +8908,8 @@
       "x": 1307.29,
       "y": 153.333,
       "price": 38000,
-      "owner": null,
-      "owned": false
+      "owner": "Blozno_Uwu",
+      "owned": true
     },
     {
       "kind": "house",
