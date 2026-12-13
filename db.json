@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:34:29.740Z",
+  "updatedAt": "2026-12-13T00:01:25.751Z",
   "properties": [
     {
       "kind": "house",
@@ -678,8 +678,8 @@
       "x": 2508.42,
       "y": -1998.37,
       "price": 110000,
-      "owner": "Rey_Scorsese",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
