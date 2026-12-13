@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:58:28.804Z",
+  "updatedAt": "2026-12-13T15:02:20.941Z",
   "properties": [
     {
       "kind": "house",
@@ -3808,8 +3808,8 @@
       "x": 769.205,
       "y": -1696.57,
       "price": 700000,
-      "owner": null,
-      "owned": false
+      "owner": "Daddy_Edroyze",
+      "owned": true
     },
     {
       "kind": "house",
