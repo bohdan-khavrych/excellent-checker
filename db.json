@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:40:40.559Z",
+  "updatedAt": "2026-12-13T16:46:31.442Z",
   "properties": [
     {
       "kind": "house",
@@ -678,8 +678,8 @@
       "x": 2508.42,
       "y": -1998.37,
       "price": 110000,
-      "owner": null,
-      "owned": false
+      "owner": "Mihail_Prokopovich",
+      "owned": true
     },
     {
       "kind": "house",
