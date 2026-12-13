@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:42:25.996Z",
+  "updatedAt": "2026-12-13T09:20:41.104Z",
   "properties": [
     {
       "kind": "house",
@@ -48,8 +48,8 @@
       "x": 977.302,
       "y": -771.713,
       "price": 1800000,
-      "owner": null,
-      "owned": false
+      "owner": "Eugenio_Saltaformajo",
+      "owned": true
     },
     {
       "kind": "house",
