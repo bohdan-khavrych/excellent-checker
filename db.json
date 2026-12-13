@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:02:20.941Z",
+  "updatedAt": "2026-12-13T15:40:40.559Z",
   "properties": [
     {
       "kind": "house",
@@ -8168,8 +8168,8 @@
       "x": -2129.63,
       "y": 942.587,
       "price": 180000,
-      "owner": null,
-      "owned": false
+      "owner": "Jordan_Stewart",
+      "owned": true
     },
     {
       "kind": "house",
