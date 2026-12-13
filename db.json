@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T11:01:15.822Z",
+  "updatedAt": "2026-12-13T11:06:22.239Z",
   "properties": [
     {
       "kind": "house",
@@ -308,8 +308,8 @@
       "x": 2016.54,
       "y": -1641.55,
       "price": 169000,
-      "owner": "Maximus_Layers",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
