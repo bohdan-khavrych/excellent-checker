@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:31:07.215Z",
+  "updatedAt": "2026-12-13T06:04:24.191Z",
   "properties": [
     {
       "kind": "house",
@@ -6478,8 +6478,8 @@
       "x": -258.471,
       "y": 1168.85,
       "price": 340000,
-      "owner": null,
-      "owned": false
+      "owner": "Denis_Fredwin",
+      "owned": true
     },
     {
       "kind": "house",
