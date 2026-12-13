@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:54:23.097Z",
+  "updatedAt": "2026-12-13T19:01:14.403Z",
   "properties": [
     {
       "kind": "house",
@@ -5268,8 +5268,8 @@
       "x": -2551.93,
       "y": 2267.01,
       "price": 999000,
-      "owner": "Yung_Trappa",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
