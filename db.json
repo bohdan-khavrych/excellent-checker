@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:46:31.442Z",
+  "updatedAt": "2026-12-13T17:01:16.923Z",
   "properties": [
     {
       "kind": "house",
@@ -1508,8 +1508,8 @@
       "x": 2148.93,
       "y": -1484.88,
       "price": 370000,
-      "owner": "Parrot_Raspisnoi",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
