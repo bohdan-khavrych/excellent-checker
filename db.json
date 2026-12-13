@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:24:26.392Z",
+  "updatedAt": "2026-12-13T01:06:20.898Z",
   "properties": [
     {
       "kind": "house",
@@ -1968,8 +1968,8 @@
       "x": 2259.42,
       "y": -1019.12,
       "price": 160000,
-      "owner": null,
-      "owned": false
+      "owner": "Ted_Montero",
+      "owned": true
     },
     {
       "kind": "house",
