@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:56:22.246Z",
+  "updatedAt": "2026-12-13T23:10:36.678Z",
   "properties": [
     {
       "kind": "house",
@@ -4188,8 +4188,8 @@
       "x": 2397.6,
       "y": 656.013,
       "price": 524000,
-      "owner": null,
-      "owned": false
+      "owner": "Massima_Dniprovskiy",
+      "owned": true
     },
     {
       "kind": "house",
