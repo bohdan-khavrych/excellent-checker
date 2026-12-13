@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:40:37.259Z",
+  "updatedAt": "2026-12-13T20:10:41.705Z",
   "properties": [
     {
       "kind": "house",
@@ -1508,8 +1508,8 @@
       "x": 2148.93,
       "y": -1484.88,
       "price": 370000,
-      "owner": null,
-      "owned": false
+      "owner": "Looney_Marciano",
+      "owned": true
     },
     {
       "kind": "house",
