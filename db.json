@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:54:20.966Z",
+  "updatedAt": "2026-12-14T17:01:19.609Z",
   "properties": [
     {
       "kind": "house",
@@ -5038,8 +5038,8 @@
       "x": 1564.75,
       "y": 2757.28,
       "price": 587000,
-      "owner": "Astray_Soul",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
