@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T17:26:24.044Z",
+  "updatedAt": "2026-12-14T18:02:25.354Z",
   "properties": [
     {
       "kind": "house",
@@ -1988,8 +1988,8 @@
       "x": 2186.33,
       "y": -997.316,
       "price": 170000,
-      "owner": "Tony_Star",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -10528,7 +10528,7 @@
       "x": -2355.82,
       "y": 1008.08,
       "price": 250000,
-      "owner": "Hill_Bund",
+      "owner": "Damian_Velasco",
       "owned": true
     },
     {
