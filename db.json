@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:34:31.962Z",
+  "updatedAt": "2026-12-14T19:56:22.382Z",
   "properties": [
     {
       "kind": "house",
@@ -128,8 +128,8 @@
       "x": 1762.33,
       "y": -2102,
       "price": 85000,
-      "owner": null,
-      "owned": false
+      "owner": "Harrier_DuBois",
+      "owned": true
     },
     {
       "kind": "house",
