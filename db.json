@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T20:01:13.559Z",
+  "updatedAt": "2026-12-14T20:22:21.262Z",
   "properties": [
     {
       "kind": "house",
@@ -4798,8 +4798,8 @@
       "x": 1285.03,
       "y": 2610.4,
       "price": 1230000,
-      "owner": null,
-      "owned": false
+      "owner": "Lin_Vol",
+      "owned": true
     },
     {
       "kind": "house",
