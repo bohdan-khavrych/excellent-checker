@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:01:19.985Z",
+  "updatedAt": "2026-12-14T12:02:32.727Z",
   "properties": [
     {
       "kind": "house",
@@ -708,8 +708,8 @@
       "x": 2696.41,
       "y": -1990.38,
       "price": 120000,
-      "owner": null,
-      "owned": false
+      "owner": "Memorable_Lessard",
+      "owned": true
     },
     {
       "kind": "house",
