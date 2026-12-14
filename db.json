@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:56:22.382Z",
+  "updatedAt": "2026-12-14T20:01:13.559Z",
   "properties": [
     {
       "kind": "house",
@@ -1188,8 +1188,8 @@
       "x": 2389.29,
       "y": -1037.02,
       "price": 70000,
-      "owner": "Leonardo_Garrido",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
