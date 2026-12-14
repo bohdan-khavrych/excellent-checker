@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:46:20.540Z",
+  "updatedAt": "2026-12-14T06:48:22.122Z",
   "properties": [
     {
       "kind": "house",
@@ -208,8 +208,8 @@
       "x": 1734.69,
       "y": -2130.34,
       "price": 79000,
-      "owner": null,
-      "owned": false
+      "owner": "Albert_Parker",
+      "owned": true
     },
     {
       "kind": "house",
