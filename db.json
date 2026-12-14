@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T17:01:19.609Z",
+  "updatedAt": "2026-12-14T17:26:24.044Z",
   "properties": [
     {
       "kind": "house",
@@ -4348,8 +4348,8 @@
       "x": 2257.54,
       "y": 735.856,
       "price": 830000,
-      "owner": "Flerken_Hayden",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
