@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T18:02:25.354Z",
+  "updatedAt": "2026-12-14T19:01:19.407Z",
   "properties": [
     {
       "kind": "house",
@@ -628,8 +628,8 @@
       "x": 2465.4,
       "y": -2020.78,
       "price": 100000,
-      "owner": "Angel_Torres",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
