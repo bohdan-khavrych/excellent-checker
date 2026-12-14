@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:30:58.702Z",
+  "updatedAt": "2026-12-14T13:38:21.078Z",
   "properties": [
     {
       "kind": "house",
@@ -1058,8 +1058,8 @@
       "x": 2456.87,
       "y": -1102.48,
       "price": 138000,
-      "owner": null,
-      "owned": false
+      "owner": "Nikita_Skopintcev",
+      "owned": true
     },
     {
       "kind": "house",
