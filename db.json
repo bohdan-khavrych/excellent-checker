@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:56:23.493Z",
+  "updatedAt": "2026-12-14T12:01:19.985Z",
   "properties": [
     {
       "kind": "house",
@@ -7968,8 +7968,8 @@
       "x": 2380.61,
       "y": -1785.78,
       "price": 90000,
-      "owner": "Iris_Nikkov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
