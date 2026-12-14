@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:38:21.078Z",
+  "updatedAt": "2026-12-14T14:08:20.664Z",
   "properties": [
     {
       "kind": "house",
@@ -5388,8 +5388,8 @@
       "x": -2161.03,
       "y": -2535.15,
       "price": 143000,
-      "owner": null,
-      "owned": false
+      "owner": "Godafrid_Sweetness",
+      "owned": true
     },
     {
       "kind": "house",
