@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:42:18.760Z",
+  "updatedAt": "2026-12-14T22:50:42.842Z",
   "properties": [
     {
       "kind": "house",
@@ -168,8 +168,8 @@
       "x": 1667.33,
       "y": -2106.95,
       "price": 110000,
-      "owner": null,
-      "owned": false
+      "owner": "Sergio_Murz",
+      "owned": true
     },
     {
       "kind": "house",
