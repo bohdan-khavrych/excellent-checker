@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:12:23.833Z",
+  "updatedAt": "2026-12-14T12:44:22.470Z",
   "properties": [
     {
       "kind": "house",
@@ -4088,8 +4088,8 @@
       "x": 2398.14,
       "y": 736.096,
       "price": 780000,
-      "owner": null,
-      "owned": false
+      "owner": "Jon_Spirit",
+      "owned": true
     },
     {
       "kind": "house",
