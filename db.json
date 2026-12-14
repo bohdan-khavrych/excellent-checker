@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:02:32.727Z",
+  "updatedAt": "2026-12-14T12:06:33.196Z",
   "properties": [
     {
       "kind": "house",
@@ -6008,8 +6008,8 @@
       "x": 1956.69,
       "y": 731.328,
       "price": 170000,
-      "owner": null,
-      "owned": false
+      "owner": "Roma_Ditov",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8188,8 +8188,8 @@
       "x": -2158.66,
       "y": 889.227,
       "price": 180000,
-      "owner": null,
-      "owned": false
+      "owner": "Nike_Miller",
+      "owned": true
     },
     {
       "kind": "house",
