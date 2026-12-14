@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:02:27.004Z",
+  "updatedAt": "2026-12-14T03:01:21.071Z",
   "properties": [
     {
       "kind": "house",
@@ -6298,8 +6298,8 @@
       "x": 2037.26,
       "y": 2721.83,
       "price": 405000,
-      "owner": "Luca_Barzini",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
