@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:06:20.978Z",
+  "updatedAt": "2026-12-14T22:34:20.423Z",
   "properties": [
     {
       "kind": "house",
@@ -1518,8 +1518,8 @@
       "x": 2146.78,
       "y": -1470.51,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Enrique_Clemenza",
+      "owned": true
     },
     {
       "kind": "house",
