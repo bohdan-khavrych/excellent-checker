@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:54:17.936Z",
+  "updatedAt": "2026-12-15T21:00:53.973Z",
   "properties": [
     {
       "kind": "house",
@@ -588,8 +588,8 @@
       "x": 2413.9,
       "y": -1646.8,
       "price": 78000,
-      "owner": null,
-      "owned": false
+      "owner": "Patrick_McDuck",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6038,8 +6038,8 @@
       "x": 2066.13,
       "y": 2721.83,
       "price": 390000,
-      "owner": "Chase_Delgado",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
