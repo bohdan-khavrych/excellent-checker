@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T15:10:40.843Z",
+  "updatedAt": "2026-12-15T15:14:19.273Z",
   "properties": [
     {
       "kind": "house",
@@ -4928,8 +4928,8 @@
       "x": 1513.35,
       "y": 2565.81,
       "price": 1250000,
-      "owner": null,
-      "owned": false
+      "owner": "Don_Castillo",
+      "owned": true
     },
     {
       "kind": "house",
