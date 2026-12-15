@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:28:24.696Z",
+  "updatedAt": "2026-12-15T12:00:51.786Z",
   "properties": [
     {
       "kind": "house",
@@ -7408,8 +7408,8 @@
       "x": 745.61,
       "y": -591.227,
       "price": 215000,
-      "owner": "Theodore_Hudson",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -10238,7 +10238,7 @@
       "x": 1941.84,
       "y": -1769.32,
       "price": 525500,
-      "owner": "Saul_Goodman",
+      "owner": "Gabriello_Murzella",
       "owned": true
     },
     {
