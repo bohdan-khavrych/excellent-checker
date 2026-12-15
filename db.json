@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:12:17.998Z",
+  "updatedAt": "2026-12-15T20:18:16.267Z",
   "properties": [
     {
       "kind": "house",
@@ -8188,8 +8188,8 @@
       "x": -2158.66,
       "y": 889.227,
       "price": 180000,
-      "owner": null,
-      "owned": false
+      "owner": "Matteo_Sanchez",
+      "owned": true
     },
     {
       "kind": "house",
