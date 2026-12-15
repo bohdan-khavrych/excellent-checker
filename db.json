@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:00:55.876Z",
+  "updatedAt": "2026-12-15T18:02:18.135Z",
   "properties": [
     {
       "kind": "house",
@@ -7318,8 +7318,8 @@
       "x": 252.828,
       "y": -92.4046,
       "price": 150000,
-      "owner": "Jesus_Tramp",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
