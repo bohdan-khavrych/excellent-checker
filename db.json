@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:36:16.176Z",
+  "updatedAt": "2026-12-15T18:00:55.876Z",
   "properties": [
     {
       "kind": "house",
@@ -2008,8 +2008,8 @@
       "x": 2045.16,
       "y": -965.83,
       "price": 150000,
-      "owner": null,
-      "owned": false
+      "owner": "Lord_Winchester",
+      "owned": true
     },
     {
       "kind": "house",
