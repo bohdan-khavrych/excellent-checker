@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:14:16.054Z",
+  "updatedAt": "2026-12-15T17:36:16.176Z",
   "properties": [
     {
       "kind": "house",
@@ -6318,8 +6318,8 @@
       "x": 2039.45,
       "y": 2766.32,
       "price": 1230000,
-      "owner": null,
-      "owned": false
+      "owner": "Tim_Jizzy",
+      "owned": true
     },
     {
       "kind": "house",
