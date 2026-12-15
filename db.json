@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:50:34.144Z",
+  "updatedAt": "2026-12-15T19:00:55.449Z",
   "properties": [
     {
       "kind": "house",
@@ -3948,8 +3948,8 @@
       "x": 685.528,
       "y": -1421.91,
       "price": 960000,
-      "owner": "Grysha_Walter",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
