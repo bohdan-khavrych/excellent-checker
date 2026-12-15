@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:00:55.449Z",
+  "updatedAt": "2026-12-15T20:00:55.695Z",
   "properties": [
     {
       "kind": "house",
@@ -1668,8 +1668,8 @@
       "x": 2232.5,
       "y": -1469.37,
       "price": 130000,
-      "owner": "Otto_Swarovski",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1998,8 +1998,8 @@
       "x": 2108.85,
       "y": -1000.76,
       "price": 160000,
-      "owner": "Dima_Bamberg",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6638,8 +6638,8 @@
       "x": -636.528,
       "y": 1446.85,
       "price": 36000,
-      "owner": "Hadson_Mason",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
