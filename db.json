@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:18:18.753Z",
+  "updatedAt": "2026-12-15T18:24:17.526Z",
   "properties": [
     {
       "kind": "house",
@@ -558,7 +558,7 @@
       "x": 2498.61,
       "y": -1642.26,
       "price": 91000,
-      "owner": "Evelina_Visconti",
+      "owner": "Leoj_Bang",
       "owned": true
     },
     {
@@ -7318,8 +7318,8 @@
       "x": 252.828,
       "y": -92.4046,
       "price": 150000,
-      "owner": null,
-      "owned": false
+      "owner": "Maksym_Medow",
+      "owned": true
     },
     {
       "kind": "house",
