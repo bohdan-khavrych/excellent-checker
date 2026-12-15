@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T15:02:19.977Z",
+  "updatedAt": "2026-12-15T15:10:40.843Z",
   "properties": [
     {
       "kind": "house",
@@ -10178,8 +10178,8 @@
       "x": 1504.56,
       "y": 2703.59,
       "price": 1500000,
-      "owner": null,
-      "owned": false
+      "owner": "Fernando_Cobra",
+      "owned": true
     },
     {
       "kind": "business",
