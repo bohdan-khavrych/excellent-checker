@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:40:39.828Z",
+  "updatedAt": "2026-12-15T10:00:53.187Z",
   "properties": [
     {
       "kind": "house",
@@ -6548,8 +6548,8 @@
       "x": -906.372,
       "y": 1514.82,
       "price": 32000,
-      "owner": "Artur_Threadripper",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
