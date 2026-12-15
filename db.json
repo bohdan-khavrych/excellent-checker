@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:48:19.130Z",
+  "updatedAt": "2026-12-15T01:01:09.103Z",
   "properties": [
     {
       "kind": "house",
@@ -3788,8 +3788,8 @@
       "x": 791.474,
       "y": -1753.22,
       "price": 400000,
-      "owner": "Alexander_Molnov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
