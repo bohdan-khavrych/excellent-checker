@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:36:20.327Z",
+  "updatedAt": "2026-12-15T13:46:26.984Z",
   "properties": [
     {
       "kind": "house",
@@ -78,7 +78,7 @@
       "x": 1851.83,
       "y": -2070.45,
       "price": 100000,
-      "owner": "Lautaro_Mitchell",
+      "owner": "Patrick_McDuck",
       "owned": true
     },
     {
