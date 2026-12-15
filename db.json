@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:24:17.526Z",
+  "updatedAt": "2026-12-15T18:32:18.956Z",
   "properties": [
     {
       "kind": "house",
@@ -1598,8 +1598,8 @@
       "x": 2202.85,
       "y": -1363.7,
       "price": 135000,
-      "owner": null,
-      "owned": false
+      "owner": "Skezz_Livingstone",
+      "owned": true
     },
     {
       "kind": "house",
