@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:32:18.956Z",
+  "updatedAt": "2026-12-15T18:50:34.144Z",
   "properties": [
     {
       "kind": "house",
@@ -248,7 +248,7 @@
       "x": 1980.39,
       "y": -1718.84,
       "price": 350000,
-      "owner": "Minato_Kazama",
+      "owner": "Ilya_Zlatin",
       "owned": true
     },
     {
@@ -4508,7 +4508,7 @@
       "x": 1465.15,
       "y": 1895.04,
       "price": 407000,
-      "owner": "Minato_Kazama",
+      "owner": "Ilya_Zlatin",
       "owned": true
     },
     {
@@ -9268,7 +9268,7 @@
       "x": 2105.49,
       "y": -1806.64,
       "price": 500000,
-      "owner": "Minato_Kazama",
+      "owner": "Ilya_Zlatin",
       "owned": true
     },
     {
