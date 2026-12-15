@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:32:19.349Z",
+  "updatedAt": "2026-12-15T20:54:17.936Z",
   "properties": [
     {
       "kind": "house",
@@ -78,7 +78,7 @@
       "x": 1851.83,
       "y": -2070.45,
       "price": 100000,
-      "owner": "Patrick_McDuck",
+      "owner": "Anthony_Simmons",
       "owned": true
     },
     {
