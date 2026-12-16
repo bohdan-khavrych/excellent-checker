@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:14:26.466Z",
+  "updatedAt": "2026-12-16T13:02:27.744Z",
   "properties": [
     {
       "kind": "house",
@@ -6008,8 +6008,8 @@
       "x": 1956.69,
       "y": 731.328,
       "price": 170000,
-      "owner": "Roma_Ditov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
