@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:36:23.785Z",
+  "updatedAt": "2026-12-16T07:02:19.254Z",
   "properties": [
     {
       "kind": "house",
@@ -1448,8 +1448,8 @@
       "x": 2469.18,
       "y": -1278.33,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Evgeniy_Kutuzov",
+      "owned": true
     },
     {
       "kind": "house",
