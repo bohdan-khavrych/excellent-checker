@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:08:20.873Z",
+  "updatedAt": "2026-12-16T10:12:18.699Z",
   "properties": [
     {
       "kind": "house",
@@ -2028,8 +2028,8 @@
       "x": 2023.02,
       "y": -1052.95,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Lyle_Scott",
+      "owned": true
     },
     {
       "kind": "house",
