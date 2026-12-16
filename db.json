@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:06:18.960Z",
+  "updatedAt": "2026-12-16T22:24:32.415Z",
   "properties": [
     {
       "kind": "house",
@@ -1978,8 +1978,8 @@
       "x": 2218.72,
       "y": -1031.68,
       "price": 160000,
-      "owner": null,
-      "owned": false
+      "owner": "Joni_Caballero",
+      "owned": true
     },
     {
       "kind": "house",
