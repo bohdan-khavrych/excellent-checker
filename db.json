@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:24:24.577Z",
+  "updatedAt": "2026-12-16T10:00:52.033Z",
   "properties": [
     {
       "kind": "house",
@@ -3948,8 +3948,8 @@
       "x": 685.528,
       "y": -1421.91,
       "price": 960000,
-      "owner": null,
-      "owned": false
+      "owner": "Tony_Hollister",
+      "owned": true
     },
     {
       "kind": "house",
