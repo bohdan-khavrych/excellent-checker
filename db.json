@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:20:43.137Z",
+  "updatedAt": "2026-12-16T02:44:18.348Z",
   "properties": [
     {
       "kind": "house",
@@ -298,8 +298,8 @@
       "x": 2013.57,
       "y": -1656.25,
       "price": 170000,
-      "owner": null,
-      "owned": false
+      "owner": "Dima_Quinter",
+      "owned": true
     },
     {
       "kind": "house",
