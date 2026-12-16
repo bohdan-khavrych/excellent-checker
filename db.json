@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:00:52.858Z",
+  "updatedAt": "2026-12-16T12:14:26.466Z",
   "properties": [
     {
       "kind": "house",
@@ -3328,8 +3328,8 @@
       "x": -2368.82,
       "y": 711.861,
       "price": 320000,
-      "owner": null,
-      "owned": false
+      "owner": "Stive_Revazz",
+      "owned": true
     },
     {
       "kind": "house",
