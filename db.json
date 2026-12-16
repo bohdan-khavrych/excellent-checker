@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:00:53.973Z",
+  "updatedAt": "2026-12-16T02:20:43.137Z",
   "properties": [
     {
       "kind": "house",
@@ -6558,8 +6558,8 @@
       "x": -905.429,
       "y": 1528.47,
       "price": 30000,
-      "owner": null,
-      "owned": false
+      "owner": "Cody_Foster",
+      "owned": true
     },
     {
       "kind": "house",
