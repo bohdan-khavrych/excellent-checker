@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:00:52.033Z",
+  "updatedAt": "2026-12-16T10:08:20.873Z",
   "properties": [
     {
       "kind": "house",
@@ -3788,8 +3788,8 @@
       "x": 791.474,
       "y": -1753.22,
       "price": 400000,
-      "owner": null,
-      "owned": false
+      "owner": "Frederico_Scrooge",
+      "owned": true
     },
     {
       "kind": "house",
