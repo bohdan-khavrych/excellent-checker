@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:10:34.539Z",
+  "updatedAt": "2026-12-16T20:40:28.893Z",
   "properties": [
     {
       "kind": "house",
@@ -1668,8 +1668,8 @@
       "x": 2232.5,
       "y": -1469.37,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "Vaas_MontEnegro",
+      "owned": true
     },
     {
       "kind": "house",
