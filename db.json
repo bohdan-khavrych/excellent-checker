@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:24:32.415Z",
+  "updatedAt": "2026-12-16T22:48:18.723Z",
   "properties": [
     {
       "kind": "house",
@@ -8838,8 +8838,8 @@
       "x": 1461.09,
       "y": 342.466,
       "price": 35000,
-      "owner": null,
-      "owned": false
+      "owner": "Chase_Blackwood",
+      "owned": true
     },
     {
       "kind": "house",
