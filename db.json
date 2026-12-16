@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:58:19.054Z",
+  "updatedAt": "2026-12-16T19:00:50.908Z",
   "properties": [
     {
       "kind": "house",
@@ -5568,8 +5568,8 @@
       "x": -601.157,
       "y": -1065.74,
       "price": 39000,
-      "owner": "Michael_Guerra",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
