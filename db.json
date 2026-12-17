@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:48:19.856Z",
+  "updatedAt": "2026-12-17T14:24:44.375Z",
   "properties": [
     {
       "kind": "house",
@@ -148,8 +148,8 @@
       "x": 1711.7,
       "y": -2101.23,
       "price": 81000,
-      "owner": null,
-      "owned": false
+      "owner": "Maista_Bondela",
+      "owned": true
     },
     {
       "kind": "house",
@@ -528,7 +528,7 @@
       "x": 2523.25,
       "y": -1679.46,
       "price": 141000,
-      "owner": "Saul_Goodman",
+      "owner": "Angello_Nostra",
       "owned": true
     },
     {
@@ -5388,8 +5388,8 @@
       "x": -2161.03,
       "y": -2535.15,
       "price": 143000,
-      "owner": "Godafrid_Sweetness",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -5648,8 +5648,8 @@
       "x": -2101.73,
       "y": -2532.13,
       "price": 32000,
-      "owner": "Tobias_Sweetness",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6928,8 +6928,8 @@
       "x": -121.185,
       "y": 857.596,
       "price": 35000,
-      "owner": null,
-      "owned": false
+      "owner": "Jack_Grilish",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7608,8 +7608,8 @@
       "x": 1495.75,
       "y": 2027.11,
       "price": 50000,
-      "owner": null,
-      "owned": false
+      "owner": "Godafrid_Sweetness",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7698,8 +7698,8 @@
       "x": 1542.42,
       "y": 1996.42,
       "price": 50000,
-      "owner": null,
-      "owned": false
+      "owner": "Tobias_Sweetness",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7978,8 +7978,8 @@
       "x": 2359.91,
       "y": -1795.95,
       "price": 91000,
-      "owner": null,
-      "owned": false
+      "owner": "Tony_Areantti",
+      "owned": true
     },
     {
       "kind": "house",
