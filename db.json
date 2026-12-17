@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:24:44.375Z",
+  "updatedAt": "2026-12-17T19:12:05.441Z",
   "properties": [
     {
       "kind": "house",
@@ -428,7 +428,7 @@
       "x": 2326.91,
       "y": -1682.1,
       "price": 150000,
-      "owner": "Domination_Shaitan",
+      "owner": "Matthew_Holland",
       "owned": true
     },
     {
@@ -588,7 +588,7 @@
       "x": 2413.9,
       "y": -1646.8,
       "price": 78000,
-      "owner": "Patrick_McDuck",
+      "owner": "Fernando_Cobra",
       "owned": true
     },
     {
@@ -608,7 +608,7 @@
       "x": 2362.98,
       "y": -1643.16,
       "price": 60000,
-      "owner": "Matthew_Holland",
+      "owner": "Donnie_Brigante",
       "owned": true
     },
     {
@@ -1578,8 +1578,8 @@
       "x": 2147.67,
       "y": -1366.13,
       "price": 150000,
-      "owner": null,
-      "owned": false
+      "owner": "Chase_Blackwood",
+      "owned": true
     },
     {
       "kind": "house",
@@ -2008,8 +2008,8 @@
       "x": 2045.16,
       "y": -965.83,
       "price": 150000,
-      "owner": "Lord_Winchester",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -5358,7 +5358,7 @@
       "x": -2174.08,
       "y": -2481.85,
       "price": 145000,
-      "owner": "Scream_Deathbringer",
+      "owner": "Space_Deathbringer",
       "owned": true
     },
     {
@@ -5568,7 +5568,7 @@
       "x": -601.157,
       "y": -1065.74,
       "price": 39000,
-      "owner": "Gabriel_Martell",
+      "owner": "Sixto_Linares",
       "owned": true
     },
     {
@@ -6798,7 +6798,7 @@
       "x": -1427.05,
       "y": 2171.32,
       "price": 36000,
-      "owner": "Tupac_Shakur",
+      "owner": "Alexio_Cobra",
       "owned": true
     },
     {
@@ -7938,8 +7938,8 @@
       "x": 2284.59,
       "y": -1906.54,
       "price": 175000,
-      "owner": "Borellia_Burgdorferi",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8838,8 +8838,8 @@
       "x": 1461.09,
       "y": 342.466,
       "price": 35000,
-      "owner": "Chase_Blackwood",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9248,7 +9248,7 @@
       "x": 2424.29,
       "y": -1742.73,
       "price": 840000,
-      "owner": "Tupac_Shakur",
+      "owner": "Alexio_Cobra",
       "owned": true
     },
     {
@@ -10508,7 +10508,7 @@
       "x": 1382.28,
       "y": 460.147,
       "price": 525500,
-      "owner": "Alexio_Cobra",
+      "owner": "Fernando_Cobra",
       "owned": true
     },
     {
