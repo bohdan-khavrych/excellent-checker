@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:12:05.441Z",
+  "updatedAt": "2026-12-17T22:50:36.291Z",
   "properties": [
     {
       "kind": "house",
@@ -298,7 +298,7 @@
       "x": 2013.57,
       "y": -1656.25,
       "price": 170000,
-      "owner": "Dima_Quinter",
+      "owner": "Holiday_Quinter",
       "owned": true
     },
     {
@@ -528,7 +528,7 @@
       "x": 2523.25,
       "y": -1679.46,
       "price": 141000,
-      "owner": "Angello_Nostra",
+      "owner": "Alexio_Cobra",
       "owned": true
     },
     {
@@ -988,8 +988,8 @@
       "x": 2499.75,
       "y": -1065.74,
       "price": 110000,
-      "owner": "Cecil_Quarts",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2168,7 +2168,7 @@
       "x": 2513.34,
       "y": -28.3808,
       "price": 193000,
-      "owner": "Angel_Murz",
+      "owner": "Christmas_Murz",
       "owned": true
     },
     {
@@ -3078,8 +3078,8 @@
       "x": -2620.77,
       "y": -146.216,
       "price": 480000,
-      "owner": null,
-      "owned": false
+      "owner": "Rock_Miller",
+      "owned": true
     },
     {
       "kind": "house",
@@ -3988,7 +3988,7 @@
       "x": -692.33,
       "y": 939.724,
       "price": 1500000,
-      "owner": "Battista_McGazzilo",
+      "owner": "Pyaniy_Santa",
       "owned": true
     },
     {
@@ -4148,8 +4148,8 @@
       "x": 2450.23,
       "y": 662.618,
       "price": 760000,
-      "owner": null,
-      "owned": false
+      "owner": "Cecil_Quarts",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4708,7 +4708,7 @@
       "x": -310.685,
       "y": 1303.54,
       "price": 1140000,
-      "owner": "Angel_Murz",
+      "owner": "Christmas_Murz",
       "owned": true
     },
     {
@@ -4898,7 +4898,7 @@
       "x": 1441.76,
       "y": 2568.3,
       "price": 1050000,
-      "owner": "Steven_Jefferson",
+      "owner": "Dedushka_Moroz",
       "owned": true
     },
     {
@@ -5558,7 +5558,7 @@
       "x": -607.673,
       "y": -1074.12,
       "price": 42000,
-      "owner": "Jesus_Soprano",
+      "owner": "Scream_Deathbringer",
       "owned": true
     },
     {
@@ -6798,7 +6798,7 @@
       "x": -1427.05,
       "y": 2171.32,
       "price": 36000,
-      "owner": "Alexio_Cobra",
+      "owner": "Armando_Nostra",
       "owned": true
     },
     {
