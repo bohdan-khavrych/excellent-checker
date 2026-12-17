@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:05:38.194Z",
+  "updatedAt": "2026-12-17T02:02:29.850Z",
   "properties": [
     {
       "kind": "house",
@@ -1578,8 +1578,8 @@
       "x": 2147.67,
       "y": -1366.13,
       "price": 150000,
-      "owner": "Salvatore_Blizzard",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -5048,8 +5048,8 @@
       "x": 1563.92,
       "y": 2776.61,
       "price": 523000,
-      "owner": "Xochipilli_Mandolini",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
