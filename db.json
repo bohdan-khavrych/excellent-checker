@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:50:36.291Z",
+  "updatedAt": "2026-12-18T01:49:44.439Z",
   "properties": [
     {
       "kind": "house",
@@ -7128,8 +7128,8 @@
       "x": 1435.03,
       "y": 334.95,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Anatolii_Slivko",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7148,8 +7148,8 @@
       "x": 1409.22,
       "y": 346.87,
       "price": 32000,
-      "owner": null,
-      "owned": false
+      "owner": "Donny_Harrington",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7168,8 +7168,8 @@
       "x": 1419.41,
       "y": 389.579,
       "price": 35000,
-      "owner": null,
-      "owned": false
+      "owner": "Dimas_Papandas",
+      "owned": true
     },
     {
       "kind": "house",
