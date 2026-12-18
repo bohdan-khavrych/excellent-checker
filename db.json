@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:58:37.718Z",
+  "updatedAt": "2026-12-18T22:41:13.816Z",
   "properties": [
     {
       "kind": "house",
@@ -208,8 +208,8 @@
       "x": 1734.69,
       "y": -2130.34,
       "price": 79000,
-      "owner": null,
-      "owned": false
+      "owner": "Veronika_Luger",
+      "owned": true
     },
     {
       "kind": "house",
@@ -988,8 +988,8 @@
       "x": 2499.75,
       "y": -1065.74,
       "price": 110000,
-      "owner": null,
-      "owned": false
+      "owner": "Steffen_Nightcrawler",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1208,8 +1208,8 @@
       "x": 2335.19,
       "y": -1045.99,
       "price": 70000,
-      "owner": "Vortex_Tendie",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1488,7 +1488,7 @@
       "x": 2002.49,
       "y": -1594.14,
       "price": 160000,
-      "owner": "Hayden_Jesus",
+      "owner": "Jesus_Soprano",
       "owned": true
     },
     {
@@ -1518,8 +1518,8 @@
       "x": 2146.78,
       "y": -1470.51,
       "price": 140000,
-      "owner": "Enrique_Clemenza",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -5828,8 +5828,8 @@
       "x": -1669.86,
       "y": 2597.97,
       "price": 46000,
-      "owner": null,
-      "owned": false
+      "owner": "Ilya_Dyaur",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7288,7 +7288,7 @@
       "x": 312.792,
       "y": -92.3188,
       "price": 150000,
-      "owner": "Flatline_Panic",
+      "owner": "Ralph_Montavero",
       "owned": true
     },
     {
@@ -8028,8 +8028,8 @@
       "x": 2275.82,
       "y": -1785.58,
       "price": 88200,
-      "owner": null,
-      "owned": false
+      "owner": "Maxon_Hapka",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8038,8 +8038,8 @@
       "x": 2247.09,
       "y": -1795.92,
       "price": 91330,
-      "owner": null,
-      "owned": false
+      "owner": "Ricardo_Islas",
+      "owned": true
     },
     {
       "kind": "house",
@@ -9468,7 +9468,7 @@
       "x": 171.858,
       "y": -200.856,
       "price": 170000,
-      "owner": "Flatline_Panic",
+      "owner": "Ralph_Montavero",
       "owned": true
     },
     {
