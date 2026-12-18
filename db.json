@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:24:05.437Z",
+  "updatedAt": "2026-12-18T14:13:20.141Z",
   "properties": [
     {
       "kind": "house",
@@ -18,7 +18,7 @@
       "x": 1872.2,
       "y": -1911.79,
       "price": 205000,
-      "owner": "Matthew_Holland",
+      "owner": "Spartak_Borz",
       "owned": true
     },
     {
@@ -208,8 +208,8 @@
       "x": 1734.69,
       "y": -2130.34,
       "price": 79000,
-      "owner": "Albert_Parker",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -358,7 +358,7 @@
       "x": 2065.12,
       "y": -1703.61,
       "price": 210000,
-      "owner": "Sunix_Tyga",
+      "owner": "Novogodniy_Sunix",
       "owned": true
     },
     {
@@ -628,8 +628,8 @@
       "x": 2465.4,
       "y": -2020.78,
       "price": 100000,
-      "owner": "Albert_Parker",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -718,8 +718,8 @@
       "x": 2672.63,
       "y": -1989.48,
       "price": 113000,
-      "owner": null,
-      "owned": false
+      "owner": "Diego_Martinez",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1478,7 +1478,7 @@
       "x": 2011.41,
       "y": -1594.33,
       "price": 160000,
-      "owner": "Arturka_Torrez",
+      "owner": "Alexey_Morozov",
       "owned": true
     },
     {
@@ -3328,8 +3328,8 @@
       "x": -2368.82,
       "y": 711.861,
       "price": 320000,
-      "owner": "Stive_Revazz",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -3368,8 +3368,8 @@
       "x": -2159.23,
       "y": 753.36,
       "price": 360000,
-      "owner": null,
-      "owned": false
+      "owner": "Albert_Parker",
+      "owned": true
     },
     {
       "kind": "house",
@@ -3378,8 +3378,8 @@
       "x": -2159.23,
       "y": 786.146,
       "price": 360000,
-      "owner": null,
-      "owned": false
+      "owner": "Albert_Parker",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4188,7 +4188,7 @@
       "x": 2397.6,
       "y": 656.013,
       "price": 524000,
-      "owner": "Massima_Dniprovskiy",
+      "owner": "Andre_Soup",
       "owned": true
     },
     {
@@ -5478,7 +5478,7 @@
       "x": 2272.47,
       "y": -118.696,
       "price": 140000,
-      "owner": "Bimba_Bibo",
+      "owner": "Bimba_Rocco",
       "owned": true
     },
     {
@@ -7938,8 +7938,8 @@
       "x": 2284.59,
       "y": -1906.54,
       "price": 175000,
-      "owner": null,
-      "owned": false
+      "owner": "Amfelayo_Descarado",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7948,7 +7948,7 @@
       "x": 2261.33,
       "y": -1906.69,
       "price": 173000,
-      "owner": "Gameland_Developer",
+      "owner": "Vincenzo_Moretti",
       "owned": true
     },
     {
@@ -7968,8 +7968,8 @@
       "x": 2380.61,
       "y": -1785.78,
       "price": 90000,
-      "owner": "Amfelayo_Descarado",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8838,8 +8838,8 @@
       "x": 1461.09,
       "y": 342.466,
       "price": 35000,
-      "owner": null,
-      "owned": false
+      "owner": "Mel_Gibson",
+      "owned": true
     },
     {
       "kind": "house",
@@ -9678,7 +9678,7 @@
       "x": -89.6112,
       "y": 1378.27,
       "price": 311000,
-      "owner": "Clemente_Mendoza",
+      "owner": "Gabriello_Murzella",
       "owned": true
     },
     {
