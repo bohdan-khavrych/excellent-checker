@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:13:20.141Z",
+  "updatedAt": "2026-12-18T18:58:37.718Z",
   "properties": [
     {
       "kind": "house",
@@ -528,7 +528,7 @@
       "x": 2523.25,
       "y": -1679.46,
       "price": 141000,
-      "owner": "Alexio_Cobra",
+      "owner": "Christmas_Murz",
       "owned": true
     },
     {
@@ -2158,7 +2158,7 @@
       "x": 1050.92,
       "y": -1059.28,
       "price": 1480000,
-      "owner": "William_Walker",
+      "owner": "Ruby_Saito",
       "owned": true
     },
     {
@@ -2378,7 +2378,7 @@
       "x": 352.37,
       "y": -1197.96,
       "price": 1350000,
-      "owner": "John_Kennedy",
+      "owner": "Gabriel_Martell",
       "owned": true
     },
     {
@@ -2468,7 +2468,7 @@
       "x": 298.86,
       "y": -1338.48,
       "price": 2500000,
-      "owner": "Che_Guevara",
+      "owner": "William_Montavero",
       "owned": true
     },
     {
@@ -5998,7 +5998,7 @@
       "x": -911.27,
       "y": 2686.34,
       "price": 800000,
-      "owner": "William_Walker",
+      "owner": "William_Montavero",
       "owned": true
     },
     {
@@ -6398,7 +6398,7 @@
       "x": -369.497,
       "y": 1169.36,
       "price": 450000,
-      "owner": "William_Walker",
+      "owner": "William_Montavero",
       "owned": true
     },
     {
@@ -7388,7 +7388,7 @@
       "x": 795.269,
       "y": -506.218,
       "price": 198000,
-      "owner": "Che_Guevara",
+      "owner": "Che_Montavero",
       "owned": true
     },
     {
@@ -8978,8 +8978,8 @@
       "x": 3146.45,
       "y": -297.948,
       "price": 10000000,
-      "owner": null,
-      "owned": false
+      "owner": "Che_Montavero",
+      "owned": true
     },
     {
       "kind": "house",
@@ -9298,7 +9298,7 @@
       "x": 2421.52,
       "y": -1219.24,
       "price": 870000,
-      "owner": "Che_Guevara",
+      "owner": "Che_Montavero",
       "owned": true
     },
     {
@@ -9368,7 +9368,7 @@
       "x": -144.16,
       "y": 1225.21,
       "price": 155000,
-      "owner": "William_Walker",
+      "owner": "William_Montavero",
       "owned": true
     },
     {
@@ -10318,7 +10318,7 @@
       "x": 615.056,
       "y": 1693.01,
       "price": 525500,
-      "owner": "Che_Guevara",
+      "owner": "Che_Montavero",
       "owned": true
     },
     {
@@ -10658,7 +10658,7 @@
       "x": 1746.56,
       "y": -1129.68,
       "price": 5000000,
-      "owner": "William_Walker",
+      "owner": "William_Montavero",
       "owned": true
     },
     {
