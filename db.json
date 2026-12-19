@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:05:44.703Z",
+  "updatedAt": "2026-12-19T17:35:47.899Z",
   "properties": [
     {
       "kind": "house",
@@ -188,8 +188,8 @@
       "x": 1695.59,
       "y": -2125.82,
       "price": 90000,
-      "owner": null,
-      "owned": false
+      "owner": "Jizzy_Renoir",
+      "owned": true
     },
     {
       "kind": "house",
@@ -198,8 +198,8 @@
       "x": 1715.17,
       "y": -2125.43,
       "price": 88000,
-      "owner": null,
-      "owned": false
+      "owner": "Sam_Feldt",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1618,8 +1618,8 @@
       "x": 2191.13,
       "y": -1455.77,
       "price": 130000,
-      "owner": "Joe_Peach",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1688,8 +1688,8 @@
       "x": 2263.84,
       "y": -1469.34,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "Alexei_Navalny",
+      "owned": true
     },
     {
       "kind": "house",
@@ -2028,8 +2028,8 @@
       "x": 2023.02,
       "y": -1052.95,
       "price": 140000,
-      "owner": "Lyle_Scott",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2378,7 +2378,7 @@
       "x": 352.37,
       "y": -1197.96,
       "price": 1350000,
-      "owner": "Gabriel_Martell",
+      "owner": "Fernando_Cobra",
       "owned": true
     },
     {
@@ -3328,8 +3328,8 @@
       "x": -2368.82,
       "y": 711.861,
       "price": 320000,
-      "owner": null,
-      "owned": false
+      "owner": "Ilya_Twist",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4748,8 +4748,8 @@
       "x": 984.978,
       "y": 2343.63,
       "price": 430000,
-      "owner": null,
-      "owned": false
+      "owner": "Lyle_Scott",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5048,8 +5048,8 @@
       "x": 1563.92,
       "y": 2776.61,
       "price": 523000,
-      "owner": null,
-      "owned": false
+      "owner": "Enrique_Clemenza",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7118,8 +7118,8 @@
       "x": 1465.73,
       "y": 364.276,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Meat_Price",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8658,8 +8658,8 @@
       "x": 276.472,
       "y": -1620.32,
       "price": 500000,
-      "owner": null,
-      "owned": false
+      "owner": "Madd_Dogg",
+      "owned": true
     },
     {
       "kind": "house",
