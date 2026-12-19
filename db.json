@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:30:17.437Z",
+  "updatedAt": "2026-12-19T23:25:29.653Z",
   "properties": [
     {
       "kind": "house",
@@ -328,7 +328,7 @@
       "x": 2067.71,
       "y": -1628.83,
       "price": 150000,
-      "owner": "Franck_Labranche",
+      "owner": "Lautaro_Mitchell",
       "owned": true
     },
     {
@@ -1908,7 +1908,7 @@
       "x": 1955.13,
       "y": -1115.4,
       "price": 140000,
-      "owner": "Andreas_Lauren",
+      "owner": "Patrick_McDuck",
       "owned": true
     },
     {
@@ -4118,8 +4118,8 @@
       "x": 2258.24,
       "y": 655.922,
       "price": 780000,
-      "owner": null,
-      "owned": false
+      "owner": "Lucas_Miller",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4348,8 +4348,8 @@
       "x": 2257.54,
       "y": 735.856,
       "price": 830000,
-      "owner": null,
-      "owned": false
+      "owner": "Armando_Malevich",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5138,8 +5138,8 @@
       "x": -2655.33,
       "y": 986.688,
       "price": 1600000,
-      "owner": null,
-      "owned": false
+      "owner": "Joseph_Cortez",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5538,7 +5538,7 @@
       "x": 2245.65,
       "y": -1.6718,
       "price": 132000,
-      "owner": "Gustavo_Alvarez",
+      "owner": "Gabriel_Martell",
       "owned": true
     },
     {
@@ -6518,8 +6518,8 @@
       "x": -247.866,
       "y": 1001.14,
       "price": 300000,
-      "owner": "Eugenio_Saltaformajo",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6798,7 +6798,7 @@
       "x": -1427.05,
       "y": 2171.32,
       "price": 36000,
-      "owner": "Armando_Nostra",
+      "owner": "Alexio_Cobra",
       "owned": true
     },
     {
@@ -6998,8 +6998,8 @@
       "x": -54.8259,
       "y": 918.774,
       "price": 34000,
-      "owner": null,
-      "owned": false
+      "owner": "Yung_Trrapa",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7068,8 +7068,8 @@
       "x": 1295.39,
       "y": 174.625,
       "price": 34000,
-      "owner": "Giga_Chad",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -7198,8 +7198,8 @@
       "x": 805.377,
       "y": 358.444,
       "price": 36000,
-      "owner": "Bob_Tea",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -7968,8 +7968,8 @@
       "x": 2380.61,
       "y": -1785.78,
       "price": 90000,
-      "owner": null,
-      "owned": false
+      "owner": "Giga_Chad",
+      "owned": true
     },
     {
       "kind": "house",
