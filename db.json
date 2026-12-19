@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:42:21.524Z",
+  "updatedAt": "2026-12-19T13:05:44.703Z",
   "properties": [
     {
       "kind": "house",
@@ -4788,8 +4788,8 @@
       "x": 1265.57,
       "y": 2609.45,
       "price": 1230000,
-      "owner": null,
-      "owned": false
+      "owner": "Vincenzo_Moretti",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6628,8 +6628,8 @@
       "x": -884.265,
       "y": 1538.23,
       "price": 35000,
-      "owner": "Florenio_Henderson",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6928,8 +6928,8 @@
       "x": -121.185,
       "y": 857.596,
       "price": 35000,
-      "owner": "Jack_Grilish",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8158,8 +8158,8 @@
       "x": -2126.44,
       "y": 978.576,
       "price": 180000,
-      "owner": null,
-      "owned": false
+      "owner": "Florenio_Henderson",
+      "owned": true
     },
     {
       "kind": "house",
@@ -9838,7 +9838,7 @@
       "x": 2097.57,
       "y": 2224.69,
       "price": 214000,
-      "owner": "Marco_Manhattan",
+      "owner": "Robbe_Manhattan",
       "owned": true
     },
     {
@@ -10268,7 +10268,7 @@
       "x": 2207.77,
       "y": 2473.21,
       "price": 525500,
-      "owner": "Robbe_Manhattan",
+      "owner": "Piter_Black",
       "owned": true
     },
     {
