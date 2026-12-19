@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:35:47.899Z",
+  "updatedAt": "2026-12-19T20:30:17.437Z",
   "properties": [
     {
       "kind": "house",
@@ -1808,8 +1808,8 @@
       "x": 2150.1,
       "y": -1285.04,
       "price": 150000,
-      "owner": null,
-      "owned": false
+      "owner": "Edgar_Chvashenstone",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4568,8 +4568,8 @@
       "x": -2791.79,
       "y": 212.492,
       "price": 900000,
-      "owner": "Joseph_Cortez",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9338,7 +9338,7 @@
       "x": 1315.53,
       "y": -897.696,
       "price": 650000,
-      "owner": "Ladislao_Castellano",
+      "owner": "Robbe_Manhattan",
       "owned": true
     },
     {
@@ -9898,7 +9898,7 @@
       "x": 1310.99,
       "y": 330.033,
       "price": 222000,
-      "owner": "Robbe_Manhattan",
+      "owner": "Che_Montavero",
       "owned": true
     },
     {
@@ -10598,7 +10598,7 @@
       "x": -2489.91,
       "y": -29.0793,
       "price": 360000,
-      "owner": "Alexey_Morozov",
+      "owner": "Daniels_Rogers",
       "owned": true
     },
     {
