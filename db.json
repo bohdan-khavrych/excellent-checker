@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:25:29.653Z",
+  "updatedAt": "2026-12-20T02:10:02.960Z",
   "properties": [
     {
       "kind": "house",
@@ -3578,8 +3578,8 @@
       "x": -2563.01,
       "y": 1149.07,
       "price": 465000,
-      "owner": null,
-      "owned": false
+      "owner": "Armando_Alessandrini",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7138,8 +7138,8 @@
       "x": 1428.5,
       "y": 356.421,
       "price": 40000,
-      "owner": null,
-      "owned": false
+      "owner": "Margarita_Buccelatti",
+      "owned": true
     },
     {
       "kind": "house",
