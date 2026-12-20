@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:10:40.396Z",
+  "updatedAt": "2026-12-20T14:33:30.837Z",
   "properties": [
     {
       "kind": "house",
@@ -58,7 +58,7 @@
       "x": 1895.66,
       "y": -2068.9,
       "price": 100000,
-      "owner": "Bishop_Aquino",
+      "owner": "Mel_Gibson",
       "owned": true
     },
     {
@@ -838,8 +838,8 @@
       "x": 2797.52,
       "y": -1245.39,
       "price": 190000,
-      "owner": null,
-      "owned": false
+      "owner": "Timothy_Johnson",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1928,7 +1928,7 @@
       "x": 1921.31,
       "y": -1115.28,
       "price": 150000,
-      "owner": "Armando_Samurai",
+      "owner": "Johny_Foreli",
       "owned": true
     },
     {
@@ -1948,8 +1948,8 @@
       "x": 1885.89,
       "y": -1113.62,
       "price": 150000,
-      "owner": "Aleks_Taylor",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2048,8 +2048,8 @@
       "x": 2050.78,
       "y": -1065.68,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Yuudai_Hoshu",
+      "owned": true
     },
     {
       "kind": "house",
@@ -2208,8 +2208,8 @@
       "x": 984.544,
       "y": 1930.66,
       "price": 430000,
-      "owner": "Alberto_Kane",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2778,7 +2778,7 @@
       "x": 841.229,
       "y": -1471.36,
       "price": 1500000,
-      "owner": "Gabriello_Murzella",
+      "owner": "Gabrik_Murz",
       "owned": true
     },
     {
@@ -3838,8 +3838,8 @@
       "x": 652.662,
       "y": -1694,
       "price": 600000,
-      "owner": "Gucci_Bloods",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -7198,8 +7198,8 @@
       "x": 805.377,
       "y": 358.444,
       "price": 36000,
-      "owner": "Mel_Gibson",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8138,8 +8138,8 @@
       "x": -2126.44,
       "y": 1014.25,
       "price": 180000,
-      "owner": null,
-      "owned": false
+      "owner": "Aleks_Taylor",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8148,8 +8148,8 @@
       "x": -2126.44,
       "y": 996.424,
       "price": 180000,
-      "owner": null,
-      "owned": false
+      "owner": "Stryx_Love",
+      "owned": true
     },
     {
       "kind": "house",
@@ -9678,7 +9678,7 @@
       "x": -89.6112,
       "y": 1378.27,
       "price": 311000,
-      "owner": "Gabriello_Murzella",
+      "owner": "Gabrik_Murz",
       "owned": true
     },
     {
@@ -10238,7 +10238,7 @@
       "x": 1941.84,
       "y": -1769.32,
       "price": 525500,
-      "owner": "Gabriello_Murzella",
+      "owner": "Gabrik_Murz",
       "owned": true
     },
     {
@@ -10308,7 +10308,7 @@
       "x": 2119.28,
       "y": 925.397,
       "price": 525500,
-      "owner": "Gabriello_Murzella",
+      "owner": "Gabrik_Murz",
       "owned": true
     },
     {
