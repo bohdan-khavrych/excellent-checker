@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:48:21.355Z",
+  "updatedAt": "2026-12-20T21:58:24.365Z",
   "properties": [
     {
       "kind": "house",
@@ -278,7 +278,7 @@
       "x": 2016.2,
       "y": -1716.93,
       "price": 90000,
-      "owner": "Karry_Solance",
+      "owner": "Tosik_Exsellent",
       "owned": true
     },
     {
@@ -968,8 +968,8 @@
       "x": 2512.74,
       "y": -1027.17,
       "price": 140000,
-      "owner": "Nikita_Zakharov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1948,8 +1948,8 @@
       "x": 1885.89,
       "y": -1113.62,
       "price": 150000,
-      "owner": null,
-      "owned": false
+      "owner": "Robert_Richard",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6248,8 +6248,8 @@
       "x": 1931.32,
       "y": 2721.5,
       "price": 390000,
-      "owner": null,
-      "owned": false
+      "owner": "Nikita_Zakharov",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7048,8 +7048,8 @@
       "x": -15.4408,
       "y": 934.22,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Manuel_Camacho",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7198,8 +7198,8 @@
       "x": 805.377,
       "y": 358.444,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Richard_Dominguez",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7978,8 +7978,8 @@
       "x": 2359.91,
       "y": -1795.95,
       "price": 91000,
-      "owner": "Tony_Areantti",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9068,8 +9068,8 @@
       "x": 3370.88,
       "y": -122.988,
       "price": 10000000,
-      "owner": null,
-      "owned": false
+      "owner": "Crypto_Sonic",
+      "owned": true
     },
     {
       "kind": "house",
@@ -9898,7 +9898,7 @@
       "x": 1310.99,
       "y": 330.033,
       "price": 222000,
-      "owner": "Che_Montavero",
+      "owner": "Armando_Alessandrini",
       "owned": true
     },
     {
@@ -10408,7 +10408,7 @@
       "x": 2233.29,
       "y": -1159.69,
       "price": 4500000,
-      "owner": "Massima_Dniprovskiy",
+      "owner": "Argentarius_Dark",
       "owned": true
     },
     {
