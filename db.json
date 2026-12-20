@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:33:30.837Z",
+  "updatedAt": "2026-12-20T18:48:21.355Z",
   "properties": [
     {
       "kind": "house",
@@ -528,7 +528,7 @@
       "x": 2523.25,
       "y": -1679.46,
       "price": 141000,
-      "owner": "Christmas_Murz",
+      "owner": "Damian_Velasco",
       "owned": true
     },
     {
@@ -968,8 +968,8 @@
       "x": 2512.74,
       "y": -1027.17,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Nikita_Zakharov",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1628,7 +1628,7 @@
       "x": 2190.45,
       "y": -1470.41,
       "price": 130000,
-      "owner": "George_Floyd",
+      "owner": "Vins_Spock",
       "owned": true
     },
     {
@@ -1838,8 +1838,8 @@
       "x": 2100.84,
       "y": -1321.87,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Bartolomeo_Crawford",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1908,7 +1908,7 @@
       "x": 1955.13,
       "y": -1115.4,
       "price": 140000,
-      "owner": "Patrick_McDuck",
+      "owner": "Armando_Samurai",
       "owned": true
     },
     {
@@ -2038,8 +2038,8 @@
       "x": 2035.83,
       "y": -1059.35,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Selvador_Forest",
+      "owned": true
     },
     {
       "kind": "house",
@@ -2538,7 +2538,7 @@
       "x": 946.3,
       "y": -710.682,
       "price": 1200000,
-      "owner": "Pennywise_MacHolland",
+      "owner": "Don_Mandarin",
       "owned": true
     },
     {
@@ -3098,8 +3098,8 @@
       "x": -2620.79,
       "y": -185.875,
       "price": 500000,
-      "owner": null,
-      "owned": false
+      "owner": "Nucky_Thompson",
+      "owned": true
     },
     {
       "kind": "house",
@@ -3808,8 +3808,8 @@
       "x": 769.205,
       "y": -1696.57,
       "price": 700000,
-      "owner": "Daddy_Edroyze",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -3948,7 +3948,7 @@
       "x": 685.528,
       "y": -1421.91,
       "price": 960000,
-      "owner": "Robbe_Manhattan",
+      "owner": "Migel_Moldovan",
       "owned": true
     },
     {
@@ -4698,8 +4698,8 @@
       "x": -2722.04,
       "y": -127.999,
       "price": 800000,
-      "owner": null,
-      "owned": false
+      "owner": "Jeff_Monson",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6968,8 +6968,8 @@
       "x": -151.157,
       "y": 933.933,
       "price": 34000,
-      "owner": null,
-      "owned": false
+      "owner": "Ray_Harley",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6988,8 +6988,8 @@
       "x": -53.0071,
       "y": 894.219,
       "price": 38000,
-      "owner": null,
-      "owned": false
+      "owner": "Maksim_Fedorov",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7988,8 +7988,8 @@
       "x": 2345.51,
       "y": -1785.71,
       "price": 87000,
-      "owner": null,
-      "owned": false
+      "owner": "Armando_Alessandrini",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8198,7 +8198,7 @@
       "x": 1465.27,
       "y": -90.1909,
       "price": 2000000,
-      "owner": "Pennywise_MacHolland",
+      "owner": "Don_Mandarin",
       "owned": true
     },
     {
@@ -9618,7 +9618,7 @@
       "x": 2331.92,
       "y": 75.1169,
       "price": 145300,
-      "owner": "Pennywise_MacHolland",
+      "owner": "Molly_MacHolland",
       "owned": true
     },
     {
@@ -9678,7 +9678,7 @@
       "x": -89.6112,
       "y": 1378.27,
       "price": 311000,
-      "owner": "Gabrik_Murz",
+      "owner": "Alevtina_Murz",
       "owned": true
     },
     {
@@ -9918,7 +9918,7 @@
       "x": 2304.58,
       "y": 31.0353,
       "price": 514000,
-      "owner": "Pennywise_MacHolland",
+      "owner": "Molly_MacHolland",
       "owned": true
     },
     {
@@ -10238,7 +10238,7 @@
       "x": 1941.84,
       "y": -1769.32,
       "price": 525500,
-      "owner": "Gabrik_Murz",
+      "owner": "Alevtina_Murz",
       "owned": true
     },
     {
@@ -10308,7 +10308,7 @@
       "x": 2119.28,
       "y": 925.397,
       "price": 525500,
-      "owner": "Gabrik_Murz",
+      "owner": "Alevtina_Murz",
       "owned": true
     },
     {
