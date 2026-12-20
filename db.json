@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:10:02.960Z",
+  "updatedAt": "2026-12-20T08:10:40.396Z",
   "properties": [
     {
       "kind": "house",
@@ -1838,8 +1838,8 @@
       "x": 2100.84,
       "y": -1321.87,
       "price": 140000,
-      "owner": "Ris_Verbridge",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2028,8 +2028,8 @@
       "x": 2023.02,
       "y": -1052.95,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Michael_Crouch",
+      "owned": true
     },
     {
       "kind": "house",
@@ -3758,8 +3758,8 @@
       "x": 793.984,
       "y": -1707.43,
       "price": 600000,
-      "owner": null,
-      "owned": false
+      "owner": "Sango_Binance",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6468,8 +6468,8 @@
       "x": -44.953,
       "y": 1081.2,
       "price": 320000,
-      "owner": null,
-      "owned": false
+      "owner": "Kenny_Vance",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6518,8 +6518,8 @@
       "x": -247.866,
       "y": 1001.14,
       "price": 300000,
-      "owner": null,
-      "owned": false
+      "owner": "Lorenzo_Quattroki",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7198,8 +7198,8 @@
       "x": 805.377,
       "y": 358.444,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Mel_Gibson",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8828,8 +8828,8 @@
       "x": 1403.2,
       "y": 333.893,
       "price": 34000,
-      "owner": null,
-      "owned": false
+      "owner": "Dominic_DeSkalete",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8838,7 +8838,7 @@
       "x": 1461.09,
       "y": 342.466,
       "price": 35000,
-      "owner": "Mel_Gibson",
+      "owner": "Dominic_DeSkalete",
       "owned": true
     },
     {
@@ -8918,8 +8918,8 @@
       "x": 1299.18,
       "y": 140.34,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Dominic_DeSkalete",
+      "owned": true
     },
     {
       "kind": "house",
