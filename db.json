@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:58:24.365Z",
+  "updatedAt": "2026-12-21T01:05:02.772Z",
   "properties": [
     {
       "kind": "house",
@@ -1158,8 +1158,8 @@
       "x": 2439.68,
       "y": -1010.08,
       "price": 100000,
-      "owner": null,
-      "owned": false
+      "owner": "Aleksandre_Barretto",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1578,8 +1578,8 @@
       "x": 2147.67,
       "y": -1366.13,
       "price": 150000,
-      "owner": "Chase_Blackwood",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6188,8 +6188,8 @@
       "x": 2037,
       "y": 2663.98,
       "price": 382000,
-      "owner": null,
-      "owned": false
+      "owner": "Richald_Chavez",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6208,8 +6208,8 @@
       "x": 1989.13,
       "y": 2664.97,
       "price": 390000,
-      "owner": null,
-      "owned": false
+      "owner": "Tony_Areantti",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6218,8 +6218,8 @@
       "x": 1969.64,
       "y": 2664.25,
       "price": 390000,
-      "owner": null,
-      "owned": false
+      "owner": "Giga_Chad",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6228,8 +6228,8 @@
       "x": 1950.62,
       "y": 2664.37,
       "price": 405000,
-      "owner": null,
-      "owned": false
+      "owner": "Amfelayo_Descarado",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7928,8 +7928,8 @@
       "x": 2241.94,
       "y": -1882.07,
       "price": 77000,
-      "owner": null,
-      "owned": false
+      "owner": "Seth_Halvorsen",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7968,8 +7968,8 @@
       "x": 2380.61,
       "y": -1785.78,
       "price": 90000,
-      "owner": "Giga_Chad",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8038,8 +8038,8 @@
       "x": 2247.09,
       "y": -1795.92,
       "price": 91330,
-      "owner": "Ricardo_Islas",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
