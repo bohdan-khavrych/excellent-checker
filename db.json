@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T07:12:03.526Z",
+  "updatedAt": "2026-12-21T16:55:03.284Z",
   "properties": [
     {
       "kind": "house",
@@ -78,7 +78,7 @@
       "x": 1851.83,
       "y": -2070.45,
       "price": 100000,
-      "owner": "Anthony_Simmons",
+      "owner": "Alonso_Barroso",
       "owned": true
     },
     {
@@ -108,8 +108,8 @@
       "x": 1801.8,
       "y": -2098.94,
       "price": 80000,
-      "owner": "Caspar_Luger",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -618,8 +618,8 @@
       "x": 2437.95,
       "y": -2020.83,
       "price": 110000,
-      "owner": "Richard_Rolinson",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1578,8 +1578,8 @@
       "x": 2147.67,
       "y": -1366.13,
       "price": 150000,
-      "owner": null,
-      "owned": false
+      "owner": "Angello_Nostra",
+      "owned": true
     },
     {
       "kind": "house",
@@ -2358,8 +2358,8 @@
       "x": 470.67,
       "y": -1163.6,
       "price": 2250000,
-      "owner": "Kayode_Cobra",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -3178,8 +3178,8 @@
       "x": -2737.84,
       "y": 836.725,
       "price": 270000,
-      "owner": null,
-      "owned": false
+      "owner": "Anatolii_Slivko",
+      "owned": true
     },
     {
       "kind": "house",
@@ -3958,8 +3958,8 @@
       "x": 739.061,
       "y": -1418.51,
       "price": 1000000,
-      "owner": null,
-      "owned": false
+      "owner": "Caspar_Luger",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4648,8 +4648,8 @@
       "x": -2792.89,
       "y": -146.017,
       "price": 850000,
-      "owner": null,
-      "owned": false
+      "owner": "Guzman_Castellano",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5058,8 +5058,8 @@
       "x": 1564.55,
       "y": 2793.57,
       "price": 597000,
-      "owner": "Dino_Curtis",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -5758,8 +5758,8 @@
       "x": -2479.81,
       "y": 2449.27,
       "price": 410000,
-      "owner": null,
-      "owned": false
+      "owner": "Massima_Dniprovskiy",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6928,8 +6928,8 @@
       "x": -121.185,
       "y": 857.596,
       "price": 35000,
-      "owner": null,
-      "owned": false
+      "owner": "Pablo_Magic",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7068,8 +7068,8 @@
       "x": 1295.39,
       "y": 174.625,
       "price": 34000,
-      "owner": null,
-      "owned": false
+      "owner": "Martin_King",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7338,7 +7338,7 @@
       "x": 267.814,
       "y": -54.6225,
       "price": 130000,
-      "owner": "Clemente_Mendoza",
+      "owner": "Arturka_Torrez",
       "owned": true
     },
     {
@@ -7458,8 +7458,8 @@
       "x": 1595.59,
       "y": 2123.34,
       "price": 141000,
-      "owner": "Guzman_Castellano",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8218,7 +8218,7 @@
       "x": 1588.8,
       "y": -651.798,
       "price": 10000000,
-      "owner": "Ded_Moroz",
+      "owner": "Santa_CIaus",
       "owned": true
     },
     {
@@ -8898,8 +8898,8 @@
       "x": 1315.62,
       "y": 180.108,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Akuma_Sugiyama",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8928,8 +8928,8 @@
       "x": 1294.51,
       "y": 157.643,
       "price": 37000,
-      "owner": null,
-      "owned": false
+      "owner": "Gosha_Doronin",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8948,8 +8948,8 @@
       "x": 3212.2,
       "y": -390.046,
       "price": 10000000,
-      "owner": null,
-      "owned": false
+      "owner": "Kayode_Cobra",
+      "owned": true
     },
     {
       "kind": "house",
