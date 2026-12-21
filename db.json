@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:05:02.772Z",
+  "updatedAt": "2026-12-21T07:12:03.526Z",
   "properties": [
     {
       "kind": "house",
@@ -7608,8 +7608,8 @@
       "x": 1495.75,
       "y": 2027.11,
       "price": 50000,
-      "owner": "Godafrid_Sweetness",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9858,7 +9858,7 @@
       "x": -1465.63,
       "y": 1873.43,
       "price": 171000,
-      "owner": "Evgexa_Kamushkin",
+      "owner": "Godafrid_Sweetness",
       "owned": true
     },
     {
