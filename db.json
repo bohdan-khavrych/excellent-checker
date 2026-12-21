@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:55:03.284Z",
+  "updatedAt": "2026-12-21T23:28:08.979Z",
   "properties": [
     {
       "kind": "house",
@@ -108,8 +108,8 @@
       "x": 1801.8,
       "y": -2098.94,
       "price": 80000,
-      "owner": null,
-      "owned": false
+      "owner": "Fabio_Moore",
+      "owned": true
     },
     {
       "kind": "house",
@@ -368,7 +368,7 @@
       "x": 2066.25,
       "y": -1716.91,
       "price": 90000,
-      "owner": "Macho_Layers",
+      "owner": "Tommy_Slash",
       "owned": true
     },
     {
@@ -1868,7 +1868,7 @@
       "x": 2092.23,
       "y": -1166.27,
       "price": 170000,
-      "owner": "Leonardo_Murz",
+      "owner": "Sergio_Morozzi",
       "owned": true
     },
     {
@@ -1878,7 +1878,7 @@
       "x": 2091.6,
       "y": -1184.3,
       "price": 150000,
-      "owner": "Thomas_Levin",
+      "owner": "Mister_Snow",
       "owned": true
     },
     {
@@ -2058,7 +2058,7 @@
       "x": 1440.84,
       "y": -926.171,
       "price": 400000,
-      "owner": "Artem_Logachev",
+      "owner": "Shini_Namikadze",
       "owned": true
     },
     {
@@ -2208,8 +2208,8 @@
       "x": 984.544,
       "y": 1930.66,
       "price": 430000,
-      "owner": null,
-      "owned": false
+      "owner": "Alonso_Barroso",
+      "owned": true
     },
     {
       "kind": "house",
@@ -2628,7 +2628,7 @@
       "x": 168.398,
       "y": -1768.41,
       "price": 1570000,
-      "owner": "Nice_Ventura",
+      "owner": "Ayaz_Ata",
       "owned": true
     },
     {
@@ -2768,7 +2768,7 @@
       "x": 900.225,
       "y": -1447.46,
       "price": 1590000,
-      "owner": "Thomas_Levin",
+      "owner": "Mister_Snow",
       "owned": true
     },
     {
@@ -2878,7 +2878,7 @@
       "x": 1068.43,
       "y": -1081.43,
       "price": 450000,
-      "owner": "Nice_Ventura",
+      "owner": "Ayaz_Ata",
       "owned": true
     },
     {
@@ -3388,8 +3388,8 @@
       "x": -2099.58,
       "y": 897.361,
       "price": 1800000,
-      "owner": "Vinvicius_Caffrey",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6958,8 +6958,8 @@
       "x": -153.328,
       "y": 907.052,
       "price": 34000,
-      "owner": null,
-      "owned": false
+      "owner": "Santerro_Apalone",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7128,7 +7128,7 @@
       "x": 1435.03,
       "y": 334.95,
       "price": 36000,
-      "owner": "Anatolii_Slivko",
+      "owner": "Eru_Lawliet",
       "owned": true
     },
     {
@@ -7458,8 +7458,8 @@
       "x": 1595.59,
       "y": 2123.34,
       "price": 141000,
-      "owner": null,
-      "owned": false
+      "owner": "Tobias_Sweetness",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7698,8 +7698,8 @@
       "x": 1542.42,
       "y": 1996.42,
       "price": 50000,
-      "owner": "Tobias_Sweetness",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -7938,7 +7938,7 @@
       "x": 2284.59,
       "y": -1906.54,
       "price": 175000,
-      "owner": "Amfelayo_Descarado",
+      "owner": "Imperator_Simmons",
       "owned": true
     },
     {
@@ -8408,8 +8408,8 @@
       "x": 283.002,
       "y": -1616.28,
       "price": 500000,
-      "owner": null,
-      "owned": false
+      "owner": "Monique_Valois",
+      "owned": true
     },
     {
       "kind": "house",
@@ -9098,7 +9098,7 @@
       "x": 3390.73,
       "y": -323.002,
       "price": 10000000,
-      "owner": "Nice_Ventura",
+      "owner": "Ayaz_Ata",
       "owned": true
     },
     {
