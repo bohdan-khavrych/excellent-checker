@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:11:13.538Z",
+  "updatedAt": "2026-12-22T23:09:17.554Z",
   "properties": [
     {
       "kind": "house",
@@ -738,8 +738,8 @@
       "x": 2637.1,
       "y": -1991.68,
       "price": 113000,
-      "owner": null,
-      "owned": false
+      "owner": "Luis_Washington",
+      "owned": true
     },
     {
       "kind": "house",
@@ -748,8 +748,8 @@
       "x": 2635.46,
       "y": -2012.69,
       "price": 113000,
-      "owner": null,
-      "owned": false
+      "owner": "Poh_Cho",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1618,8 +1618,8 @@
       "x": 2191.13,
       "y": -1455.77,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "Quizzy_Nevemore",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1638,8 +1638,8 @@
       "x": 2230.46,
       "y": -1397.23,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "Fredo_Santana",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1908,8 +1908,8 @@
       "x": 1955.13,
       "y": -1115.4,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Lord_Winchester",
+      "owned": true
     },
     {
       "kind": "house",
@@ -3318,8 +3318,8 @@
       "x": -2368.82,
       "y": 740.664,
       "price": 320000,
-      "owner": null,
-      "owned": false
+      "owner": "Donnie_Brigante",
+      "owned": true
     },
     {
       "kind": "house",
@@ -3698,7 +3698,7 @@
       "x": 1142.12,
       "y": -1094.07,
       "price": 400000,
-      "owner": "Damian_Velasco",
+      "owner": "Matteo_Murzella",
       "owned": true
     },
     {
@@ -5078,8 +5078,8 @@
       "x": 1637.8,
       "y": 2802.33,
       "price": 546000,
-      "owner": null,
-      "owned": false
+      "owner": "Rocky_Bueno",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5338,8 +5338,8 @@
       "x": -2214.4,
       "y": -2451.59,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Samurai_Nesk",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5878,8 +5878,8 @@
       "x": -1459.29,
       "y": 2653.38,
       "price": 52100,
-      "owner": null,
-      "owned": false
+      "owner": "Pasquale_Megot",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6328,8 +6328,8 @@
       "x": 2018.62,
       "y": 2766.68,
       "price": 1150000,
-      "owner": "Max_Redman",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -7318,7 +7318,7 @@
       "x": 252.828,
       "y": -92.4046,
       "price": 150000,
-      "owner": "Maksym_Medow",
+      "owner": "Chad_Murray",
       "owned": true
     },
     {
@@ -7938,7 +7938,7 @@
       "x": 2284.59,
       "y": -1906.54,
       "price": 175000,
-      "owner": "Imperator_Simmons",
+      "owner": "Armando_Guerrero",
       "owned": true
     },
     {
@@ -7968,8 +7968,8 @@
       "x": 2380.61,
       "y": -1785.78,
       "price": 90000,
-      "owner": null,
-      "owned": false
+      "owner": "Danny_Vuu",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7988,8 +7988,8 @@
       "x": 2345.51,
       "y": -1785.71,
       "price": 87000,
-      "owner": "Armando_Alessandrini",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8958,8 +8958,8 @@
       "x": 3151.32,
       "y": -346.761,
       "price": 10000000,
-      "owner": null,
-      "owned": false
+      "owner": "Armando_Alessandrini",
+      "owned": true
     },
     {
       "kind": "house",
@@ -9008,8 +9008,8 @@
       "x": 3187.15,
       "y": -141.264,
       "price": 10000000,
-      "owner": null,
-      "owned": false
+      "owner": "Daniels_Rogers",
+      "owned": true
     },
     {
       "kind": "house",
@@ -9018,8 +9018,8 @@
       "x": 3126.6,
       "y": -97.9587,
       "price": 10000000,
-      "owner": null,
-      "owned": false
+      "owner": "Tony_Hollister",
+      "owned": true
     },
     {
       "kind": "house",
@@ -9058,8 +9058,8 @@
       "x": 3314.59,
       "y": -128.538,
       "price": 10000000,
-      "owner": null,
-      "owned": false
+      "owner": "Argentarius_Dark",
+      "owned": true
     },
     {
       "kind": "house",
