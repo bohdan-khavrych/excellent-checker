@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:27:22.981Z",
+  "updatedAt": "2026-12-22T18:11:13.538Z",
   "properties": [
     {
       "kind": "house",
@@ -58,7 +58,7 @@
       "x": 1895.66,
       "y": -2068.9,
       "price": 100000,
-      "owner": "Mel_Gibson",
+      "owner": "Samuel_Clemenza",
       "owned": true
     },
     {
@@ -78,7 +78,7 @@
       "x": 1851.83,
       "y": -2070.45,
       "price": 100000,
-      "owner": "Alonso_Barroso",
+      "owner": "Salvador_Clemenza",
       "owned": true
     },
     {
@@ -608,7 +608,7 @@
       "x": 2362.98,
       "y": -1643.16,
       "price": 60000,
-      "owner": "Donnie_Brigante",
+      "owner": "Imperator_Simmons",
       "owned": true
     },
     {
@@ -638,8 +638,8 @@
       "x": 2486.38,
       "y": -2021.55,
       "price": 115000,
-      "owner": "Monserrrrrrrr_Saxa",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -648,8 +648,8 @@
       "x": 2507.97,
       "y": -2021.03,
       "price": 111000,
-      "owner": "Dexter_Scaletta",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1108,8 +1108,8 @@
       "x": 2427.22,
       "y": -1135.79,
       "price": 120000,
-      "owner": null,
-      "owned": false
+      "owner": "Samurai_Nesk",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1188,8 +1188,8 @@
       "x": 2389.29,
       "y": -1037.02,
       "price": 70000,
-      "owner": null,
-      "owned": false
+      "owner": "Smith_Jimenaz",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1208,8 +1208,8 @@
       "x": 2335.19,
       "y": -1045.99,
       "price": 70000,
-      "owner": null,
-      "owned": false
+      "owner": "Riviera_Tape",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1518,8 +1518,8 @@
       "x": 2146.78,
       "y": -1470.51,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Melvin_Crespo",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1908,8 +1908,8 @@
       "x": 1955.13,
       "y": -1115.4,
       "price": 140000,
-      "owner": "Armando_Samurai",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2208,7 +2208,7 @@
       "x": 984.544,
       "y": 1930.66,
       "price": 430000,
-      "owner": "Alonso_Barroso",
+      "owner": "Salvador_Clemenza",
       "owned": true
     },
     {
@@ -3698,7 +3698,7 @@
       "x": 1142.12,
       "y": -1094.07,
       "price": 400000,
-      "owner": "Kevin_Escobar",
+      "owner": "Damian_Velasco",
       "owned": true
     },
     {
@@ -4358,8 +4358,8 @@
       "x": 2317.12,
       "y": 690.71,
       "price": 970000,
-      "owner": null,
-      "owned": false
+      "owner": "Asuka_Sykes",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6018,8 +6018,8 @@
       "x": 1942.76,
       "y": 742.499,
       "price": 180000,
-      "owner": null,
-      "owned": false
+      "owner": "Zuhrat_Love",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7008,8 +7008,8 @@
       "x": -56.5929,
       "y": 935.33,
       "price": 32000,
-      "owner": null,
-      "owned": false
+      "owner": "Rin_Mori",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7158,7 +7158,7 @@
       "x": 1413.21,
       "y": 363.135,
       "price": 36000,
-      "owner": "Akiyama_Arishima",
+      "owner": "Leo_Pettis",
       "owned": true
     },
     {
@@ -7848,8 +7848,8 @@
       "x": 1453.8,
       "y": 2027,
       "price": 50000,
-      "owner": "Daryi_Sobakov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9368,7 +9368,7 @@
       "x": -144.16,
       "y": 1225.21,
       "price": 155000,
-      "owner": "William_Montavero",
+      "owner": "Pasquale_Quincy",
       "owned": true
     },
     {
@@ -9468,7 +9468,7 @@
       "x": 171.858,
       "y": -200.856,
       "price": 170000,
-      "owner": "Ralph_Montavero",
+      "owner": "Che_Montavero",
       "owned": true
     },
     {
@@ -9798,7 +9798,7 @@
       "x": 2452.51,
       "y": 2065.19,
       "price": 230000,
-      "owner": "Damian_Velasco",
+      "owner": "Dario_Curtis",
       "owned": true
     },
     {
