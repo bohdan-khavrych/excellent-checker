@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:19:10.374Z",
+  "updatedAt": "2026-12-23T10:31:14.509Z",
   "properties": [
     {
       "kind": "house",
@@ -198,8 +198,8 @@
       "x": 1715.17,
       "y": -2125.43,
       "price": 88000,
-      "owner": "Sam_Feldt",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6938,8 +6938,8 @@
       "x": -123.171,
       "y": 874.883,
       "price": 42000,
-      "owner": null,
-      "owned": false
+      "owner": "Kevin_Swagger",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6978,8 +6978,8 @@
       "x": -92.0501,
       "y": 887.069,
       "price": 36000,
-      "owner": null,
-      "owned": false
+      "owner": "Maximiliano_Blanco",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8078,8 +8078,8 @@
       "x": -2160.15,
       "y": 1030.35,
       "price": 180000,
-      "owner": null,
-      "owned": false
+      "owner": "Sam_Feldt",
+      "owned": true
     },
     {
       "kind": "house",
@@ -10588,7 +10588,7 @@
       "x": -1808.73,
       "y": 945.888,
       "price": 145300,
-      "owner": "Goose_Goth",
+      "owner": "Godafrid_Sweetness",
       "owned": true
     },
     {
