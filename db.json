@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:31:14.509Z",
+  "updatedAt": "2026-12-23T17:31:45.556Z",
   "properties": [
     {
       "kind": "house",
@@ -608,7 +608,7 @@
       "x": 2362.98,
       "y": -1643.16,
       "price": 60000,
-      "owner": "Imperator_Simmons",
+      "owner": "Armando_Alessandrini",
       "owned": true
     },
     {
@@ -738,8 +738,8 @@
       "x": 2637.1,
       "y": -1991.68,
       "price": 113000,
-      "owner": "Luis_Washington",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1578,7 +1578,7 @@
       "x": 2147.67,
       "y": -1366.13,
       "price": 150000,
-      "owner": "Angello_Nostra",
+      "owner": "Imperator_Simmons",
       "owned": true
     },
     {
@@ -2578,7 +2578,7 @@
       "x": 559.401,
       "y": -1076.22,
       "price": 1899000,
-      "owner": "Ichiro_Fallen",
+      "owner": "Kevin_Muller",
       "owned": true
     },
     {
@@ -3038,8 +3038,8 @@
       "x": -2576.42,
       "y": -118.732,
       "price": 406000,
-      "owner": null,
-      "owned": false
+      "owner": "Kisel_Morency",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4698,7 +4698,7 @@
       "x": -2722.04,
       "y": -127.999,
       "price": 800000,
-      "owner": "Jeff_Monson",
+      "owner": "Kadzyo_Taoka",
       "owned": true
     },
     {
@@ -5088,8 +5088,8 @@
       "x": 1618.34,
       "y": 2801.38,
       "price": 561000,
-      "owner": null,
-      "owned": false
+      "owner": "Catherine_Bueno",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5128,8 +5128,8 @@
       "x": 2560.23,
       "y": 1561.85,
       "price": 580000,
-      "owner": null,
-      "owned": false
+      "owner": "Poh_Cho",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6318,8 +6318,8 @@
       "x": 2039.45,
       "y": 2766.32,
       "price": 1230000,
-      "owner": "Merry_Christmas",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8888,8 +8888,8 @@
       "x": 1303.6,
       "y": 186.089,
       "price": 34000,
-      "owner": "Kevin_Muller",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9048,8 +9048,8 @@
       "x": 3366.02,
       "y": -74.2684,
       "price": 10000000,
-      "owner": null,
-      "owned": false
+      "owner": "Merry_Christmas",
+      "owned": true
     },
     {
       "kind": "house",
@@ -9848,7 +9848,7 @@
       "x": 1599.2,
       "y": 2221.84,
       "price": 283000,
-      "owner": "Geyms_Matias",
+      "owner": "Teiro_Biennale",
       "owned": true
     },
     {
@@ -10458,7 +10458,7 @@
       "x": -1514.73,
       "y": 2518.95,
       "price": 2500000,
-      "owner": "Ichiro_Fallen",
+      "owner": "Gavrilia_Escobar",
       "owned": true
     },
     {
