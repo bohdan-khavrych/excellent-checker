@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:39:18.675Z",
+  "updatedAt": "2026-12-24T21:34:01.298Z",
   "properties": [
     {
       "kind": "house",
@@ -1538,7 +1538,7 @@
       "x": 2149.84,
       "y": -1433.84,
       "price": 130000,
-      "owner": "Polina_Volker",
+      "owner": "Kizaru_Hellatrigger",
       "owned": true
     },
     {
@@ -1568,8 +1568,8 @@
       "x": 2129.5,
       "y": -1361.69,
       "price": 120000,
-      "owner": "Dauren_Uzakbaev",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1998,7 +1998,7 @@
       "x": 2108.85,
       "y": -1000.76,
       "price": 160000,
-      "owner": "Imperator_Simmons",
+      "owner": "Leonardo_Clemenza",
       "owned": true
     },
     {
@@ -4368,8 +4368,8 @@
       "x": 2228.25,
       "y": 734.924,
       "price": 540000,
-      "owner": "Koma_Soto",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -5058,8 +5058,8 @@
       "x": 1564.55,
       "y": 2793.57,
       "price": 597000,
-      "owner": null,
-      "owned": false
+      "owner": "Angel_Moon",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5118,8 +5118,8 @@
       "x": 2532.77,
       "y": 1507.72,
       "price": 580000,
-      "owner": null,
-      "owned": false
+      "owner": "Luis_Washington",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6798,7 +6798,7 @@
       "x": -1427.05,
       "y": 2171.32,
       "price": 36000,
-      "owner": "Alexio_Cobra",
+      "owner": "Ken_Honda",
       "owned": true
     },
     {
@@ -7528,8 +7528,8 @@
       "x": 1641.72,
       "y": 2044.92,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "Johnny_Vietnam",
+      "owned": true
     },
     {
       "kind": "house",
