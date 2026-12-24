@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:19:34.591Z",
+  "updatedAt": "2026-12-24T16:39:18.675Z",
   "properties": [
     {
       "kind": "house",
@@ -308,7 +308,7 @@
       "x": 2016.54,
       "y": -1641.55,
       "price": 169000,
-      "owner": "Drakula_Ward",
+      "owner": "Godafrid_Sweetness",
       "owned": true
     },
     {
@@ -528,7 +528,7 @@
       "x": 2523.25,
       "y": -1679.46,
       "price": 141000,
-      "owner": "Damian_Velasco",
+      "owner": "Lil_Uzi",
       "owned": true
     },
     {
@@ -788,7 +788,7 @@
       "x": 2851.89,
       "y": -1365.91,
       "price": 550000,
-      "owner": "Lil_Uzi",
+      "owner": "Evelina_Visconti",
       "owned": true
     },
     {
@@ -1408,8 +1408,8 @@
       "x": 2434.81,
       "y": -1289.28,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Akiyama_Arishima",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1828,8 +1828,8 @@
       "x": 2126.58,
       "y": -1320.85,
       "price": 350000,
-      "owner": "Cherry_Welmore",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1888,8 +1888,8 @@
       "x": 2045.43,
       "y": -1116.64,
       "price": 150000,
-      "owner": "Rocco_Mancini",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2438,7 +2438,7 @@
       "x": 432.226,
       "y": -1253.88,
       "price": 700000,
-      "owner": "Robbe_Manhattan",
+      "owner": "Mikki_Costayne",
       "owned": true
     },
     {
@@ -3388,8 +3388,8 @@
       "x": -2099.58,
       "y": 897.361,
       "price": 1800000,
-      "owner": null,
-      "owned": false
+      "owner": "Maksym_Medow",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4978,8 +4978,8 @@
       "x": 1646.44,
       "y": 2570.31,
       "price": 560000,
-      "owner": null,
-      "owned": false
+      "owner": "Sergio_Clemenza",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5968,8 +5968,8 @@
       "x": -1482.5,
       "y": 2702.52,
       "price": 51000,
-      "owner": null,
-      "owned": false
+      "owner": "Den_Markowkin",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6018,8 +6018,8 @@
       "x": 1942.76,
       "y": 742.499,
       "price": 180000,
-      "owner": "Zuhrat_Love",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8928,7 +8928,7 @@
       "x": 1294.51,
       "y": 157.643,
       "price": 37000,
-      "owner": "Gosha_Doronin",
+      "owner": "Cruz_Cruz",
       "owned": true
     },
     {
@@ -9408,7 +9408,7 @@
       "x": 454.1,
       "y": -1478,
       "price": 745000,
-      "owner": "Gamulya_Flocka",
+      "owner": "Salvador_Lendazzo",
       "owned": true
     },
     {
@@ -9858,7 +9858,7 @@
       "x": -1465.63,
       "y": 1873.43,
       "price": 171000,
-      "owner": "Koma_Soto",
+      "owner": "Drakula_Ward",
       "owned": true
     },
     {
