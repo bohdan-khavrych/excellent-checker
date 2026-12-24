@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T02:35:12.471Z",
+  "updatedAt": "2026-12-24T09:19:34.591Z",
   "properties": [
     {
       "kind": "house",
@@ -1888,7 +1888,7 @@
       "x": 2045.43,
       "y": -1116.64,
       "price": 150000,
-      "owner": "Sonny_Forelly",
+      "owner": "Rocco_Mancini",
       "owned": true
     },
     {
@@ -4018,8 +4018,8 @@
       "x": -2240.52,
       "y": 786.229,
       "price": 371000,
-      "owner": null,
-      "owned": false
+      "owner": "John_Calymon",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5658,8 +5658,8 @@
       "x": -2074.86,
       "y": -2526.81,
       "price": 39000,
-      "owner": "Jack_Guerro",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6538,8 +6538,8 @@
       "x": -886.497,
       "y": 1514.17,
       "price": 35000,
-      "owner": null,
-      "owned": false
+      "owner": "Cody_Foster",
+      "owned": true
     },
     {
       "kind": "house",
