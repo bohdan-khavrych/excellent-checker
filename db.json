@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:08:01.117Z",
+  "updatedAt": "2026-12-24T02:35:12.471Z",
   "properties": [
     {
       "kind": "house",
@@ -968,8 +968,8 @@
       "x": 2512.74,
       "y": -1027.17,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Rocco_Mancini",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6168,8 +6168,8 @@
       "x": -1603.86,
       "y": 2689.75,
       "price": 52740,
-      "owner": null,
-      "owned": false
+      "owner": "Don_Mefedron",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8068,8 +8068,8 @@
       "x": 2363.58,
       "y": 1642.6,
       "price": 60000,
-      "owner": null,
-      "owned": false
+      "owner": "Nawaki_Senju",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8888,8 +8888,8 @@
       "x": 1303.6,
       "y": 186.089,
       "price": 34000,
-      "owner": null,
-      "owned": false
+      "owner": "Gene_Mokujin",
+      "owned": true
     },
     {
       "kind": "house",
