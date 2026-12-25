@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:44:51.916Z",
+  "updatedAt": "2026-12-25T08:10:46.891Z",
   "properties": [
     {
       "kind": "house",
@@ -1408,8 +1408,8 @@
       "x": 2434.81,
       "y": -1289.28,
       "price": 140000,
-      "owner": "Akiyama_Arishima",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2428,7 +2428,7 @@
       "x": 189.48,
       "y": -1308.16,
       "price": 2680000,
-      "owner": "Alexio_Cobra",
+      "owner": "Dean_Winchester",
       "owned": true
     },
     {
@@ -3948,7 +3948,7 @@
       "x": 685.528,
       "y": -1421.91,
       "price": 960000,
-      "owner": "Migel_Moldovan",
+      "owner": "Moralez_Manhattan",
       "owned": true
     },
     {
@@ -8858,7 +8858,7 @@
       "x": 1475.37,
       "y": 372.727,
       "price": 39000,
-      "owner": "Migel_Moldovan",
+      "owner": "Moralez_Manhattan",
       "owned": true
     },
     {
