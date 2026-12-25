@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:10:46.891Z",
+  "updatedAt": "2026-12-25T15:45:29.478Z",
   "properties": [
     {
       "kind": "house",
@@ -308,7 +308,7 @@
       "x": 2016.54,
       "y": -1641.55,
       "price": 169000,
-      "owner": "Godafrid_Sweetness",
+      "owner": "Imperator_Simmons",
       "owned": true
     },
     {
@@ -328,7 +328,7 @@
       "x": 2067.71,
       "y": -1628.83,
       "price": 150000,
-      "owner": "Lautaro_Mitchell",
+      "owner": "Lyle_Scott",
       "owned": true
     },
     {
@@ -548,7 +548,7 @@
       "x": 2513.69,
       "y": -1650.24,
       "price": 70000,
-      "owner": "Lorenzo_Meloni",
+      "owner": "Den_Markowkin",
       "owned": true
     },
     {
@@ -1498,7 +1498,7 @@
       "x": 2484.46,
       "y": -28.3926,
       "price": 192000,
-      "owner": "Gabriel_Martell",
+      "owner": "Lorenzo_Meloni",
       "owned": true
     },
     {
@@ -1518,7 +1518,7 @@
       "x": 2146.78,
       "y": -1470.51,
       "price": 140000,
-      "owner": "Melvin_Crespo",
+      "owner": "Lautaro_Mitchell",
       "owned": true
     },
     {
@@ -1568,8 +1568,8 @@
       "x": 2129.5,
       "y": -1361.69,
       "price": 120000,
-      "owner": null,
-      "owned": false
+      "owner": "Lautaro_Mitchell",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1888,8 +1888,8 @@
       "x": 2045.43,
       "y": -1116.64,
       "price": 150000,
-      "owner": null,
-      "owned": false
+      "owner": "Melvin_Crespo",
+      "owned": true
     },
     {
       "kind": "house",
@@ -2868,7 +2868,7 @@
       "x": 1127.94,
       "y": -1021.2,
       "price": 1455000,
-      "owner": "Alex_Exsellent",
+      "owner": "Richard_Markowkin",
       "owned": true
     },
     {
@@ -3378,8 +3378,8 @@
       "x": -2159.23,
       "y": 786.146,
       "price": 360000,
-      "owner": "Albert_Parker",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -3698,7 +3698,7 @@
       "x": 1142.12,
       "y": -1094.07,
       "price": 400000,
-      "owner": "Matteo_Murzella",
+      "owner": "Seymour_Virsetti",
       "owned": true
     },
     {
@@ -4638,8 +4638,8 @@
       "x": -2789.8,
       "y": -181.36,
       "price": 900000,
-      "owner": null,
-      "owned": false
+      "owner": "Angel_Altezaa",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4748,8 +4748,8 @@
       "x": 984.978,
       "y": 2343.63,
       "price": 430000,
-      "owner": "Lyle_Scott",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6038,8 +6038,8 @@
       "x": 2066.13,
       "y": 2721.83,
       "price": 390000,
-      "owner": null,
-      "owned": false
+      "owner": "Danny_Vuu",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7968,8 +7968,8 @@
       "x": 2380.61,
       "y": -1785.78,
       "price": 90000,
-      "owner": "Danny_Vuu",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8038,8 +8038,8 @@
       "x": 2247.09,
       "y": -1795.92,
       "price": 91330,
-      "owner": null,
-      "owned": false
+      "owner": "Mia_Moore",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8658,8 +8658,8 @@
       "x": 276.472,
       "y": -1620.32,
       "price": 500000,
-      "owner": "Madd_Dogg",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9408,7 +9408,7 @@
       "x": 454.1,
       "y": -1478,
       "price": 745000,
-      "owner": "Salvador_Lendazzo",
+      "owner": "Leo_Lendazzo",
       "owned": true
     },
     {
@@ -9858,7 +9858,7 @@
       "x": -1465.63,
       "y": 1873.43,
       "price": 171000,
-      "owner": "Drakula_Ward",
+      "owner": "Federico_Gattuso",
       "owned": true
     },
     {
@@ -10358,7 +10358,7 @@
       "x": -2410.99,
       "y": 968.546,
       "price": 525500,
-      "owner": "Carlo_Oddi",
+      "owner": "Kayode_Cobra",
       "owned": true
     },
     {
@@ -10588,7 +10588,7 @@
       "x": -1808.73,
       "y": 945.888,
       "price": 145300,
-      "owner": "Godafrid_Sweetness",
+      "owner": "Imperator_Simmons",
       "owned": true
     },
     {
@@ -10628,7 +10628,7 @@
       "x": 1643.68,
       "y": -1520.75,
       "price": 1420000,
-      "owner": "Maksym_Medow",
+      "owner": "Den_Markowkin",
       "owned": true
     },
     {
@@ -10648,7 +10648,7 @@
       "x": 1605.4,
       "y": 707.572,
       "price": 1420000,
-      "owner": "Maksym_Medow",
+      "owner": "Den_Markowkin",
       "owned": true
     },
     {
