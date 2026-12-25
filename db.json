@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:34:01.298Z",
+  "updatedAt": "2026-12-25T01:44:51.916Z",
   "properties": [
     {
       "kind": "house",
@@ -1498,7 +1498,7 @@
       "x": 2484.46,
       "y": -28.3926,
       "price": 192000,
-      "owner": "Victor_Auditore",
+      "owner": "Gabriel_Martell",
       "owned": true
     },
     {
@@ -1638,8 +1638,8 @@
       "x": 2230.46,
       "y": -1397.23,
       "price": 130000,
-      "owner": "Fredo_Santana",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1828,8 +1828,8 @@
       "x": 2126.58,
       "y": -1320.85,
       "price": 350000,
-      "owner": null,
-      "owned": false
+      "owner": "Fredo_Santana",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4138,7 +4138,7 @@
       "x": 2449.05,
       "y": 689.874,
       "price": 760000,
-      "owner": "Cruz_Ventura",
+      "owner": "Rudy_Delador",
       "owned": true
     },
     {
@@ -6938,8 +6938,8 @@
       "x": -123.171,
       "y": 874.883,
       "price": 42000,
-      "owner": null,
-      "owned": false
+      "owner": "Sergio_Murz",
+      "owned": true
     },
     {
       "kind": "house",
@@ -9038,8 +9038,8 @@
       "x": 3310.32,
       "y": -79.7904,
       "price": 10000000,
-      "owner": null,
-      "owned": false
+      "owner": "Apollon_Watson",
+      "owned": true
     },
     {
       "kind": "house",
