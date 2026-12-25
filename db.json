@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:45:29.478Z",
+  "updatedAt": "2026-12-25T20:55:52.567Z",
   "properties": [
     {
       "kind": "house",
@@ -678,8 +678,8 @@
       "x": 2508.42,
       "y": -1998.37,
       "price": 110000,
-      "owner": "Mihail_Prokopovich",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1498,7 +1498,7 @@
       "x": 2484.46,
       "y": -28.3926,
       "price": 192000,
-      "owner": "Lorenzo_Meloni",
+      "owner": "Lorenzo_Cobra",
       "owned": true
     },
     {
@@ -2358,7 +2358,7 @@
       "x": 470.67,
       "y": -1163.6,
       "price": 2250000,
-      "owner": "Chepa_Cheplya",
+      "owner": "Remir_Remirov",
       "owned": true
     },
     {
@@ -2868,7 +2868,7 @@
       "x": 1127.94,
       "y": -1021.2,
       "price": 1455000,
-      "owner": "Richard_Markowkin",
+      "owner": "Maximillian_Mitchell",
       "owned": true
     },
     {
@@ -3188,8 +3188,8 @@
       "x": -2709.74,
       "y": 803.084,
       "price": 270000,
-      "owner": null,
-      "owned": false
+      "owner": "Gordon_Matthews",
+      "owned": true
     },
     {
       "kind": "house",
@@ -3458,8 +3458,8 @@
       "x": -2024.46,
       "y": 1275.92,
       "price": 250000,
-      "owner": "Vasya_Vasilkov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -3778,8 +3778,8 @@
       "x": 797.265,
       "y": -1729.4,
       "price": 450000,
-      "owner": "Pack_Pie",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -7098,8 +7098,8 @@
       "x": 1451.56,
       "y": 375.708,
       "price": 32000,
-      "owner": "Gordon_Matthews",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -7428,7 +7428,7 @@
       "x": 1550.2,
       "y": 2096.49,
       "price": 150000,
-      "owner": "Lorenzo_Meloni",
+      "owner": "Maximiliano_Blanco",
       "owned": true
     },
     {
@@ -8408,8 +8408,8 @@
       "x": 283.002,
       "y": -1616.28,
       "price": 500000,
-      "owner": "Monique_Valois",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8698,7 +8698,7 @@
       "x": 276.284,
       "y": -1620.39,
       "price": 500000,
-      "owner": "Ace_Ventura",
+      "owner": "Hinata_Hayakava",
       "owned": true
     },
     {
@@ -9118,7 +9118,7 @@
       "x": 3395.55,
       "y": -371.772,
       "price": 10000000,
-      "owner": "Ace_Ventura",
+      "owner": "Hinata_Hayakava",
       "owned": true
     },
     {
@@ -9388,7 +9388,7 @@
       "x": 499.4,
       "y": -1360.48,
       "price": 940000,
-      "owner": "Matteo_Murzella",
+      "owner": "Sergio_Murz",
       "owned": true
     },
     {
@@ -9458,7 +9458,7 @@
       "x": 279.586,
       "y": -1435.4,
       "price": 650000,
-      "owner": "Ace_Ventura",
+      "owner": "Hinata_Hayakava",
       "owned": true
     },
     {
@@ -9678,7 +9678,7 @@
       "x": -89.6112,
       "y": 1378.27,
       "price": 311000,
-      "owner": "Alevtina_Murz",
+      "owner": "Melvin_Crespo",
       "owned": true
     },
     {
@@ -10178,7 +10178,7 @@
       "x": 1504.56,
       "y": 2703.59,
       "price": 1500000,
-      "owner": "Slappino_Bellucci",
+      "owner": "Damian_Velasco",
       "owned": true
     },
     {
