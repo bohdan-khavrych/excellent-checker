@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:55:52.567Z",
+  "updatedAt": "2026-12-26T00:57:42.481Z",
   "properties": [
     {
       "kind": "house",
@@ -3668,7 +3668,7 @@
       "x": 1285.26,
       "y": -1091.58,
       "price": 400000,
-      "owner": "Jesus_Soprano",
+      "owner": "Salvador_Lendazzo",
       "owned": true
     },
     {
@@ -3688,7 +3688,7 @@
       "x": 1141.81,
       "y": -1068.6,
       "price": 400000,
-      "owner": "Salvador_Lendazzo",
+      "owner": "Patrick_McDuck",
       "owned": true
     },
     {
@@ -5438,7 +5438,7 @@
       "x": 2324.46,
       "y": 162.369,
       "price": 225000,
-      "owner": "Mikchail_Lobeks",
+      "owner": "Gabriel_Martell",
       "owned": true
     },
     {
