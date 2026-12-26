@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:57:42.481Z",
+  "updatedAt": "2026-12-26T07:06:52.605Z",
   "properties": [
     {
       "kind": "house",
@@ -5358,8 +5358,8 @@
       "x": -2174.08,
       "y": -2481.85,
       "price": 145000,
-      "owner": "Space_Deathbringer",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6538,8 +6538,8 @@
       "x": -886.497,
       "y": 1514.17,
       "price": 35000,
-      "owner": "Cody_Foster",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
