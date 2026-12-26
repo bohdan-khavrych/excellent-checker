@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T18:49:50.737Z",
+  "updatedAt": "2026-12-26T22:30:57.095Z",
   "properties": [
     {
       "kind": "house",
@@ -208,8 +208,8 @@
       "x": 1734.69,
       "y": -2130.34,
       "price": 79000,
-      "owner": "Veronika_Luger",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1428,7 +1428,7 @@
       "x": 2472.96,
       "y": -1238.12,
       "price": 160000,
-      "owner": "Scrooge_Winchester",
+      "owner": "Bill_Goodman",
       "owned": true
     },
     {
@@ -3778,8 +3778,8 @@
       "x": 797.265,
       "y": -1729.4,
       "price": 450000,
-      "owner": null,
-      "owned": false
+      "owner": "Nova_Morpheus",
+      "owned": true
     },
     {
       "kind": "house",
@@ -3948,7 +3948,7 @@
       "x": 685.528,
       "y": -1421.91,
       "price": 960000,
-      "owner": "Robbe_Manhattan",
+      "owner": "Veronika_Luger",
       "owned": true
     },
     {
@@ -6298,8 +6298,8 @@
       "x": 2037.26,
       "y": 2721.83,
       "price": 405000,
-      "owner": "Tim_Stivenson",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9758,7 +9758,7 @@
       "x": 2507.44,
       "y": 1242.26,
       "price": 420000,
-      "owner": "Roberto_Catton",
+      "owner": "Catalina_Concilietti",
       "owned": true
     },
     {
@@ -9978,7 +9978,7 @@
       "x": -2062.42,
       "y": -60.6317,
       "price": 1100000,
-      "owner": "Imperator_Simmons",
+      "owner": "Santa_CIaus",
       "owned": true
     },
     {
@@ -10698,7 +10698,7 @@
       "x": 1234.89,
       "y": -1158.35,
       "price": 2500000,
-      "owner": "Salvador_Ortega",
+      "owner": "Maksym_Medow",
       "owned": true
     },
     {
