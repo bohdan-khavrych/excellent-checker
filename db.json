@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:52:18.389Z",
+  "updatedAt": "2026-12-27T23:25:01.521Z",
   "properties": [
     {
       "kind": "house",
@@ -1078,8 +1078,8 @@
       "x": 2407.82,
       "y": -1106.95,
       "price": 177000,
-      "owner": null,
-      "owned": false
+      "owner": "Tom_Clansys",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6798,7 +6798,7 @@
       "x": -1427.05,
       "y": 2171.32,
       "price": 36000,
-      "owner": "Ken_Honda",
+      "owner": "Alexio_Cobra",
       "owned": true
     },
     {
@@ -6918,7 +6918,7 @@
       "x": -207.823,
       "y": 1119.28,
       "price": 1200000,
-      "owner": "Shun_Kazama",
+      "owner": "Arturka_Torrez",
       "owned": true
     },
     {
@@ -7338,7 +7338,7 @@
       "x": 267.814,
       "y": -54.6225,
       "price": 130000,
-      "owner": "Arturka_Torrez",
+      "owner": "Imperator_Simmons",
       "owned": true
     },
     {
@@ -8668,8 +8668,8 @@
       "x": 289.946,
       "y": -1617.4,
       "price": 500000,
-      "owner": null,
-      "owned": false
+      "owner": "Bruce_Long",
+      "owned": true
     },
     {
       "kind": "house",
@@ -9228,7 +9228,7 @@
       "x": 2244.34,
       "y": -1665.55,
       "price": 900000,
-      "owner": "Benjamin_Ellison",
+      "owner": "Tupac_Shakur",
       "owned": true
     },
     {
@@ -9788,7 +9788,7 @@
       "x": 2546.56,
       "y": 1972.67,
       "price": 970000,
-      "owner": "Shun_Kazama",
+      "owner": "Jhon_Walker",
       "owned": true
     },
     {
