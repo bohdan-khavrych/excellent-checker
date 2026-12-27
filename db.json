@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:51:47.210Z",
+  "updatedAt": "2026-12-27T07:58:35.773Z",
   "properties": [
     {
       "kind": "house",
@@ -6498,8 +6498,8 @@
       "x": -258.334,
       "y": 1043.8,
       "price": 300000,
-      "owner": null,
-      "owned": false
+      "owner": "Pio_Dorado",
+      "owned": true
     },
     {
       "kind": "house",
