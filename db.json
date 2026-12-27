@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:15:24.782Z",
+  "updatedAt": "2026-12-27T19:52:18.389Z",
   "properties": [
     {
       "kind": "house",
@@ -1528,8 +1528,8 @@
       "x": 2152.21,
       "y": -1446.58,
       "price": 140000,
-      "owner": null,
-      "owned": false
+      "owner": "Qwix_Armado",
+      "owned": true
     },
     {
       "kind": "house",
@@ -2698,8 +2698,8 @@
       "x": 693.548,
       "y": -1705.75,
       "price": 740000,
-      "owner": null,
-      "owned": false
+      "owner": "Austin_Livermore",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6508,8 +6508,8 @@
       "x": -278.926,
       "y": 1003.14,
       "price": 320000,
-      "owner": null,
-      "owned": false
+      "owner": "Hugo_Hegwin",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8018,8 +8018,8 @@
       "x": 2290.14,
       "y": -1795.87,
       "price": 90000,
-      "owner": null,
-      "owned": false
+      "owner": "Brace_Knight",
+      "owned": true
     },
     {
       "kind": "house",
