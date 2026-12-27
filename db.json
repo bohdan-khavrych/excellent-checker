@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:58:35.773Z",
+  "updatedAt": "2026-12-27T15:15:24.782Z",
   "properties": [
     {
       "kind": "house",
@@ -328,8 +328,8 @@
       "x": 2067.71,
       "y": -1628.83,
       "price": 150000,
-      "owner": "Lyle_Scott",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -718,8 +718,8 @@
       "x": 2672.63,
       "y": -1989.48,
       "price": 113000,
-      "owner": "Diego_Martinez",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1038,8 +1038,8 @@
       "x": 2519.04,
       "y": -1113.01,
       "price": 170000,
-      "owner": null,
-      "owned": false
+      "owner": "Bapzxzol_Grandmaster",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1148,8 +1148,8 @@
       "x": 2462.53,
       "y": -1011.14,
       "price": 100000,
-      "owner": null,
-      "owned": false
+      "owner": "Angelo_Mancini",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1528,8 +1528,8 @@
       "x": 2152.21,
       "y": -1446.58,
       "price": 140000,
-      "owner": "Harman_Louis",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1548,8 +1548,8 @@
       "x": 2150.92,
       "y": -1419.24,
       "price": 150000,
-      "owner": null,
-      "owned": false
+      "owner": "Lyle_Scott",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1638,8 +1638,8 @@
       "x": 2230.46,
       "y": -1397.23,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "Adam_Hayes",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1788,8 +1788,8 @@
       "x": 2111.2,
       "y": -1278.99,
       "price": 160000,
-      "owner": "Herman_Pinkman",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1978,7 +1978,7 @@
       "x": 2218.72,
       "y": -1031.68,
       "price": 160000,
-      "owner": "Joseph_Sin",
+      "owner": "Joseph_Winchester",
       "owned": true
     },
     {
@@ -2028,7 +2028,7 @@
       "x": 2023.02,
       "y": -1052.95,
       "price": 140000,
-      "owner": "Michael_Crouch",
+      "owner": "Jhon_Walker",
       "owned": true
     },
     {
@@ -4518,8 +4518,8 @@
       "x": 1465.13,
       "y": 1920.04,
       "price": 406000,
-      "owner": null,
-      "owned": false
+      "owner": "Johnny_Vietnam",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5568,7 +5568,7 @@
       "x": -601.157,
       "y": -1065.74,
       "price": 39000,
-      "owner": "Sixto_Linares",
+      "owner": "Akira_Fujimoto",
       "owned": true
     },
     {
@@ -6298,8 +6298,8 @@
       "x": 2037.26,
       "y": 2721.83,
       "price": 405000,
-      "owner": null,
-      "owned": false
+      "owner": "Maksim_Fedorov",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6898,8 +6898,8 @@
       "x": -168.64,
       "y": 2707.33,
       "price": 38000,
-      "owner": null,
-      "owned": false
+      "owner": "Serega_Evakuator",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6988,7 +6988,7 @@
       "x": -53.0071,
       "y": 894.219,
       "price": 38000,
-      "owner": "Maksim_Fedorov",
+      "owner": "Michael_Crouch",
       "owned": true
     },
     {
@@ -7098,8 +7098,8 @@
       "x": 1451.56,
       "y": 375.708,
       "price": 32000,
-      "owner": null,
-      "owned": false
+      "owner": "Connor_Notvard",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7528,8 +7528,8 @@
       "x": 1641.72,
       "y": 2044.92,
       "price": 130000,
-      "owner": "Johnny_Vietnam",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -7538,8 +7538,8 @@
       "x": 1595.56,
       "y": 2038.45,
       "price": 132000,
-      "owner": null,
-      "owned": false
+      "owner": "Daniel_Nevsky",
+      "owned": true
     },
     {
       "kind": "house",
