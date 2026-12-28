@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:25:01.521Z",
+  "updatedAt": "2026-12-28T11:15:16.529Z",
   "properties": [
     {
       "kind": "house",
@@ -748,8 +748,8 @@
       "x": 2635.46,
       "y": -2012.69,
       "price": 113000,
-      "owner": "Poh_Cho",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -3028,8 +3028,8 @@
       "x": -2558.66,
       "y": -118.729,
       "price": 406000,
-      "owner": null,
-      "owned": false
+      "owner": "Michael_Crouch",
+      "owned": true
     },
     {
       "kind": "house",
@@ -3398,8 +3398,8 @@
       "x": -2058.89,
       "y": 889.375,
       "price": 1800000,
-      "owner": null,
-      "owned": false
+      "owner": "Vakho_Bandit",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4808,8 +4808,8 @@
       "x": 1313.82,
       "y": 2609.8,
       "price": 890000,
-      "owner": null,
-      "owned": false
+      "owner": "Vakho_Bandit",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5108,8 +5108,8 @@
       "x": 2461.28,
       "y": 1558.8,
       "price": 580000,
-      "owner": null,
-      "owned": false
+      "owner": "Poh_Cho",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6448,8 +6448,8 @@
       "x": -290.786,
       "y": 1176.75,
       "price": 300000,
-      "owner": null,
-      "owned": false
+      "owner": "John_Barnett",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7338,7 +7338,7 @@
       "x": 267.814,
       "y": -54.6225,
       "price": 130000,
-      "owner": "Imperator_Simmons",
+      "owner": "Cruz_Ventura",
       "owned": true
     },
     {
@@ -7528,8 +7528,8 @@
       "x": 1641.72,
       "y": 2044.92,
       "price": 130000,
-      "owner": null,
-      "owned": false
+      "owner": "Daniel_Nevsky",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8018,8 +8018,8 @@
       "x": 2290.14,
       "y": -1795.87,
       "price": 90000,
-      "owner": "Brace_Knight",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
