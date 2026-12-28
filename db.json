@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:15:16.529Z",
+  "updatedAt": "2026-12-28T21:35:48.053Z",
   "properties": [
     {
       "kind": "house",
@@ -238,7 +238,7 @@
       "x": 1804.21,
       "y": -2124.9,
       "price": 122000,
-      "owner": "Skakura_Leet",
+      "owner": "Patrick_McDuck",
       "owned": true
     },
     {
@@ -598,7 +598,7 @@
       "x": 2393.04,
       "y": -1646.05,
       "price": 90000,
-      "owner": "Mike_Wazowski",
+      "owner": "Imperator_Simmons",
       "owned": true
     },
     {
@@ -948,8 +948,8 @@
       "x": 2549.22,
       "y": -1032.3,
       "price": 120000,
-      "owner": null,
-      "owned": false
+      "owner": "Leyenda_Delaware",
+      "owned": true
     },
     {
       "kind": "house",
@@ -968,8 +968,8 @@
       "x": 2512.74,
       "y": -1027.17,
       "price": 140000,
-      "owner": "Rocco_Clemenza",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1558,8 +1558,8 @@
       "x": 2151.17,
       "y": -1400.55,
       "price": 140000,
-      "owner": "Alexey_Morozov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1578,8 +1578,8 @@
       "x": 2147.67,
       "y": -1366.13,
       "price": 150000,
-      "owner": "Imperator_Simmons",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1788,8 +1788,8 @@
       "x": 2111.2,
       "y": -1278.99,
       "price": 160000,
-      "owner": null,
-      "owned": false
+      "owner": "Roberto_Duran",
+      "owned": true
     },
     {
       "kind": "house",
@@ -2358,8 +2358,8 @@
       "x": 470.67,
       "y": -1163.6,
       "price": 2250000,
-      "owner": "Remir_Remirov",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2398,7 +2398,7 @@
       "x": 251.511,
       "y": -1220.17,
       "price": 2455500,
-      "owner": "Daniel_Forette",
+      "owner": "Ayaz_Ata",
       "owned": true
     },
     {
@@ -2878,7 +2878,7 @@
       "x": 1068.43,
       "y": -1081.43,
       "price": 450000,
-      "owner": "Ayaz_Ata",
+      "owner": "Don_Mandarin",
       "owned": true
     },
     {
@@ -3688,7 +3688,7 @@
       "x": 1141.81,
       "y": -1068.6,
       "price": 400000,
-      "owner": "Mikki_Costayne",
+      "owner": "Robbe_Manhattan",
       "owned": true
     },
     {
@@ -4518,7 +4518,7 @@
       "x": 1465.13,
       "y": 1920.04,
       "price": 406000,
-      "owner": "Johnny_Vietnam",
+      "owner": "Daniel_Nevsky",
       "owned": true
     },
     {
@@ -4728,8 +4728,8 @@
       "x": 956.935,
       "y": 2270.9,
       "price": 625000,
-      "owner": null,
-      "owned": false
+      "owner": "Hugo_Hegwin",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5218,7 +5218,7 @@
       "x": 2458.93,
       "y": 128.262,
       "price": 155000,
-      "owner": "Michael_DeSanta",
+      "owner": "Rocco_Clemenza",
       "owned": true
     },
     {
@@ -5388,8 +5388,8 @@
       "x": -2161.03,
       "y": -2535.15,
       "price": 143000,
-      "owner": null,
-      "owned": false
+      "owner": "Sten_Demix",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5848,8 +5848,8 @@
       "x": -1568.16,
       "y": 2629.67,
       "price": 53200,
-      "owner": null,
-      "owned": false
+      "owner": "Angel_Altezaa",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6408,8 +6408,8 @@
       "x": -324.451,
       "y": 1165.42,
       "price": 320000,
-      "owner": null,
-      "owned": false
+      "owner": "Daniel_Cortini",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6508,8 +6508,8 @@
       "x": -278.926,
       "y": 1003.14,
       "price": 320000,
-      "owner": "Hugo_Hegwin",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6658,8 +6658,8 @@
       "x": -658.418,
       "y": 1447.11,
       "price": 32000,
-      "owner": null,
-      "owned": false
+      "owner": "Domenic_Moss",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6908,8 +6908,8 @@
       "x": -150.196,
       "y": 2687.87,
       "price": 34000,
-      "owner": null,
-      "owned": false
+      "owner": "Leo_Lapet",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7368,7 +7368,7 @@
       "x": 768.363,
       "y": -503.54,
       "price": 214000,
-      "owner": "Nicklas_Nordentoft",
+      "owner": "Michael_DeSanta",
       "owned": true
     },
     {
@@ -7528,8 +7528,8 @@
       "x": 1641.72,
       "y": 2044.92,
       "price": 130000,
-      "owner": "Daniel_Nevsky",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9218,7 +9218,7 @@
       "x": 2419.71,
       "y": -1509.05,
       "price": 190000,
-      "owner": "Domenic_Moss",
+      "owner": "Lil_Uzi",
       "owned": true
     },
     {
@@ -9308,7 +9308,7 @@
       "x": 1568.11,
       "y": -1898.01,
       "price": 388000,
-      "owner": "Daniel_Forette",
+      "owner": "Patrick_McDuck",
       "owned": true
     },
     {
@@ -9438,7 +9438,7 @@
       "x": 387.953,
       "y": -1870.69,
       "price": 150000,
-      "owner": "Leonardo_Chapman",
+      "owner": "Michael_Lowly",
       "owned": true
     },
     {
@@ -10178,7 +10178,7 @@
       "x": 1504.56,
       "y": 2703.59,
       "price": 1500000,
-      "owner": "Damian_Velasco",
+      "owner": "Hugo_Hegwin",
       "owned": true
     },
     {
@@ -10588,7 +10588,7 @@
       "x": -1808.73,
       "y": 945.888,
       "price": 145300,
-      "owner": "Alexey_Morozov",
+      "owner": "Maksym_Medow",
       "owned": true
     },
     {
