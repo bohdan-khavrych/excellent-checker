@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:58:28.018Z",
+  "updatedAt": "2026-12-29T12:17:16.156Z",
   "properties": [
     {
       "kind": "house",
@@ -2868,7 +2868,7 @@
       "x": 1127.94,
       "y": -1021.2,
       "price": 1455000,
-      "owner": "Maximillian_Mitchell",
+      "owner": "Patrick_McDuck",
       "owned": true
     },
     {
@@ -6238,8 +6238,8 @@
       "x": 1921.88,
       "y": 2664.82,
       "price": 405000,
-      "owner": "Daisuke_Hyuuzu",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -7248,7 +7248,7 @@
       "x": 705.483,
       "y": 292.012,
       "price": 31000,
-      "owner": "Evgeniy_Sliva",
+      "owner": "David_Price",
       "owned": true
     },
     {
@@ -7258,8 +7258,8 @@
       "x": 286.124,
       "y": 41.2482,
       "price": 36000,
-      "owner": "Ezekiel_Whitmore",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
