@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:35:48.053Z",
+  "updatedAt": "2026-12-29T03:58:28.018Z",
   "properties": [
     {
       "kind": "house",
@@ -138,8 +138,8 @@
       "x": 1734,
       "y": -2098,
       "price": 82000,
-      "owner": "Mauricio_Hayes",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2358,8 +2358,8 @@
       "x": 470.67,
       "y": -1163.6,
       "price": 2250000,
-      "owner": null,
-      "owned": false
+      "owner": "Alisa_Lionheart",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4118,8 +4118,8 @@
       "x": 2258.24,
       "y": 655.922,
       "price": 780000,
-      "owner": "Lucas_Miller",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -5138,8 +5138,8 @@
       "x": -2655.33,
       "y": 986.688,
       "price": 1600000,
-      "owner": "Joseph_Cortez",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9788,7 +9788,7 @@
       "x": 2546.56,
       "y": 1972.67,
       "price": 970000,
-      "owner": "Jhon_Walker",
+      "owner": "Ded_Moroz",
       "owned": true
     },
     {
