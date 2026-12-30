@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:03:31.547Z",
+  "updatedAt": "2026-12-30T22:00:22.904Z",
   "properties": [
     {
       "kind": "house",
@@ -1058,8 +1058,8 @@
       "x": 2456.87,
       "y": -1102.48,
       "price": 138000,
-      "owner": null,
-      "owned": false
+      "owner": "Aodhfayonn_Sullivan",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1148,8 +1148,8 @@
       "x": 2462.53,
       "y": -1011.14,
       "price": 100000,
-      "owner": null,
-      "owned": false
+      "owner": "Lucifer_DuPont",
+      "owned": true
     },
     {
       "kind": "house",
@@ -2008,8 +2008,8 @@
       "x": 2045.16,
       "y": -965.83,
       "price": 150000,
-      "owner": "Flerken_Hayden",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2158,7 +2158,7 @@
       "x": 1050.92,
       "y": -1059.28,
       "price": 1480000,
-      "owner": "Ruby_Saito",
+      "owner": "Dao_Ogata",
       "owned": true
     },
     {
@@ -2368,7 +2368,7 @@
       "x": 416.583,
       "y": -1154.03,
       "price": 1600000,
-      "owner": "Daniels_Rogers",
+      "owner": "Domenic_Moss",
       "owned": true
     },
     {
@@ -3388,7 +3388,7 @@
       "x": -2099.58,
       "y": 897.361,
       "price": 1800000,
-      "owner": "Maksym_Medow",
+      "owner": "Jose_Bullet",
       "owned": true
     },
     {
@@ -4548,8 +4548,8 @@
       "x": 1364.51,
       "y": 1896.74,
       "price": 386000,
-      "owner": "Tupac_Shakur",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -4998,7 +4998,7 @@
       "x": 1666.88,
       "y": 2609.5,
       "price": 610000,
-      "owner": "Staff_Wolden",
+      "owner": "David_Price",
       "owned": true
     },
     {
@@ -5188,7 +5188,7 @@
       "x": 2374.3,
       "y": 71.1556,
       "price": 160000,
-      "owner": "Alistair_Reign",
+      "owner": "Angelo_Mancini",
       "owned": true
     },
     {
@@ -5308,7 +5308,7 @@
       "x": 2363.25,
       "y": 116.209,
       "price": 220000,
-      "owner": "Enzo_Paredes",
+      "owner": "Joseph_Cortez",
       "owned": true
     },
     {
@@ -5548,7 +5548,7 @@
       "x": 2270.48,
       "y": -7.5124,
       "price": 142000,
-      "owner": "Donny_Donowitz",
+      "owner": "Imperator_Simmons",
       "owned": true
     },
     {
@@ -5568,7 +5568,7 @@
       "x": -601.157,
       "y": -1065.74,
       "price": 39000,
-      "owner": "Kuni_Lin",
+      "owner": "Pasquale_Ascari",
       "owned": true
     },
     {
@@ -6238,8 +6238,8 @@
       "x": 1921.88,
       "y": 2664.82,
       "price": 405000,
-      "owner": "David_Price",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6358,7 +6358,7 @@
       "x": 1929.5,
       "y": 2774.33,
       "price": 1200000,
-      "owner": "Alex_Arasaka",
+      "owner": "Massima_Dniprovskiy",
       "owned": true
     },
     {
@@ -6658,8 +6658,8 @@
       "x": -658.418,
       "y": 1447.11,
       "price": 32000,
-      "owner": "Domenic_Moss",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -7098,8 +7098,8 @@
       "x": 1451.56,
       "y": 375.708,
       "price": 32000,
-      "owner": null,
-      "owned": false
+      "owner": "Pop_Irdel",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8048,8 +8048,8 @@
       "x": 2373.45,
       "y": 1642.6,
       "price": 60000,
-      "owner": "Aodhfayonn_Sullivan",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8058,8 +8058,8 @@
       "x": 2368.45,
       "y": 1642.59,
       "price": 60000,
-      "owner": "Dao_Ogata",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9838,7 +9838,7 @@
       "x": 2097.57,
       "y": 2224.69,
       "price": 214000,
-      "owner": "Robbe_Manhattan",
+      "owner": "Angel_Altezaa",
       "owned": true
     },
     {
