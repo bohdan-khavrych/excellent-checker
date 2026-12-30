@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:12:19.599Z",
+  "updatedAt": "2026-12-30T01:21:27.796Z",
   "properties": [
     {
       "kind": "house",
@@ -1148,8 +1148,8 @@
       "x": 2462.53,
       "y": -1011.14,
       "price": 100000,
-      "owner": "Angelo_Mancini",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2838,7 +2838,7 @@
       "x": -2662.21,
       "y": 876.695,
       "price": 1500000,
-      "owner": "Michael_Lowly",
+      "owner": "Asuka_Sykes",
       "owned": true
     },
     {
@@ -4838,7 +4838,7 @@
       "x": 1269.98,
       "y": 2554.42,
       "price": 1100000,
-      "owner": "Michael_Lowly",
+      "owner": "Asuka_Sykes",
       "owned": true
     },
     {
@@ -5268,7 +5268,7 @@
       "x": -2551.93,
       "y": 2267.01,
       "price": 999000,
-      "owner": "Roberto_Catton",
+      "owner": "Scrooge_Winchester",
       "owned": true
     },
     {
@@ -6768,8 +6768,8 @@
       "x": -1802.62,
       "y": 2037.79,
       "price": 34000,
-      "owner": null,
-      "owned": false
+      "owner": "Michael_Lowly",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8968,7 +8968,7 @@
       "x": 3206.94,
       "y": -341.251,
       "price": 10000000,
-      "owner": "Michael_Lowly",
+      "owner": "Dean_Winchester",
       "owned": true
     },
     {
@@ -9438,7 +9438,7 @@
       "x": 387.953,
       "y": -1870.69,
       "price": 150000,
-      "owner": "Michael_Lowly",
+      "owner": "Cosmo_Vakantie",
       "owned": true
     },
     {
@@ -9448,7 +9448,7 @@
       "x": 388.021,
       "y": -1897.14,
       "price": 200000,
-      "owner": "Dean_Winchester",
+      "owner": "Rocco_Clemenza",
       "owned": true
     },
     {
@@ -9498,7 +9498,7 @@
       "x": 1398.66,
       "y": -1881.77,
       "price": 700000,
-      "owner": "Cruz_Ventura",
+      "owner": "Cosmo_Vakantie",
       "owned": true
     },
     {
@@ -9788,7 +9788,7 @@
       "x": 2546.56,
       "y": 1972.67,
       "price": 970000,
-      "owner": "Armando_Guerrero",
+      "owner": "Frank_Sinatra",
       "owned": true
     },
     {
@@ -9998,7 +9998,7 @@
       "x": 555.263,
       "y": -1293.58,
       "price": 2500000,
-      "owner": "Tupac_Shakur",
+      "owner": "Dean_Winchester",
       "owned": true
     },
     {
