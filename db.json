@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:21:27.796Z",
+  "updatedAt": "2026-12-30T16:03:31.547Z",
   "properties": [
     {
       "kind": "house",
@@ -1518,8 +1518,8 @@
       "x": 2146.78,
       "y": -1470.51,
       "price": 140000,
-      "owner": "Lautaro_Mitchell",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -1568,8 +1568,8 @@
       "x": 2129.5,
       "y": -1361.69,
       "price": 120000,
-      "owner": "Lautaro_Mitchell",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -3638,8 +3638,8 @@
       "x": -2493.32,
       "y": 1141.98,
       "price": 482000,
-      "owner": null,
-      "owned": false
+      "owner": "Olivia_Reiner",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6238,8 +6238,8 @@
       "x": 1921.88,
       "y": 2664.82,
       "price": 405000,
-      "owner": null,
-      "owned": false
+      "owner": "David_Price",
+      "owned": true
     },
     {
       "kind": "house",
@@ -7248,7 +7248,7 @@
       "x": 705.483,
       "y": 292.012,
       "price": 31000,
-      "owner": "David_Price",
+      "owner": "Cosmo_Vakantie",
       "owned": true
     },
     {
@@ -8128,7 +8128,7 @@
       "x": -2126.44,
       "y": 1032.72,
       "price": 180000,
-      "owner": "Al_Farfalle",
+      "owner": "Al_Winchester",
       "owned": true
     },
     {
@@ -9948,7 +9948,7 @@
       "x": 2292.29,
       "y": -1722.78,
       "price": 970000,
-      "owner": "Den_Markowkin",
+      "owner": "Angello_Nostra",
       "owned": true
     },
     {
