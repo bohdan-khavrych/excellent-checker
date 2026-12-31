@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:45:58.101Z",
+  "updatedAt": "2026-12-31T17:33:01.374Z",
   "properties": [
     {
       "kind": "house",
@@ -1768,7 +1768,7 @@
       "x": 2090.66,
       "y": -1235.17,
       "price": 140000,
-      "owner": "Michael_Kalasso",
+      "owner": "Al_Winchester",
       "owned": true
     },
     {
@@ -2028,8 +2028,8 @@
       "x": 2023.02,
       "y": -1052.95,
       "price": 140000,
-      "owner": "Jhon_Walker",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2918,7 +2918,7 @@
       "x": 1326.27,
       "y": -1089.51,
       "price": 450000,
-      "owner": "Kayode_Cobra",
+      "owner": "Melvin_Crespo",
       "owned": true
     },
     {
@@ -3458,8 +3458,8 @@
       "x": -2024.46,
       "y": 1275.92,
       "price": 250000,
-      "owner": null,
-      "owned": false
+      "owner": "Vasya_Vasilkov",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5578,8 +5578,8 @@
       "x": -594.727,
       "y": -1057.11,
       "price": 37000,
-      "owner": "Goose_Tatsuki",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -6428,8 +6428,8 @@
       "x": -328.466,
       "y": 1118.98,
       "price": 300000,
-      "owner": "Melvin_Crespo",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9998,7 +9998,7 @@
       "x": 555.263,
       "y": -1293.58,
       "price": 2500000,
-      "owner": "Dean_Winchester",
+      "owner": "Armando_Nostra",
       "owned": true
     },
     {
@@ -10228,7 +10228,7 @@
       "x": -97.3917,
       "y": -1174.56,
       "price": 525500,
-      "owner": "Armando_Nostra",
+      "owner": "Den_Markowkin",
       "owned": true
     },
     {
