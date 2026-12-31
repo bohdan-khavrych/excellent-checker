@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:27:01.192Z",
+  "updatedAt": "2026-12-31T09:45:58.101Z",
   "properties": [
     {
       "kind": "house",
@@ -148,8 +148,8 @@
       "x": 1711.7,
       "y": -2101.23,
       "price": 81000,
-      "owner": "Maista_Bondela",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2008,8 +2008,8 @@
       "x": 2045.16,
       "y": -965.83,
       "price": 150000,
-      "owner": null,
-      "owned": false
+      "owner": "Akzo_Makarti",
+      "owned": true
     },
     {
       "kind": "house",
@@ -3808,8 +3808,8 @@
       "x": 769.205,
       "y": -1696.57,
       "price": 700000,
-      "owner": null,
-      "owned": false
+      "owner": "Yuta_Shimizu",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4548,8 +4548,8 @@
       "x": 1364.51,
       "y": 1896.74,
       "price": 386000,
-      "owner": null,
-      "owned": false
+      "owner": "Kadzyo_Taoka",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5028,8 +5028,8 @@
       "x": 1673.08,
       "y": 2801.14,
       "price": 540000,
-      "owner": null,
-      "owned": false
+      "owner": "Jack_Clipson",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5548,7 +5548,7 @@
       "x": 2270.48,
       "y": -7.5124,
       "price": 142000,
-      "owner": "Imperator_Simmons",
+      "owner": "Maista_Bondela",
       "owned": true
     },
     {
