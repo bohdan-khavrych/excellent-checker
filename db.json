@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:33:01.374Z",
+  "updatedAt": "2026-12-31T22:50:01.567Z",
   "properties": [
     {
       "kind": "house",
@@ -298,8 +298,8 @@
       "x": 2013.57,
       "y": -1656.25,
       "price": 170000,
-      "owner": null,
-      "owned": false
+      "owner": "Brace_Knight",
+      "owned": true
     },
     {
       "kind": "house",
@@ -318,8 +318,8 @@
       "x": 2018.04,
       "y": -1629.83,
       "price": 160000,
-      "owner": null,
-      "owned": false
+      "owner": "Notorious_Big",
+      "owned": true
     },
     {
       "kind": "house",
@@ -8118,8 +8118,8 @@
       "x": -2126.43,
       "y": 1050.96,
       "price": 180000,
-      "owner": "Abdui_Shax",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8888,8 +8888,8 @@
       "x": 1303.6,
       "y": 186.089,
       "price": 34000,
-      "owner": null,
-      "owned": false
+      "owner": "Pasha_Pashtet",
+      "owned": true
     },
     {
       "kind": "house",
