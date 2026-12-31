@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:00:22.904Z",
+  "updatedAt": "2026-12-31T02:27:01.192Z",
   "properties": [
     {
       "kind": "house",
@@ -2708,8 +2708,8 @@
       "x": 921.894,
       "y": -1803.88,
       "price": 550000,
-      "owner": "Cole_Shmurda",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2848,7 +2848,7 @@
       "x": -2641.14,
       "y": 935.708,
       "price": 1500000,
-      "owner": "Lautaro_Mitchell",
+      "owner": "Tuko_Salamanca",
       "owned": true
     },
     {
@@ -3688,7 +3688,7 @@
       "x": 1141.81,
       "y": -1068.6,
       "price": 400000,
-      "owner": "Robbe_Manhattan",
+      "owner": "Ken_Kruzakov",
       "owned": true
     },
     {
@@ -4048,8 +4048,8 @@
       "x": -2094.22,
       "y": 795.753,
       "price": 307000,
-      "owner": null,
-      "owned": false
+      "owner": "Jason_Timberlan",
+      "owned": true
     },
     {
       "kind": "house",
@@ -4518,7 +4518,7 @@
       "x": 1465.13,
       "y": 1920.04,
       "price": 406000,
-      "owner": "Daniel_Nevsky",
+      "owner": "John_Winchester",
       "owned": true
     },
     {
@@ -5518,7 +5518,7 @@
       "x": 2197.8,
       "y": -60.7232,
       "price": 129000,
-      "owner": "Eugenio_Saltaformajo",
+      "owner": "Godafrid_Sweetness",
       "owned": true
     },
     {
@@ -7538,7 +7538,7 @@
       "x": 1595.56,
       "y": 2038.45,
       "price": 132000,
-      "owner": "Daniel_Nevsky",
+      "owner": "John_Winchester",
       "owned": true
     },
     {
@@ -8888,8 +8888,8 @@
       "x": 1303.6,
       "y": 186.089,
       "price": 34000,
-      "owner": "Gene_Mokujin",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
