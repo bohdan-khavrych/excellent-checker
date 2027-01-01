@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:50:01.567Z",
+  "updatedAt": "2027-01-01T03:21:52.138Z",
   "properties": [
     {
       "kind": "house",
@@ -1568,8 +1568,8 @@
       "x": 2129.5,
       "y": -1361.69,
       "price": 120000,
-      "owner": null,
-      "owned": false
+      "owner": "White_Hook",
+      "owned": true
     },
     {
       "kind": "house",
@@ -1578,8 +1578,8 @@
       "x": 2147.67,
       "y": -1366.13,
       "price": 150000,
-      "owner": null,
-      "owned": false
+      "owner": "Kiro_Salo",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5578,8 +5578,8 @@
       "x": -594.727,
       "y": -1057.11,
       "price": 37000,
-      "owner": null,
-      "owned": false
+      "owner": "Arnold_Snow",
+      "owned": true
     },
     {
       "kind": "house",
