@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:21:52.138Z",
+  "updatedAt": "2027-01-01T11:35:00.360Z",
   "properties": [
     {
       "kind": "house",
@@ -3868,8 +3868,8 @@
       "x": 784.405,
       "y": -1436.04,
       "price": 800000,
-      "owner": null,
-      "owned": false
+      "owner": "Mark_Label",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5068,8 +5068,8 @@
       "x": 1654.87,
       "y": 2801.49,
       "price": 569000,
-      "owner": null,
-      "owned": false
+      "owner": "Mike_Velarosso",
+      "owned": true
     },
     {
       "kind": "house",
