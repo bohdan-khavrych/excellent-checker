@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:35:00.360Z",
+  "updatedAt": "2027-01-01T19:00:43.967Z",
   "properties": [
     {
       "kind": "house",
@@ -298,8 +298,8 @@
       "x": 2013.57,
       "y": -1656.25,
       "price": 170000,
-      "owner": "Brace_Knight",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2398,7 +2398,7 @@
       "x": 251.511,
       "y": -1220.17,
       "price": 2455500,
-      "owner": "Tony_Hollister",
+      "owner": "Christian_Fukushima",
       "owned": true
     },
     {
@@ -3678,7 +3678,7 @@
       "x": 1285.26,
       "y": -1066.06,
       "price": 400000,
-      "owner": "Christian_Fukushima",
+      "owner": "Cosmo_Vakantie",
       "owned": true
     },
     {
@@ -3988,7 +3988,7 @@
       "x": -692.33,
       "y": 939.724,
       "price": 1500000,
-      "owner": "Pyaniy_Santa",
+      "owner": "Battista_McGazzilo",
       "owned": true
     },
     {
@@ -5308,7 +5308,7 @@
       "x": 2363.25,
       "y": 116.209,
       "price": 220000,
-      "owner": "Joseph_Cortez",
+      "owner": "Brace_Knight",
       "owned": true
     },
     {
@@ -5358,8 +5358,8 @@
       "x": -2174.08,
       "y": -2481.85,
       "price": 145000,
-      "owner": "Bimba_Rocco",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -5378,8 +5378,8 @@
       "x": -2180.76,
       "y": -2519.72,
       "price": 148000,
-      "owner": null,
-      "owned": false
+      "owner": "Papa_Milano",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5448,7 +5448,7 @@
       "x": 2324.03,
       "y": 136.579,
       "price": 215000,
-      "owner": "Yamato_Tamura",
+      "owner": "Imperator_Simmons",
       "owned": true
     },
     {
@@ -7248,8 +7248,8 @@
       "x": 705.483,
       "y": 292.012,
       "price": 31000,
-      "owner": "Cosmo_Vakantie",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8118,8 +8118,8 @@
       "x": -2126.43,
       "y": 1050.96,
       "price": 180000,
-      "owner": null,
-      "owned": false
+      "owner": "Joseph_Cortez",
+      "owned": true
     },
     {
       "kind": "house",
@@ -10388,7 +10388,7 @@
       "x": -2242.5,
       "y": -2563.53,
       "price": 525500,
-      "owner": "Cruz_Ventura",
+      "owner": "Mikki_Costayne",
       "owned": true
     },
     {
