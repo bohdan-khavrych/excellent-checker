@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:06:32.572Z",
+  "updatedAt": "2027-01-02T14:26:17.648Z",
   "properties": [
     {
       "kind": "house",
@@ -308,7 +308,7 @@
       "x": 2016.54,
       "y": -1641.55,
       "price": 169000,
-      "owner": "Holiday_Quinter",
+      "owner": "Dima_Quinter",
       "owned": true
     },
     {
@@ -598,7 +598,7 @@
       "x": 2393.04,
       "y": -1646.05,
       "price": 90000,
-      "owner": "Imperator_Moss",
+      "owner": "Sango_Binance",
       "owned": true
     },
     {
@@ -1748,7 +1748,7 @@
       "x": 2133.32,
       "y": -1232.99,
       "price": 130000,
-      "owner": "Teiro_Biennale",
+      "owner": "Domenic_Moss",
       "owned": true
     },
     {
@@ -2418,7 +2418,7 @@
       "x": 219.134,
       "y": -1249.9,
       "price": 1900000,
-      "owner": "Baron_Night",
+      "owner": "Tipo_Murz",
       "owned": true
     },
     {
@@ -3628,8 +3628,8 @@
       "x": -2506.39,
       "y": 1142.15,
       "price": 470000,
-      "owner": null,
-      "owned": false
+      "owner": "Dave_Stevens",
+      "owned": true
     },
     {
       "kind": "house",
@@ -3758,8 +3758,8 @@
       "x": 793.984,
       "y": -1707.43,
       "price": 600000,
-      "owner": "Sango_Binance",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -3788,8 +3788,8 @@
       "x": 791.474,
       "y": -1753.22,
       "price": 400000,
-      "owner": "Frederico_Scrooge",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -4998,8 +4998,8 @@
       "x": 1666.88,
       "y": 2609.5,
       "price": 610000,
-      "owner": "David_Price",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -5138,7 +5138,7 @@
       "x": -2655.33,
       "y": 986.688,
       "price": 1600000,
-      "owner": "Jhon_Moss",
+      "owner": "Jordan_Stewart",
       "owned": true
     },
     {
@@ -5668,8 +5668,8 @@
       "x": -2058.59,
       "y": -2503.41,
       "price": 45000,
-      "owner": "Pasha_Zaikin",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -5758,8 +5758,8 @@
       "x": -2479.81,
       "y": 2449.27,
       "price": 410000,
-      "owner": null,
-      "owned": false
+      "owner": "David_Price",
+      "owned": true
     },
     {
       "kind": "house",
@@ -6168,8 +6168,8 @@
       "x": -1603.86,
       "y": 2689.75,
       "price": 52740,
-      "owner": "Don_Mefedron",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
