@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:26:17.648Z",
+  "updatedAt": "2027-01-02T19:36:26.377Z",
   "properties": [
     {
       "kind": "house",
@@ -158,7 +158,7 @@
       "x": 1684.58,
       "y": -2098.16,
       "price": 130000,
-      "owner": "Merry_Christmas",
+      "owner": "Tim_Jizzy",
       "owned": true
     },
     {
@@ -1348,8 +1348,8 @@
       "x": 2389.72,
       "y": -1346.05,
       "price": 200000,
-      "owner": null,
-      "owned": false
+      "owner": "Eduard_Abzalov",
+      "owned": true
     },
     {
       "kind": "house",
@@ -2438,7 +2438,7 @@
       "x": 432.226,
       "y": -1253.88,
       "price": 700000,
-      "owner": "Mikki_Costayne",
+      "owner": "Stepan_Krocc",
       "owned": true
     },
     {
@@ -3128,7 +3128,7 @@
       "x": -2720.87,
       "y": 923.812,
       "price": 1900000,
-      "owner": "Merry_Christmas",
+      "owner": "Tim_Jizzy",
       "owned": true
     },
     {
@@ -7188,8 +7188,8 @@
       "x": 758.839,
       "y": 375.017,
       "price": 36000,
-      "owner": "Aristar_Gaymer",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -8968,8 +8968,8 @@
       "x": 3206.94,
       "y": -341.251,
       "price": 10000000,
-      "owner": "Dean_Winchester",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -9048,7 +9048,7 @@
       "x": 3366.02,
       "y": -74.2684,
       "price": 10000000,
-      "owner": "Merry_Christmas",
+      "owner": "Tim_Jizzy",
       "owned": true
     },
     {
@@ -10388,7 +10388,7 @@
       "x": -2242.5,
       "y": -2563.53,
       "price": 525500,
-      "owner": "Mikki_Costayne",
+      "owner": "Stepan_Krocc",
       "owned": true
     },
     {
@@ -10438,7 +10438,7 @@
       "x": 327.673,
       "y": -1512.11,
       "price": 4000000,
-      "owner": "Dean_Winchester",
+      "owner": "Michael_Lowly",
       "owned": true
     },
     {
