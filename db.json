@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:36:09.347Z",
+  "updatedAt": "2027-01-02T07:06:32.572Z",
   "properties": [
     {
       "kind": "house",
@@ -1938,7 +1938,7 @@
       "x": 1906.1,
       "y": -1112.94,
       "price": 170000,
-      "owner": "Leonardo_Chapman",
+      "owner": "Cosmo_Vakantie",
       "owned": true
     },
     {
@@ -2008,8 +2008,8 @@
       "x": 2045.16,
       "y": -965.83,
       "price": 150000,
-      "owner": "Akzo_Makarti",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
@@ -2708,8 +2708,8 @@
       "x": 921.894,
       "y": -1803.88,
       "price": 550000,
-      "owner": null,
-      "owned": false
+      "owner": "Chepa_Cheplya",
+      "owned": true
     },
     {
       "kind": "house",
@@ -5208,8 +5208,8 @@
       "x": -2132.07,
       "y": -2511.26,
       "price": 144000,
-      "owner": "Scream_Deathbringer",
-      "owned": true
+      "owner": null,
+      "owned": false
     },
     {
       "kind": "house",
